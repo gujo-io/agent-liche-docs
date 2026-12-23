@@ -14,7 +14,7 @@ On a Retina screen, the card and the Liche Settings window are drawn sharply at 
 
 ## 1. Downloading
 
-Sign in to the Gujo store and download the macOS zip (`Agent-Liche-0.2.0-mac.zip`) from your library. Double-click it in Finder to extract **`Agent Liche.app`**. The same product purchase includes both Windows and macOS files.
+Sign in to the Gujo store and download the macOS zip (`Agent-Liche-<version>-mac.zip`) from your library. Double-click it in Finder to extract **`Agent Liche.app`**.
 
 If you extract it with another archive app or the `unzip` command, a `__MACOSX` folder may appear next to the app. It only holds information macOS attached to the files, so you can delete it. Double-clicking in Finder (Archive Utility) does not create it.
 
@@ -22,10 +22,10 @@ If you extract it with another archive app or the `unzip` command, a `__MACOSX` 
 
 Each file's name, size, and SHA-256 value are listed under **Version history** on the [store product page](https://app.gujo.io/products/287?lang=en). The store shows them from the files it publishes, so this guide does not repeat them.
 
-Run this command in Terminal to get your download's SHA-256 (change the path if you saved it elsewhere or the file name differs). If it differs from the value on the product page, do not open the app. Contact support.
+Run this command in Terminal to get your download's SHA-256 (replace `<version>` with the one in your file's name, and change the path if you saved it elsewhere). If it differs from the value on the product page, do not open the app. Contact support.
 
 ```sh
-shasum -a 256 ~/Downloads/Agent-Liche-0.2.0-mac.zip
+shasum -a 256 ~/Downloads/"Agent-Liche-<version>-mac.zip"
 ```
 
 ## 2. Moving to Applications
@@ -42,7 +42,7 @@ If you run it from an external drive (a removable volume), macOS first asks whet
 
 ### Gatekeeper confirmation
 
-**The 0.2.0 macOS release is signed with Apple Developer ID and notarized by Apple.** On first launch, macOS Gatekeeper therefore shows only the usual confirmation: "“Agent Liche” is an app downloaded from the Internet. Are you sure you want to open it?" It also says, "Apple checked it for malicious software and none was detected." Click **Open**. This confirmation appears only the first time.
+**The macOS app is signed with Apple Developer ID and notarized by Apple.** On first launch, macOS Gatekeeper therefore shows only the usual confirmation: "“Agent Liche” is an app downloaded from the Internet. Are you sure you want to open it?" It also says, "Apple checked it for malicious software and none was detected." Click **Open**. This confirmation appears only the first time.
 
 If you see either warning below, the file may not be the correct one. Do not open it. Send support the wording and where you downloaded it.
 
@@ -59,7 +59,7 @@ Liche itself does not request Screen Recording, Accessibility, Input Monitoring,
 | --- | --- |
 | Agent Liche notifications | Asked when Liche first sends a notification. Choose **Allow** to receive notifications. Change this later under **System Settings › Notifications › Agent Liche** |
 | Removable volume access | Asked only the first time you open the app from an external drive. The chat window does not start until you answer. Choose **Allow** (Korean: **허용**), or move the app to Applications and open it there |
-| Keychain access for `liche-judge` | May appear when saving or reading a JEV key. Check that the requesting program is `liche-judge`, then choose **허용** or **항상 허용** (Always Allow). Starting with the signed 0.2.0 release, future versions from the same developer reuse this permission |
+| Keychain access for `liche-judge` | May appear when saving or reading a JEV key. Check that the requesting program is `liche-judge`, then choose **허용** or **항상 허용** (Always Allow). Because the app is signed, later versions from the same developer reuse this permission |
 | Permissions for the connected agent | Requests such as Documents folder access come from that agent. Check the request and the program before responding |
 
 ## 5. Starting automatically at login

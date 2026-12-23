@@ -2,7 +2,7 @@
 
 [Guide home](../README.md) · [한국어](../../docs/first-run.md)
 
-The first time you launch Liche, she guides you through connecting an agent. The setup looks different on macOS and Windows.
+The first time you launch Liche, she guides you through connecting an agent. If you bought the Windows version before, follow [Windows: connection settings](#windows-connection-settings-earlier-buyers) below.
 
 ## Liche cries when she cannot connect
 
@@ -43,25 +43,17 @@ Pressing `Esc` or closing the window during setup ends it without connecting. To
 
 If 30 seconds pass after saving a connection without connecting, you see "연결을 저장한 지 30초가 지났어요. 그쪽 프로그램의 로그인 같은 자체 설정을 먼저 끝내 주세요." (It has been 30 seconds since the connection was saved. Please finish that program's own setup, such as signing in, first.) Run the agent once in a terminal to finish signing in, then select it again.
 
-## Windows: chat guidance and connection settings
+## Windows: connection settings (earlier buyers)
 
-This section applies once Windows 0.2.0 is published. For Windows 0.1.0, which the store gives you today, see [First run in the 0.1.0 guide](https://github.com/gujo-io/agent-liche-docs/blob/390cc92b9970fdc7c8191cf37b2a653edc4dce7d/docs/first-run.md) (Korean).
+The Windows version you bought before (0.1.0) starts directly as a card without full-screen setup.
 
-On Windows, Liche starts directly as a card without full-screen setup.
-
-1. The chat window shows **"리체가 아직 바깥과 연결되지 않았어요"** (Liche is not connected to the outside yet) and **"리체의 대답은 연결한 AI 에이전트가 만들어요."** (Liche's replies come from the connected AI agent.) Click **연결 설정** (Connection settings). Read the [End User License Agreement (EULA, Korean)](../../legal/eula.md) through **사용권 계약 (EULA)** (License agreement (EULA)) beside it.
+1. The chat window shows **"리체가 아직 바깥과 연결되지 않았어요"** (Liche is not connected to the outside yet). Click **연결 설정** (Connection settings).
 2. The **연결 설정** window opens with connection cards and "리체랑 이야기할 길을 골라 줘." (Choose a way to talk with Liche.)
    - **Hermes:** Talk through the Hermes agent.
-   - **리체 브릿지:** A separate program that holds Liche's memories and personality. It is not included in the retail package. Its card appears only if you installed Liche Bridge separately on this PC.
-3. Each card shows **설치됨** (Installed), **설치 안 됨**, **연결 중**, **연결됨**, or **확인 필요**. Click an **설치됨** card once to save it and connect immediately.
+   - **리체 브릿지** (Liche Bridge): A separate program that is not included in the retail package.
+3. Each card shows **설치됨** (Installed), **설치 안 됨** (Not installed), **연결 중** (Connecting), **연결됨** (Connected), or **확인 필요** (Check needed). Click an **설치됨** card once to save it and connect immediately.
 4. If you just installed an agent, click **다시 확인** (Check again) to search again.
-5. Once connected, the card shows **연결됨**. Click **닫기** (Close) to close the window. If the connection fails, the reason, the command, and **다시 연결** (Reconnect) appear under the card of the agent being connected ([When the connection fails](troubleshooting.md#when-the-connection-fails)).
-
-Click **감정 판단 켜기 (선택)** (Enable emotion judgment (optional)) at the bottom of connection settings to open the JEV key window. Enabling it sends part of your conversation to TypeSafe AI in the United States. You need your own JEV key and separate credits. Only input tokens are charged. You can leave this alone if you have no key.
-
-Claude Code, Codex, and OpenClaw are under **다른 에이전트** (Other agents) at the bottom. Use **연결하기** to connect. If an agent is not installed, click **설치 방법 보기** (View installation steps). See [Connecting an agent](agents.md) for official installation instructions.
-
-You can reopen connection settings later through **리체 설정 › 연결 › 연결 설정 열기**.
+5. Once connected, the card shows **연결됨**. Click **닫기** (Close) to close the window.
 
 ## Your first conversation
 

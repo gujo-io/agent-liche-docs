@@ -2,17 +2,17 @@
 
 [Guide home](../README.md) · [한국어](../../docs/troubleshooting.md)
 
-## Known issues (0.2.0)
+## Known issues
 
 | Platform | Issue | Solution or workaround |
 | --- | --- | --- |
 | macOS | The first time you open the app from an external drive (a removable volume), macOS asks whether it may access the removable volume, and the chat window does not start until you answer | Click **Allow** (Korean: **허용**), or move the app to the **Applications** folder and open it there ([macOS installation](install-mac.md#2-moving-to-applications)) |
 | macOS | When Liche runs for a long time, the character program's memory grows slowly. This comes from the engine (Unreal Engine); before release it measured about 38 MB per hour | Quitting and reopening Liche frees it. We plan to ship the fix in an update once the engine has one |
-| Windows 0.2.0 (not yet published) | Without code signing, SmartScreen shows "Windows protected your PC" (Korean: "Windows의 PC 보호") on first launch | Click **More info › Run anyway** (Korean: **추가 정보 › 실행**). See [instructions](install-windows.md#when-windows-protected-your-pc-appears-smartscreen). Code signing will be added in the next update |
-| Windows 0.2.0 (not yet published) | At 125% or 150% display scaling, text-field context menus (copy/paste) and hover tooltips in windows such as Liche Settings render small at 100% | Functionality is unaffected. The windows and text themselves follow the monitor's scale. A fix is planned for the next update |
-| Windows 0.2.0 (not yet published) | PCs with Smart App Control enabled may block the unsigned 0.2.0 release without a **Run anyway** button | Contact support |
+| Windows (earlier buyers) | The Windows version is not code-signed, so SmartScreen shows "Windows protected your PC" (Korean: "Windows의 PC 보호") on first launch | Click **More info › Run anyway** (Korean: **추가 정보 › 실행**). See [instructions](install-windows.md#when-windows-protected-your-pc-appears-smartscreen) |
+| Windows (earlier buyers) | PCs with Smart App Control enabled may block the unsigned file without a **Run anyway** button | Contact support |
+| Windows (earlier buyers) | The screen saver and automatic lock may not come while Liche runs | Lock your PC with Windows key + L when you step away |
 
-Known issues of Windows 0.1.0, which the store gives you today, are in the [0.1.0 guide](https://github.com/gujo-io/agent-liche-docs/blob/390cc92b9970fdc7c8191cf37b2a653edc4dce7d/docs/troubleshooting.md) (Korean).
+We do not sell the Windows version, and there is no plan for a new one. [Installing and uninstalling on Windows](install-windows.md) covers the file you bought before.
 
 ## When the connection fails
 
@@ -23,7 +23,6 @@ Liche runs the agent you chose (OpenClaw, Claude Code, Codex, Hermes) herself to
 - **리체 시작하기 › 리체를 연결해 주세요** (Start Liche › Please connect Liche, macOS): The chosen agent's row shows the status, and a box below it shows the reason and the command. Click **복사** (Copy) beside the command to copy it.
 - **The chat window** (above the input box): The same reason and command, **복사** (Copy), and **다시 연결** (Reconnect).
 - **리체 설정 › 연결** (Liche Settings › Connections): The status appears beside the agent's name, with the reason in one line below it. **연결 설정 열기** (Open connection settings) opens the connection screen above.
-- **연결 설정** (Connection settings, Windows 0.2.0): The reason, the command, and **다시 연결** appear under the card of the agent being connected.
 
 ### Status names
 
@@ -108,27 +107,23 @@ Create a diagnostic file with **리체 설정 › 리체 정보 › 진단 파�
 
 ## Installation and launch
 
-### Windows shows "Windows protected your PC"
+### (Earlier Windows buyers) Windows shows "Windows protected your PC"
 
-The 0.2.0 Windows release is not code-signed, so SmartScreen shows **Unknown publisher** on first launch (Korean: **알 수 없는 게시자**). Check that the file came from the Gujo store, then click **More info**, followed by **Run anyway** (Korean: **추가 정보**, then **실행**). See [Windows installation](install-windows.md#when-windows-protected-your-pc-appears-smartscreen) for detailed steps and how to check the download's SHA-256. Do not run files from unknown sources or files Microsoft Defender detects as dangerous.
+The Windows version is not code-signed, so SmartScreen shows **Unknown publisher** on first launch (Korean: **알 수 없는 게시자**). Check that the file came from the Gujo store, then click **More info**, followed by **Run anyway** (Korean: **추가 정보**, then **실행**). See [Windows installation](install-windows.md#when-windows-protected-your-pc-appears-smartscreen) for detailed steps and how to check the download's SHA-256. Do not run files from unknown sources or files Microsoft Defender detects as dangerous.
 
-### Windows shows a firewall dialog
+### (Earlier Windows buyers) Windows shows a firewall dialog
 
-Retail Liche does not open incoming-connection ports, so firewall permission is unnecessary. If a dialog asks to allow incoming connections for the Liche character program, do not allow it. Check the file source and version, then contact support. For dialogs from a separately installed agent, check that program's guidance.
+On first run, Windows Firewall asks whether to allow "UnrealGame" on the network. That prompt comes from a diagnostics feature of Unreal Engine in the Windows version. Liche's character and chat do not use it, so you can click **Cancel** (Korean: **취소**) and everything keeps working. For dialogs from a separately installed agent, check that program's guidance.
 
 ### The app will not open on macOS
 
-The 0.2.0 macOS release is Developer ID signed and notarized by Apple. On first launch, the confirmation says "“Agent Liche” is an app downloaded from the Internet. Are you sure you want to open it?" and "Apple checked it for malicious software and none was detected." Click **Open**. A warning that the developer cannot be verified or the app is damaged may mean you received a different file. Check that it came from the Gujo store and send support the warning's wording. See [macOS installation](install-mac.md#gatekeeper-confirmation).
+The macOS app is Developer ID signed and notarized by Apple. On first launch, the confirmation says "“Agent Liche” is an app downloaded from the Internet. Are you sure you want to open it?" and "Apple checked it for malicious software and none was detected." Click **Open**. A warning that the developer cannot be verified or the app is damaged may mean you received a different file. Check that it came from the Gujo store and send support the warning's wording. See [macOS installation](install-mac.md#gatekeeper-confirmation).
 
-The app does not open on Intel Macs. Version 0.2.0 supports only Apple Silicon Macs.
+The app does not open on Intel Macs. Only Apple Silicon Macs are supported.
 
 ### macOS asks for permissions
 
 Liche herself asks only for notifications and, when using emotion judgment, keychain access. The first time you open the app from an external drive, macOS also asks about removable volume access; the chat window does not start until you answer, so click **Allow** (Korean: **허용**) or move the app to Applications. Other requests, such as Documents folder access, usually come from the connected agent. The agent pauses until you respond, so answer first. See [macOS installation](install-mac.md#4-permissions-macos-may-request) for which dialogs appear and why.
-
-### There are two Liches after launching a new version on Windows
-
-If the old version is still running, it may appear alongside the new one. Quit both, then open only the new version. Always quit the old version before updating.
 
 ## Connections
 
@@ -249,16 +244,10 @@ After more than 20 seconds without changes, Liche automatically lowers rendering
 4. Notifications for the current conversation stay quiet while you view chat. To always receive them, turn on **리체를 보고 있을 때도 알림** (Notify even while viewing Liche).
 5. If Windows 11 **방해 금지** (Do not disturb) turns on automatically "게임을 플레이할 때" (When playing a game), Windows may treat Liche as a game and hide banners. Notifications remain in Notification Center. Turn off that option under **설정 › 시스템 › 알림 › 자동으로 방해 금지 켜기** (Settings › System › Notifications › Turn on do not disturb automatically).
 
-## After updating
-
-### Chat history and settings disappeared after an update (Windows)
-
-This happens when you switch from 0.1.0 to 0.2.0 on Windows. It does not apply to macOS, where 0.2.0 is the first edition. The update that renames Lize to Liche starts like a fresh installation. Old history and settings are not deleted. They remain in the old `LizeWidget` and `Lize` folders, but the new version does not read them. Copy any guide files you need from the old guide folder to the new one yourself. See [Updating](updates.md).
-
 ## What to include when contacting support
 
 - Operating system and version, such as Windows 11 24H2 or macOS 26.5
-- Version line under **리체 설정 › 리체 정보** (Liche Settings › About Liche), such as `버전 0.2.0 (date · commit)` (Version 0.2.0 (date · commit))
+- Version line under **리체 설정 › 리체 정보** (Liche Settings › About Liche), such as `버전 <number> (date · commit)` (Version <number> (date · commit))
 - Connected agent and its version
 - What you did, what happened, and the exact wording shown on-screen
 - If possible, attach the desktop `Liche-diagnostics-날짜-시각.zip` made with **리체 설정 › 리체 정보 › 진단 파일 만들기** (Liche Settings › About Liche › Create diagnostic file). It contains logs, settings, recent crash reports, version, and display information. It excludes chat history, attachments, JEV key files, and memory dumps. It redacts chat text, keys, tokens, and user paths in logs. It is not sent automatically. **Open and check it yourself** before sending.
