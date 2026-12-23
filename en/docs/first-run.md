@@ -12,11 +12,11 @@ On a Mac that had the earlier `Agent Liche.app`, the screen **Bring over from th
 
 ### 1. Connecting an AI
 
-Liche's replies come from the AI agent you connect. She looks for agents on this Mac and shows the easiest way first.
+Liche's replies come from the AI agent you connect. She looks for agents on this Mac. If exactly one is ready to use, she connects it herself and goes on to the next step. Otherwise she shows the easiest of the ways below first.
 
 | What you see | What to do |
 | --- | --- |
-| **Use this computer's AI** | Select the agent she found and click **Connect**. Your existing sign-in is used |
+| **Use this computer's AI** | Several agents are ready. Select one and click **Connect**. Your existing sign-in is used |
 | **Install and connect** | Install the connector for Claude Code or Codex with a button and connect at once. No administrator password is needed. If Node.js is missing, install it with **Get Node.js**, then click **Look again** |
 | **Sign in** | Only the sign-in is left. For Codex, click **Sign in with ChatGPT** and a browser opens. For other agents, copy the command you see and run it in Terminal |
 
@@ -53,7 +53,7 @@ Type in the box at the bottom of the work window and press `Enter` to send.
 - **Stop an answer:** Click **Stop**. "멈췄어요" (stopped) stays at that place.
 - **Say more while she answers:** If your agent supports it, **Add to answer** adds your text to the current answer. Otherwise your text stays as a draft.
 - **New conversation:** The agent forgets the earlier conversation and starts fresh. The earlier chat stays in the window.
-- **Approval requests:** When the agent wants to edit a file or run a command, you see **Approval request** with **Allow once** and **Reject**. Liche never allows anything by herself. See [Approval requests](agents.md#approval-requests).
+- **Approval requests:** When the agent wants to edit a file or run a command, you see the name of that task with **Allow once** and **Reject**. Liche never allows anything by herself. See [Approval requests](agents.md#approval-requests).
 - **Changed files:** Files that the agent made or edited appear under the answer. Click a file to preview it. **Open** and **Show in Finder** are there too.
 
 After you restart the app or your Mac, the agent continues the same conversation. If it cannot, you see "앞 대화를 이어받지 못해 새로 시작했어요." (could not continue, so she started a new one), and the agent does not know the earlier messages.

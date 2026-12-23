@@ -74,7 +74,7 @@ The Windows version connects to Hermes only.
 
 ## Approval requests
 
-When the agent asks before using a tool, the work window shows **Approval request** with **Allow once** and **Reject**.
+When the agent asks before using a tool, the work window shows the name of that task with **Allow once** and **Reject**.
 
 - Your answer covers **this one time**. Liche never makes a lasting rule such as "always allow".
 - She waits until you answer. If you click **Stop** or the connection drops, open requests are cancelled.

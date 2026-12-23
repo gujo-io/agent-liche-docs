@@ -11,7 +11,7 @@ When you register a folder, Liche finds its file names and Markdown text, and yo
 1. Click **Folders › Add folder** and choose a folder.
 2. If macOS asks whether Liche may access it, click **Allow**.
 
-Liche puts a small marker folder named `.liche` inside and builds an index. She does not change your other files. To unregister the folder, click **Remove lich** in the explorer. This deletes only the marker and leaves your files.
+Liche puts a small marker folder named `.liche` inside and adds the line `.liche/` to `.gitignore`, so that git skips the marker. If there is no `.gitignore`, she creates one. The index stays in the app's own data folder. She does not change your other files. To unregister the folder, click **Remove lich** in the explorer. This deletes only the marker and leaves the line in `.gitignore` and your other files.
 
 Liche does not read build output, caches, repository data, or folders with private keys and credentials.
 
