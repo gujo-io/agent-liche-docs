@@ -2,106 +2,111 @@
 
 [Guide home](../README.md) · [한국어](../../docs/install-mac.md)
 
+The work window can be shown in English. This guide uses its English labels. To switch, open **설정 › 언어·알림 › 화면 언어** (Settings › Language and notifications › UI language).
+
 ## What you need
 
-- **Only Apple Silicon (M1 or later) Macs are supported. Intel Macs are not supported.**
-- macOS 14 or later. Pre-release testing used macOS 26 and 27.
-- 16 GB of memory is recommended; 8 GB is the minimum. On laptops, we recommend **절약** (Power saving) under **리체 설정 › 성능** (Liche Settings › Performance).
-- Storage: about 0.5 GB for the app (about 0.7 GB free while the downloaded zip is still there).
-- An AI agent installed and signed in separately. See [Connecting an agent](agents.md).
+- A Mac from the [supported systems](../README.md#supported-systems). **Intel Macs are not supported.**
+- The memory and storage listed under system requirements on the [store product page](https://app.gujo.io/products/287?lang=en). While you extract the app, you also need room for the zip file.
+- An account for the AI agent you want to connect. See [Connecting an agent](agents.md) for your options.
 
-On a Retina screen, the card and the Liche Settings window are drawn sharply at the screen's own pixels. Liche's 3D image follows the performance profile ([Performance](settings.md#performance)).
+If you use the earlier `Agent Liche.app`, first read [Moving from the earlier Agent Liche](updates.md#moving-from-the-earlier-agent-liche).
 
 ## 1. Downloading
 
-Sign in to the Gujo store and download the macOS zip (`Agent-Liche-<version>-mac.zip`) from your library. Double-click it in Finder to extract **`Agent Liche.app`**. The same product purchase includes both Windows and macOS files.
-
-If you extract it with another archive app or the `unzip` command, a `__MACOSX` folder may appear next to the app. It only holds information macOS attached to the files, so you can delete it. Double-clicking in Finder (Archive Utility) does not create it.
+Sign in to the Gujo store and download the macOS zip file from your library. Double-click it in Finder to get **`GUJO Agent Liche.app`**. One purchase includes both the Windows and macOS files.
 
 ### Checking your download (optional)
 
-Each file's name, size, and SHA-256 value are listed under **Version history** on the [store product page](https://app.gujo.io/products/287?lang=en). The store shows them from the files it publishes, so this guide does not repeat them.
-
-Run this command in Terminal to get your download's SHA-256 (replace `<version>` with the one in your file's name, and change the path if you saved it elsewhere). If it differs from the value on the product page, do not open the app. Contact support.
+The name, size, and SHA-256 value of each file are under **Version history** on the [store product page](https://app.gujo.io/products/287?lang=en). To see the SHA-256 value of your file, run this command in Terminal. Replace `<downloaded file>` with the name of the zip file. If the values differ, do not open the file, and tell support.
 
 ```sh
-shasum -a 256 ~/Downloads/"Agent-Liche-<version>-mac.zip"
+shasum -a 256 ~/Downloads/"<downloaded file>"
 ```
 
 ## 2. Moving to Applications
 
-In Finder, drag `Agent Liche.app` to **Applications**. This keeps it in a consistent location for automatic startup and updates. After moving it, you can delete the zip from Downloads.
+In Finder, drag `GUJO Agent Liche.app` to **Applications**. After that, you can delete the zip file from Downloads.
 
-If you run it from an external drive (a removable volume), macOS first asks whether it may access the removable volume, and the chat window does not start until you answer. We recommend moving the app to Applications. To use it from the external drive, click **Allow** (Korean: **허용**) in that dialog.
+If you open the app from an external drive, macOS asks whether it may access a removable volume, and the app waits until you answer. Click **Allow**, or move the app to Applications and open it there.
 
 ## 3. Opening for the first time
 
-1. Double-click **Agent Liche** in Applications.
-2. A confirmation says that Agent Liche was downloaded from the Internet. Read the [Gatekeeper guidance](#gatekeeper-confirmation) below, then click **Open**.
-3. Connect an agent by following [First run](first-run.md). Liche's replies come from the connected AI agent.
+1. Double-click **GUJO Agent Liche** in Applications.
+2. macOS asks whether to open an app downloaded from the internet. Read [Gatekeeper confirmation](#gatekeeper-confirmation) below, then click **Open**.
+3. Connect an agent as described in [First run](first-run.md).
 
 ### Gatekeeper confirmation
 
-**The macOS app is signed with Apple Developer ID and notarized by Apple.** On first launch, macOS Gatekeeper therefore shows only the usual confirmation: "“Agent Liche” is an app downloaded from the Internet. Are you sure you want to open it?" It also says, "Apple checked it for malicious software and none was detected." Click **Open**. This confirmation appears only the first time.
+**The Mac version is signed with an Apple Developer ID and notarized by Apple.** When you open it for the first time, Gatekeeper only asks whether to open an app downloaded from the internet. The dialog also says that Apple checked the app for malicious software and found none. Click **Open**. The dialog appears only once.
 
-If you see either warning below, the file may not be the correct one. Do not open it. Send support the wording and where you downloaded it.
+If you see one of these warnings, the file may not be genuine. Do not open it. Tell support the exact text and where you got the file.
 
-- A warning that the developer cannot be verified, or that Apple cannot check it for malicious software
+- A warning that the developer cannot be verified, or that Apple cannot check the app for malicious software
 - A warning that the app is damaged
 
-Do not disable security features or bypass checks with commands such as `xattr`. A notarized app does not need this.
+Do not turn off security features or skip the check with commands such as `xattr`. A notarized app does not need them.
 
 ## 4. Permissions macOS may request
 
-Liche itself does not request Screen Recording, Accessibility, Input Monitoring, or Documents folder permission at startup. Its guide folder is also in your home folder (`~/Liche`), which needs no permission.
+Liche herself does not ask for Screen Recording, Accessibility, or Input Monitoring.
 
-| Request | When it appears and how to respond |
+| Request | When it appears and how to answer |
 | --- | --- |
-| Agent Liche notifications | Asked when Liche first sends a notification. Choose **Allow** to receive notifications. Change this later under **System Settings › Notifications › Agent Liche** |
-| Removable volume access | Asked only the first time you open the app from an external drive. The chat window does not start until you answer. Choose **Allow** (Korean: **허용**), or move the app to Applications and open it there |
-| Keychain access for `liche-judge` | May appear when saving or reading a JEV key. Check that the requesting program is `liche-judge`, then choose **허용** or **항상 허용** (Always Allow). Because the app is signed, later versions from the same developer reuse this permission |
-| Permissions for the connected agent | Requests such as Documents folder access come from that agent. Check the request and the program before responding |
+| Notifications from GUJO Agent Liche | When you click **Allow notifications** in the first setup. Change it later in **System Settings › Notifications** |
+| Access to a removable volume | When you open the app from an external drive or register a folder on one. The app waits until you answer |
+| Access to Documents, Desktop, or Downloads | When you [register a folder](folders.md) inside them, or when an agent reads or writes files there. Click **Allow** if Liche may read that folder |
+| Permissions of the connected agent | Requests from the agent's own program. Check the program and the request, then answer |
+
+These dialogs can be hidden behind other windows, and work stops until you answer. If the work window says **No word yet**, look for a hidden dialog.
 
 ## 5. Starting automatically at login
 
-1. Turn on **리체 설정 › 일반 › 컴퓨터를 켜면 리체도 시작** (Liche Settings › General › Start Liche when the computer starts).
-2. If a notice says approval is needed in Login Items, click **시스템 설정 열기 ›** (Open System Settings ›) and allow Agent Liche under **General › Login Items**. Depending on your macOS version, the page may be called **Login Items & Extensions**.
-3. You are done when **macOS 로그인 항목에 켜져 있어요.** (Enabled in macOS Login Items.) appears.
+Turn **Start Liche when the computer starts** on or off in the last step of the first setup or under **Settings › Start with the computer**. When it is on, Liche starts when you log in to your Mac.
 
-If **macOS가 이 앱을 찾지 못했어요.** (macOS could not find this app.) appears, move `Agent Liche.app` to Applications, then turn the switch off and on again. Turn the same switch off to disable automatic startup.
+If you turn off Liche's background item under **System Settings › General › Login Items**, she does not start by herself. The list may show the item as Agent Liche.
 
 ## 6. Quitting
 
-Right-click the Agent Liche icon in the Dock and choose **종료** (Quit). You can also press `⌘Q` when Agent Liche is the active app. The chat window quits too.
+Click **⋯** at the top right of the card and choose **리체 끝내기** (Quit Liche). The same item is in the app menu and in the menu you get by right-clicking the Dock icon. When the work window is in front, you can also press `⌘Q`. Closing the work window only hides it. Liche keeps running.
 
 ## 7. Uninstalling
 
-1. While Liche is running, turn off **컴퓨터를 켜면 리체도 시작** (Start Liche when the computer starts).
-2. If you used JEV, click **키 지우기** (Delete key) in the key window. If you already deleted the app, follow [Deleting the keychain item](#deleting-the-keychain-item) below.
-3. Quit Liche and move `Agent Liche.app` from Applications to the Trash.
-4. Copy any files you need first. In Finder, use `⌘⇧G` to open and delete each path below. Skip folders that do not exist. **Deleted conversations and files you created cannot be recovered.**
-5. If a login item remains, also remove it under **System Settings › General › Login Items**.
+1. Click **Settings › About › Clean up before removing…**, then **Clean up**. This stops Liche's service and removes her from login. Your chats and settings stay.
+2. Click **Quit Liche**.
+3. Move `GUJO Agent Liche.app` from Applications to the Trash.
+4. To delete your chats and settings too, first copy any files you need. Then open each location below with `⌘⇧G` in Finder and delete it. Skip folders that do not exist. **Deleted chats and files cannot be recovered.**
 
 | Location | Contents |
 | --- | --- |
-| `~/Library/Application Support/LicheWidget` | Chat history and attachments, saved connection, widget settings `settings.json`, display/notification/performance settings, JEV status, and logs |
-| `~/Library/Application Support/Epic/LicheWidget` | Card position, size, and pin state |
-| `~/Liche` | Guide files (`common.md`, `daily/daily.md`, `developer/developer.md`) and per-mode agent working folders. Check for files you created first |
-| `~/Library/Application Support/Epic/AgentLiche/Saved` | Unreal Engine settings and caches |
-| `~/Library/Logs/AgentLiche` | Engine log folder |
-| `AgentLiche-…`, `LicheInput-…` in `~/Library/Logs/DiagnosticReports` | Any crash reports recorded by macOS |
-| `com.agentliche.jev` in the login keychain | JEV key |
-| `Liche-diagnostics-….zip` on your desktop | Any files made with **진단 파일 만들기** (Create diagnostic file) |
+| `~/Library/Application Support/Liche` | Chat history and attachments, bot and folder chats, the index of registered folders, saved connections, settings, and the card's position and size |
+| `~/Liche` | The texts of Liche and your bots (`bots`) and the agent's working folder for each mode (`daily`, `developer`). First check for files that the agent made |
+| `~/Library/Logs/Liche` | Logs |
+| `io.gujo.liche.…` in `~/Library/LaunchAgents`, and `~/.local/bin/liche` | The login items and a link to the command line tool. **Clean up before removing** deletes them, so delete them only if they are still there |
+| `liche…` and `LicheCharacter…` in `~/Library/Logs/DiagnosticReports` | Crash reports from macOS, if any |
+| `Liche-diagnostics-….zip` on the desktop | Files from **Make a diagnostics file**, if any |
 
-Files that macOS creates for each app may also remain. In `~/Library/Preferences`, `~/Library/Caches`, and `~/Library/Saved Application State`, delete any items whose names begin with `com.agentliche.`.
+macOS may keep other files for each app. In `~/Library/Preferences`, `~/Library/Caches`, `~/Library/WebKit`, and `~/Library/Saved Application State`, delete any item whose name starts with `com.agentliche.`
 
-### Deleting the keychain item
+Your agent and the connector installed with the button are separate programs, so they stay when you delete Liche. Remove the connector for Claude Code with `npm uninstall --global --prefix ~/.local @agentclientprotocol/claude-agent-acp`. For Codex, use `@agentclientprotocol/codex-acp` instead.
+
+### What the earlier Agent Liche leaves
+
+If you used the earlier `Agent Liche.app`, these items may remain. Delete them only when you will not go back to it.
+
+| Location | Contents |
+| --- | --- |
+| `~/Library/Application Support/LicheWidget` | The earlier app's chat history, attachments, connection, settings, and logs |
+| `~/Library/Application Support/Epic/LicheWidget` | The earlier card's position and size |
+| `~/Library/Application Support/Epic/AgentLiche/Saved` and `~/Library/Logs/AgentLiche` | The earlier app's engine settings and logs |
+| `common.md`, `daily/daily.md`, and `developer/developer.md` in `~/Liche` | The earlier guide files. The new app only reads them |
+| `com.agentliche.jev` in the login keychain | The key of the earlier emotion judgment (JEV) |
+
+To delete the keychain item:
 
 1. Search for **Keychain Access** in Spotlight and open it.
-2. Select the **로그인** (login) keychain and search for `com.agentliche.jev`.
-3. Right-click the item and choose **삭제** (Delete).
-
-The connected agent is separate from Liche. Deleting the app leaves that program and its data in place.
+2. Select the **login** keychain and search for `com.agentliche.jev`.
+3. Right-click the item and choose **Delete**.
 
 ## Next steps
 
