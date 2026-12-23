@@ -2,6 +2,8 @@
 
 [Guide home](../README.md) · [한국어](../../docs/privacy.md)
 
+> This page describes the Mac version. For Windows, see [Windows version](#windows-version) below.
+
 This page explains what Liche leaves on your computer and when she connects outside it. Personal information for your Gujo account and the store is handled under the [Gujo Privacy Policy](https://account.gujo.io/en/privacy).
 
 ## At a glance
@@ -25,11 +27,11 @@ This page explains what Liche leaves on your computer and when she connects outs
 | Settings and card position | Display, notifications, performance, per-mode clothing, models and thinking depth, position, size, and pin state |
 | Connection settings | Agent program path and launch arguments. Liche does not store the agent's login information or API keys |
 | Guide files | Guides defining Liche's personality, tone, and more. Default guides are included at first, and you can edit them. The agent reads them |
-| JEV key | In the macOS login keychain or a file encrypted for the Windows user account |
+| JEV key | In the macOS login keychain |
 | Diagnostic logs and crash reports | Local records for troubleshooting, such as connection status and errors |
 | Update check record | Last check time and the version information received then (`update-check.json`) |
 
-See [Uninstalling on Windows](install-windows.md#6-uninstalling) or [Uninstalling on macOS](install-mac.md#7-uninstalling) for exact locations and removal steps. You can also open the data folder through **리체 설정 › 일반 › 기록 폴더 › 폴더 열기** (Liche Settings › General › History folder › Open folder).
+See [Uninstalling on macOS](install-mac.md#7-uninstalling) for exact locations and removal steps. You can also open the data folder through **리체 설정 › 일반 › 기록 폴더 › 폴더 열기** (Liche Settings › General › History folder › Open folder).
 
 ## External connections
 
@@ -56,7 +58,15 @@ Liche's MCP connection uses local standard input/output, not a network server. A
 
 - The Liche character-rendering program makes no network connections. Usage statistics collection, remote tracing, and incoming-connection features are excluded from the retail package.
 - Errors may leave crash reports on your computer, but the package does not include a crash-report uploader.
-- No program in the retail package opens listening ports, so no firewall permission dialog should appear.
+- No program in the Mac version opens listening ports, so no firewall permission dialog should appear.
+
+## Windows version
+
+- Chat history, attachments, the connection, and settings are saved on your computer, not uploaded to the seller's servers. For the locations and how to delete them, see [Uninstalling on Windows](install-windows.md#6-uninstalling).
+- Conversations go to the Hermes agent you connect. Hermes may send content to its AI service to create a reply.
+- There is no update check and no emotion judgment (JEV) program, so the first two connections in the table above are not made.
+- A firewall dialog may appear on first run. For the reason and what to do, see [When a firewall dialog appears](install-windows.md#when-a-firewall-dialog-appears).
+- There is no diagnostic file. The `input.log` you send to support is the original log, and sensitive content in it is not masked. Check it yourself before sending.
 
 ## Creating a diagnostic file
 
@@ -81,5 +91,4 @@ When an agent requests permission to use a tool, Liche waits for **승인** (App
 | Everyday and Work chat history, attachments, and Liche's memories | **리체 설정 › 일반 › 초기화…** (Liche Settings › General › Reset…). A confirmation appears first. This cannot be undone |
 | JEV key | [Deleting a key](jev.md#deleting-a-key) |
 | All Liche data | Quit Liche and delete the data folders listed for [Windows](install-windows.md#6-uninstalling) or [macOS](install-mac.md#7-uninstalling) |
-| Data from an earlier version (Windows 0.1.0) | [Cleaning up old folders](updates.md#cleaning-up-old-folders) |
 | Data held by an agent or TypeSafe AI | Follow that service's instructions and privacy policy |

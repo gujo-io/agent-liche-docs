@@ -2,7 +2,7 @@
 
 [Guide home](../README.md) · [한국어](../../docs/updates.md)
 
-Liche tells you when a new version is available, but does not download or install the app automatically. Get updates yourself from the store or Gujo Cloud Apps.
+The Mac version tells you when a new version is available, but does not download or install the app automatically. Get updates yourself from the store or Gujo Cloud Apps.
 
 ## Which version you get
 
@@ -31,7 +31,7 @@ The exact conditions follow the [store product page](https://app.gujo.io/product
 
 ## Checking your current version
 
-Find the version and build information in the version line under **리체 설정 › 리체 정보** (for example, `버전 <number> (date · commit)`). On macOS, Finder's **Get Info** and **About Agent Liche** in the app menu also show the version and build number. Include this information when contacting support.
+On the Mac version, find the version and build information in the version line under **리체 설정 › 리체 정보** (for example, `버전 <number> (date · commit)`). Finder's **Get Info** and **About Agent Liche** in the app menu also show the version and build number. The Windows version does not show its version in the app; use the name of the zip file you downloaded. Include this information when contacting support.
 
 ## Updating on macOS
 
@@ -46,7 +46,7 @@ Settings, chat history, card position, and agent connections carry over.
 
 ## Windows
 
-[Installing and uninstalling on Windows](install-windows.md) covers the Windows file.
+The Windows version does not tell you about new versions. Check **Version history** on the store product page. [Installing and uninstalling on Windows](install-windows.md) covers the Windows file.
 
 ### Cleaning up old folders
 

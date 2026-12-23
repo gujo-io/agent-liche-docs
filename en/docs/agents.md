@@ -2,6 +2,8 @@
 
 [Guide home](../README.md) · [한국어](../../docs/agents.md)
 
+> The Windows version connects to **Hermes only**. See [Connecting on Windows](#connecting-on-windows). Everything else here describes the Mac version.
+
 Liche does not create replies herself. **The AI agent you connect creates the replies.** Liche displays the conversation and reacts with expressions and gestures. Install the agent separately.
 
 ## Read this first
@@ -10,19 +12,18 @@ Liche does not create replies herself. **The AI agent you connect creates the re
 - **Connections use ACP.** ACP (Agent Client Protocol) is an open way to talk with agents. Claude Code connects through the `claude-agent-acp` adapter, and Codex through `codex-acp`.
 - **Conversations go to the agent.** The agent may send content to its AI service to create a reply. Read [Privacy and data](privacy.md).
 - **Finish signing in and initial setup first.** Follow the agent's official instructions to finish login and model setup before Liche can receive replies.
-- Windows Liche connects to agents installed on Windows. **Agents installed only inside WSL are not supported.** Choose an agent installed as a Windows executable.
 - Choose models and thinking depth separately for each mode under **리체 설정 › 모드 › 일상(또는 업무) › 대화** (Liche Settings › Modes › Everyday (or Work) › Chat). See [Liche Settings](settings.md#models-and-thinking-depth-for-each-mode).
 
 ## Available agents
 
 | Agent | ACP command Liche runs | macOS | Windows |
 | --- | --- | --- | --- |
-| Claude Code | `claude-agent-acp` | Select under **이 컴퓨터에서 찾은 연결** (Connections found on this computer) in first-run setup | Select under **다른 에이전트** (Other agents) in **연결 설정** (Connection settings) |
-| Codex | `codex-acp` | Select under **이 컴퓨터에서 찾은 연결** in first-run setup | Select under **다른 에이전트** in **연결 설정** |
-| OpenClaw | `openclaw acp` | Select under **이 컴퓨터에서 찾은 연결** in first-run setup | Select under **다른 에이전트** in **연결 설정** |
-| Hermes | `hermes-acp` | Select under **이 컴퓨터에서 찾은 연결** in first-run setup | Hermes card in **연결 설정** |
-| Other ACP agents | The project's ACP launch command | **에이전트로 연결하기** (Connect through an agent) | `LicheInput.exe --connect` ([below](#connecting-another-agent-on-windows)) |
-| **리체 브릿지** (Liche Bridge) | Separate program | Not included in the retail package. Listed only if installed separately | Not included in the retail package. Its card appears only if installed separately |
+| Claude Code | `claude-agent-acp` | Select under **이 컴퓨터에서 찾은 연결** (Connections found on this computer) in first-run setup | Not available |
+| Codex | `codex-acp` | Select under **이 컴퓨터에서 찾은 연결** in first-run setup | Not available |
+| OpenClaw | `openclaw acp` | Select under **이 컴퓨터에서 찾은 연결** in first-run setup | Not available |
+| Hermes | `hermes-acp` | Select under **이 컴퓨터에서 찾은 연결** in first-run setup | Hermes card in **연결 설정** (Connection settings) |
+| Other ACP agents | The project's ACP launch command | **에이전트로 연결하기** (Connect through an agent) | Not available |
+| **리체 브릿지** (Liche Bridge) | Separate program | Not included in the retail package. Listed only if installed separately | Not included in the retail package |
 
 Liche launches and talks to all agents in the same way, through ACP. Each project sets its own installation, login, and model usage requirements, which may change. Check first that the official project supports your operating system.
 
@@ -36,7 +37,7 @@ The Claude Code and Codex ACP adapters, and OpenClaw, require Node.js/npm. Insta
 
 - The Claude ACP adapter requires Node.js 22 or later.
 - The current OpenClaw release requires **24.x from 24.22.1 onward, or 26.12.1 or later**. We recommend Node.js 26.13.0 if you use several agents together.
-- Check your installation in Terminal (macOS) or PowerShell (Windows).
+- Check your installation in Terminal.
 
 ```sh
 node -v
@@ -45,7 +46,7 @@ npm -v
 
 ### Claude Code + claude-agent-acp
 
-1. Follow the macOS or Windows steps in the [official Claude Code installation guide](https://code.claude.com/docs/en/setup). Open Claude Code and sign in.
+1. Follow the macOS steps in the [official Claude Code installation guide](https://code.claude.com/docs/en/setup). Open Claude Code and sign in.
 2. With Node.js/npm ready, install the ACP adapter.
 
 ```sh
@@ -80,7 +81,7 @@ npm install -g openclaw@latest --allow-scripts=openclaw
 npm install -g openclaw@latest
 ```
 
-After installation, follow the official instructions to set up the model, authentication, and Gateway. `openclaw acp` is a built-in connection feature and needs a working Gateway. See the [official ACP guide](https://docs.openclaw.ai/cli/acp) and [Windows guide](https://docs.openclaw.ai/platforms/windows).
+After installation, follow the official instructions to set up the model, authentication, and Gateway. `openclaw acp` is a built-in connection feature and needs a working Gateway. See the [official ACP guide](https://docs.openclaw.ai/cli/acp).
 
 ### Hermes + hermes-acp
 
@@ -95,18 +96,18 @@ This guide does not provide a separate command for installing the Hermes ACP ext
 If no agent is installed, Liche shows installation steps, commands to copy, and an **설치 안내** (Installation guide) link. **Liche does not install the agent for you.**
 
 - **macOS:** Under **리체를 연결해 주세요** (Please connect Liche) in first-run setup, click a row marked **설치 안 됨** (Not installed). Click **복사** (Copy) beside a command and run it in Terminal. Liche checks again about every five seconds.
-- **Windows:** Click **설치 방법 보기** (View installation steps) under **연결 설정 › 다른 에이전트** (Connection settings › Other agents). For Hermes, open the guide from its card. After installation, use **다시 확인** (Check again) to search.
+- **Windows:** There is no installation helper. After installing Hermes, click **다시 확인** (Check again) in **연결 설정** (Connection settings).
 - Once the agent is shown as installed, click its **연결하기** (Connect) button.
 
 The helper guides you through the following steps. Installation commands come from the official projects and may change. Check their latest official requirements too.
 
-| What to prepare | macOS | Windows PowerShell |
-| --- | --- | --- |
-| Node.js/npm | With Homebrew, `brew install node`. For an old version, `brew upgrade node`, or use the [official download](https://nodejs.org/en/download) | `winget install OpenJS.NodeJS` or the [official download](https://nodejs.org/en/download) |
-| OpenClaw | `npm install -g openclaw@latest --allow-scripts=openclaw` | Same as macOS |
-| Claude Code | `curl -fsSL https://claude.ai/install.sh \| bash`, then `npm install -g @agentclientprotocol/claude-agent-acp` | `irm https://claude.ai/install.ps1 \| iex`, then `npm install -g @agentclientprotocol/claude-agent-acp` |
-| Codex ACP | `npm install -g @agentclientprotocol/codex-acp` | Same as macOS |
-| Hermes base installation | `curl -fsSL https://hermes-agent.nousresearch.com/install.sh \| bash` | `irm https://hermes-agent.nousresearch.com/install.ps1 \| iex` |
+| What to prepare | macOS |
+| --- | --- |
+| Node.js/npm | With Homebrew, `brew install node`. For an old version, `brew upgrade node`, or use the [official download](https://nodejs.org/en/download) |
+| OpenClaw | `npm install -g openclaw@latest --allow-scripts=openclaw` |
+| Claude Code | `curl -fsSL https://claude.ai/install.sh \| bash`, then `npm install -g @agentclientprotocol/claude-agent-acp` |
+| Codex ACP | `npm install -g @agentclientprotocol/codex-acp` |
+| Hermes base installation | `curl -fsSL https://hermes-agent.nousresearch.com/install.sh \| bash` |
 
 Hermes also needs the ACP extra after the base installation. For the default source installation on macOS, run the following two commands in order. If you changed the installation location or Python environment, do not copy them unchanged. Follow the [official ACP guide](https://hermes-agent.nousresearch.com/docs/user-guide/features/acp). On Windows, follow that guide's Windows steps.
 
@@ -126,25 +127,14 @@ Choose under **리체를 연결해 주세요** in first-run setup. If you closed
 
 ## Connecting on Windows
 
-In **연결 설정**, choose the Hermes card or OpenClaw, Claude Code, or Codex under **다른 에이전트**. If not installed, check the helper's official instructions first. You are done when **연결됨** (Connected) appears.
+The Windows version connects to Hermes only.
 
-### Connecting another agent on Windows
-
-For an ACP agent not in the list, pass `--connect` to the chat window program, `LicheInput.exe`. Liche saves that command and uses the same agent next time.
-
-1. Leave Liche running.
-2. Find the path to `LicheInput.exe` under `AgentLiche\Binaries\Win64` in the package.
-3. In PowerShell, replace the path and command after `--` in this example, then run it.
-
-```powershell
-& "<package folder>\AgentLiche\Binaries\Win64\LicheInput.exe" --connect -- claude-agent-acp
-```
-
-A response beginning with `Connected` means the connection succeeded. Liche will not switch while waiting for a reply or while an approval request remains.
+1. Install Hermes and its [ACP extra](#hermes--hermes-acp) on Windows, then finish login and model setup. **Hermes installed only inside WSL cannot be connected.**
+2. Click the Hermes card in the [connection settings window](first-run.md#windows-connection-settings). You are done when **연결됨** (Connected) appears.
 
 ## What agents can do
 
-- **Chat:** Continue separate Everyday and Work conversations. Per-mode working folders are `~/Liche/<모드>` on macOS and `Documents\Liche\<모드>` on Windows.
+- **Chat:** Continue separate Everyday and Work conversations. Per-mode working folders are `~/Liche/<모드>`. On the Windows version, Hermes works in `Documents\Lize`.
 - **Approval requests:** Choose **승인** (Approve) or **거절** (Reject) before tool use. Liche does not approve automatically. See [Approval requests](#approval-requests) below.
 - **Long tool tasks:** While the agent uses tools, the two-minute "응답이 없어요" (No response) limit does not apply. Liche stops waiting only after 30 minutes without an update. The chat shows "작업 중이에요 · 경과 시간" (Working · elapsed time). See [Reply waiting times](first-run.md#reply-waiting-times).
 - **Long replies:** Text is shown as the agent sends it. Even a long paragraph without blank lines appears line by line instead of all at once at the end.

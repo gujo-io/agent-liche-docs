@@ -2,6 +2,8 @@
 
 [Guide home](../README.md) · [한국어](../../docs/first-run.md)
 
+> Apart from the Windows connection settings, this page describes the Mac version. For Windows, see [Differences from the Mac version](install-windows.md#differences-from-the-mac-version).
+
 The first time you launch Liche, she guides you through connecting an agent. On Windows, follow [Windows: connection settings](#windows-connection-settings) below.
 
 ## Liche cries when she cannot connect
@@ -74,10 +76,10 @@ If there is no chat history, Liche speaks first. Write in the input field at the
 | The agent is using tools (reading/editing files, running commands, waiting for approval, and so on) | **No two-minute limit.** Stops only after **30 minutes** without an update | Shows time since sending, such as "작업 중이에요 · 3분 12초" (Working · 3 minutes 12 seconds). After 30 minutes without an update, shows "작업이 30분 넘게 아무 소식이 없어서 기다리기를 멈췄어요" (I stopped waiting because there has been no update on the task for over 30 minutes) |
 
 - Every tool progress update restarts the 30-minute timer. Liche keeps waiting for long builds or tests as long as updates continue.
+- The 30-minute limit during tool use is in the Mac version only. The Windows version uses the two-minute rule during tool use too.
 - The tool timeout applies to ACP agents such as Claude Code, Codex, OpenClaw, and Hermes. Liche Bridge connections use only the two-minute rule.
 - If 30 minutes does not suit you, set the environment variable `LICHE_INPUT_TOOL_TIMEOUT_MINUTES` to a number of minutes from 2 to 1440 (24 hours). Liche reads it once at startup.
-  - Windows: In the user variables under **Settings › System › About › Advanced system settings › Environment Variables**, add the name `LICHE_INPUT_TOOL_TIMEOUT_MINUTES` with a value such as `60`, then restart Liche.
-  - macOS: Run `launchctl setenv LICHE_INPUT_TOOL_TIMEOUT_MINUTES 60` in Terminal, then restart Liche. This value is cleared when you restart your Mac.
+  - Run `launchctl setenv LICHE_INPUT_TOOL_TIMEOUT_MINUTES 60` in Terminal, then restart Liche. This value is cleared when you restart your Mac.
 - You can stop waiting at any time with **■ 중지**.
 
 ## Basic controls
@@ -86,8 +88,8 @@ If there is no chat history, Liche speaks first. Write in the input field at the
 | --- | --- |
 | Reveal icons | Hover briefly over **⋯** (More) at the top right of the card. Icons unfold below it |
 | Pin Liche above other windows | Click **고정핀** (Pin) among the unfolded icons. Click again to unpin |
-| Move the card | Drag the **위치이동** (Move) icon. You can also hold `⌥` (macOS) or `Alt` (Windows) and drag anywhere on the card where Liche is visible |
-| Resize the card | Drag inside a rounded corner of the glass card. Size ranges from 60% to 160%. Right-click while dragging to cancel. After releasing, briefly visible **100%로** (Reset to 100%) restores the original size |
+| Move the card | Drag the **위치이동** (Move) icon. On the Mac version you can also hold `⌥` and drag anywhere on the card where Liche is visible |
+| Resize the card | On Windows, drag the **크기조절** (Resize) icon. On the Mac version, drag inside a rounded corner of the glass card. Size ranges from 60% to 160%. Right-click while dragging to cancel. After releasing, briefly visible **100%로** (Reset to 100%) restores the original size |
 | Detach or attach the chat window | Use the attach/detach button in the chat header, or choose under **리체 설정 › 창 › 대화창 배치** (Liche Settings › Window › Chat layout). The same area also has **대화창 스타일** (Chat window style): **떠 있는 창** (floating window) or a bordered classic window |
 | Open settings | Click **설정** (Settings), the gear among the unfolded icons, to open **리체 설정** (Liche Settings). The gear in the chat header goes directly to model and thinking-depth settings for the current mode |
 | Switch between Everyday and Work | Click the speech-bubble icon (Everyday) or the `</>` icon (Work) at the top of the chat window |
