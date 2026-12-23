@@ -10,6 +10,7 @@
 
 - Windows 11 64비트(x64) PC. **Windows 10과 ARM 기반 Windows는 지원하지 않습니다.**
 - DirectX 12를 지원하는 그래픽 카드.
+- Windows 판에는 Microsoft Visual C++ 재배포 가능 패키지(x64)도 설치되어 있어야 합니다.
 - 메모리 16 GB를 권하고, 최소 8 GB가 필요합니다.
 - 내려받은 zip 파일과 풀린 폴더를 함께 둘 여유 공간 1 GB 이상.
 - 별도로 설치하고 로그인한 AI 에이전트 Hermes. 연결하는 순서는 [처음 실행](first-run.md#windows-연결-설정-창)에 있습니다.
@@ -50,7 +51,7 @@ Get-FileHash -Algorithm SHA256 "$env:USERPROFILE\Downloads\Liche-0.1.0-windows-x
 
 1. 맨 위의 **`Liche.exe`**를 더블클릭합니다. `a001_Cartoon\Binaries\Win64` 안의 파일을 찾아 실행할 필요는 없습니다.
 2. **"Windows의 PC 보호"** 창이 뜨면 아래 [SmartScreen 안내](#windows의-pc-보호-창이-뜰-때-smartscreen)를 따릅니다.
-3. PC에 Visual C++ 런타임이 없으면 "The following component(s) are required to run this program … Would you like to install them now?"라는 창이 뜹니다. **예**를 누르면 패키지에 들어 있는 Microsoft Visual C++ 재배포 패키지가 설치됩니다.
+3. 'The following component(s) are required to run this program: Microsoft Visual C++ 2015-2022 Redistributable (x64)'라는 창이 뜨고 리체가 실행되지 않으면, Microsoft의 https://aka.ms/vc14/vc_redist.x64.exe 파일을 받아 설치한 뒤 다시 실행합니다. 설치 창에는 'Microsoft Visual C++ v14 Redistributable (x64)'라고 나오며, 같은 패키지입니다. 설치할 때 관리자 승인이 필요합니다.
 4. 바탕 화면에 유리 카드와 대화창이 나타납니다.
 5. [처음 실행](first-run.md#windows-연결-설정-창)에 따라 에이전트를 연결합니다. 리체의 대답은 연결한 AI 에이전트가 만듭니다.
 

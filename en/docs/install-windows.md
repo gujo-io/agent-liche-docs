@@ -10,6 +10,7 @@ This page covers the Windows file 0.1.0 (`Liche-0.1.0-windows-x64.zip`). Feature
 
 - A Windows 11 64-bit (x64) PC. **Windows 10 and ARM-based Windows are not supported.**
 - A graphics card that supports DirectX 12.
+- The Windows version also needs the Microsoft Visual C++ Redistributable (x64) installed.
 - 16 GB of memory is recommended; 8 GB is the minimum.
 - At least 1 GB of free space for both the downloaded zip file and the extracted folder.
 - The AI agent Hermes, installed and signed in separately. [First run](first-run.md#windows-connection-settings) shows how to connect it.
@@ -50,7 +51,7 @@ The main files sit like this. The folder also holds notices and file lists.
 
 1. Double-click **`Liche.exe`** at the top level. You do not need to find and run the files inside `a001_Cartoon\Binaries\Win64`.
 2. If **"Windows protected your PC"** appears (Korean: "Windows의 PC 보호"), follow the [SmartScreen instructions](#when-windows-protected-your-pc-appears-smartscreen) below.
-3. If your PC lacks the Visual C++ runtime, a dialog says "The following component(s) are required to run this program … Would you like to install them now?" Click **Yes** (Korean Windows: **예**) to install the Microsoft Visual C++ Redistributable included in the package.
+3. If a window says "The following component(s) are required to run this program: Microsoft Visual C++ 2015-2022 Redistributable (x64)" and Liche does not start, download https://aka.ms/vc14/vc_redist.x64.exe from Microsoft, install it and run Liche again. The installer calls itself "Microsoft Visual C++ v14 Redistributable (x64)"; it is the same package. Installing it needs administrator approval.
 4. The glass card and chat window appear on your desktop.
 5. Connect an agent by following [First run](first-run.md#windows-connection-settings). Liche's replies come from the connected AI agent.
 
