@@ -8,7 +8,7 @@ Liche tells you when a new version is available, but does not download or instal
 
 The latest version and the supported Macs are in the version information and system requirements on the [store product page](https://app.gujo.io/products/287?lang=en).
 
-We do not sell the Windows version. If you bought it before, you can keep downloading it from your library. There is no plan for a new Windows version.
+For Windows, see [Windows version](../README.md#windows-version).
 
 Each file's name, size, and SHA-256 value are listed under **Version history** on the [store product page](https://app.gujo.io/products/287?lang=en).
 
@@ -25,6 +25,7 @@ Each file's name, size, and SHA-256 value are listed under **Version history** o
 
 - You can receive new versions released within 365 days of purchase.
 - After that period ends, you can continue using and re-downloading versions released during your update period.
+- Windows and macOS (Apple Silicon) releases are part of the same product.
 
 The exact conditions follow the [store product page](https://app.gujo.io/products/287?lang=en), [End User License Agreement (EULA, Korean)](../../legal/eula.md), and [Gujo Terms of Service](https://account.gujo.io/en/terms).
 
@@ -43,9 +44,9 @@ When a new macOS version comes out, switch like this.
 
 Settings, chat history, card position, and agent connections carry over.
 
-## If you bought the Windows version before
+## Windows
 
-There is no plan for a new Windows version, so there is nothing to update to. You can keep downloading the file you bought from your library.
+[Installing and uninstalling on Windows](install-windows.md) covers the Windows file.
 
 ### Cleaning up old folders
 

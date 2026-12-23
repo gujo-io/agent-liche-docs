@@ -14,7 +14,7 @@ On a Retina screen, the card and the Liche Settings window are drawn sharply at 
 
 ## 1. Downloading
 
-Sign in to the Gujo store and download the macOS zip (`Agent-Liche-<version>-mac.zip`) from your library. Double-click it in Finder to extract **`Agent Liche.app`**.
+Sign in to the Gujo store and download the macOS zip (`Agent-Liche-<version>-mac.zip`) from your library. Double-click it in Finder to extract **`Agent Liche.app`**. The same product purchase includes both Windows and macOS files.
 
 If you extract it with another archive app or the `unzip` command, a `__MACOSX` folder may appear next to the app. It only holds information macOS attached to the files, so you can delete it. Double-clicking in Finder (Archive Utility) does not create it.
 

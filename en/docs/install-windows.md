@@ -1,10 +1,10 @@
-# Installing and uninstalling on Windows (earlier buyers)
+# Installing and uninstalling on Windows
 
 [Guide home](../README.md) · [한국어](../../docs/install-windows.md)
 
-> **We do not sell the Windows version.** If you bought it before, you can keep downloading it from your library. There is no plan for a new Windows version.
+> For the version we sell and the new one, see [Windows version](../README.md#windows-version).
 
-This page covers the Windows file you bought before (0.1.0, `Liche-0.1.0-windows-x64.zip`). Notes about Windows on the other pages of this guide were written for an edition that was not published, and may differ from this file.
+This page covers the Windows file 0.1.0 (`Liche-0.1.0-windows-x64.zip`). Notes about Windows on the other pages of this guide were written for an edition that was not published, and may differ from this file.
 
 ## What you need
 
@@ -12,7 +12,7 @@ This page covers the Windows file you bought before (0.1.0, `Liche-0.1.0-windows
 - A graphics card that supports DirectX 12.
 - 16 GB of memory is recommended; 8 GB is the minimum.
 - At least 1 GB of free space for both the downloaded zip file and the extracted folder.
-- The AI agent Hermes, installed and signed in separately. [First run](first-run.md#windows-connection-settings-earlier-buyers) shows how to connect it.
+- The AI agent Hermes, installed and signed in separately. [First run](first-run.md#windows-connection-settings) shows how to connect it.
 
 ## 1. Downloading
 
@@ -52,7 +52,7 @@ The main files sit like this. The folder also holds notices and file lists.
 2. If **"Windows protected your PC"** appears (Korean: "Windows의 PC 보호"), follow the [SmartScreen instructions](#when-windows-protected-your-pc-appears-smartscreen) below.
 3. If your PC lacks the Visual C++ runtime, a dialog says "The following component(s) are required to run this program … Would you like to install them now?" Click **Yes** (Korean Windows: **예**) to install the Microsoft Visual C++ Redistributable included in the package.
 4. The glass card and chat window appear on your desktop.
-5. Connect an agent by following [First run](first-run.md#windows-connection-settings-earlier-buyers). Liche's replies come from the connected AI agent.
+5. Connect an agent by following [First run](first-run.md#windows-connection-settings). Liche's replies come from the connected AI agent.
 
 ### When "Windows protected your PC" appears (SmartScreen)
 

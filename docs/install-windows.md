@@ -1,10 +1,10 @@
-# Windows 설치와 제거 (이전에 Windows 판을 구매하신 분)
+# Windows 설치와 제거
 
 [안내서 처음으로](../README.md) · [English](../en/docs/install-windows.md)
 
-> **Windows 판은 판매하지 않습니다.** 이전에 구매하신 분은 라이브러리에서 계속 받을 수 있습니다. 새 Windows 판은 정해진 계획이 없습니다.
+> 지금 판매하는 판과 새 판의 안내는 [Windows 판](../README.md#windows-판)에 있습니다.
 
-이 페이지는 이전에 구매하신 Windows 파일(0.1.0, `Liche-0.1.0-windows-x64.zip`)의 설명입니다. 안내서의 다른 페이지에 나오는 Windows 설명은 공개하지 않은 판을 기준으로 적은 것이어서 이 파일과 다를 수 있습니다.
+이 페이지는 Windows 파일 0.1.0(`Liche-0.1.0-windows-x64.zip`)의 설명입니다. 안내서의 다른 페이지에 나오는 Windows 설명은 공개하지 않은 판을 기준으로 적은 것이어서 이 파일과 다를 수 있습니다.
 
 ## 필요한 것
 
@@ -12,7 +12,7 @@
 - DirectX 12를 지원하는 그래픽 카드.
 - 메모리 16 GB를 권하고, 최소 8 GB가 필요합니다.
 - 내려받은 zip 파일과 풀린 폴더를 함께 둘 여유 공간 1 GB 이상.
-- 별도로 설치하고 로그인한 AI 에이전트 Hermes. 연결하는 순서는 [처음 실행](first-run.md#windows-연결-설정-창-이전에-구매하신-분)에 있습니다.
+- 별도로 설치하고 로그인한 AI 에이전트 Hermes. 연결하는 순서는 [처음 실행](first-run.md#windows-연결-설정-창)에 있습니다.
 
 ## 1. 내려받기
 
@@ -52,7 +52,7 @@ Get-FileHash -Algorithm SHA256 "$env:USERPROFILE\Downloads\Liche-0.1.0-windows-x
 2. **"Windows의 PC 보호"** 창이 뜨면 아래 [SmartScreen 안내](#windows의-pc-보호-창이-뜰-때-smartscreen)를 따릅니다.
 3. PC에 Visual C++ 런타임이 없으면 "The following component(s) are required to run this program … Would you like to install them now?"라는 창이 뜹니다. **예**를 누르면 패키지에 들어 있는 Microsoft Visual C++ 재배포 패키지가 설치됩니다.
 4. 바탕 화면에 유리 카드와 대화창이 나타납니다.
-5. [처음 실행](first-run.md#windows-연결-설정-창-이전에-구매하신-분)에 따라 에이전트를 연결합니다. 리체의 대답은 연결한 AI 에이전트가 만듭니다.
+5. [처음 실행](first-run.md#windows-연결-설정-창)에 따라 에이전트를 연결합니다. 리체의 대답은 연결한 AI 에이전트가 만듭니다.
 
 ### "Windows의 PC 보호" 창이 뜰 때 (SmartScreen)
 

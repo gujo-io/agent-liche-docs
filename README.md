@@ -9,25 +9,29 @@ Agent Liche(리체)는 바탕 화면에 사는 AI 비서입니다. 언리얼 엔
 이 안내서는 Gujo 스토어에서 [Agent Liche](https://app.gujo.io/products/287?lang=ko)(상품 번호 287)를 산 분을 위한 설명서입니다. 판매자는 라노드(Ranode)입니다.
 
 > 이 안내서는 macOS 판 0.2.0을 기준으로 썼습니다. 달라진 점과 알려진 문제는 [변경 기록](CHANGELOG.md)에 있습니다.
->
-> **Windows 판은 판매하지 않습니다.** 이전에 구매하신 분은 라이브러리에서 계속 받을 수 있습니다. 새 Windows 판은 정해진 계획이 없습니다. 이전에 구매하신 파일의 설명은 [Windows 설치와 제거](docs/install-windows.md)에 있습니다. 다른 페이지에 나오는 Windows 설명은 공개하지 않은 판을 기준으로 적은 것이어서 그 파일과 다를 수 있습니다.
 
 ## 지원하는 환경
 
 | 플랫폼 | 지원하는 환경 | 서명 |
 | --- | --- | --- |
 | macOS | macOS 14 이상, Apple Silicon(M1 이상) Mac | Developer ID 서명과 Apple 공증을 마쳤습니다 |
-| Windows (이전에 구매하신 분) | Windows 11 64비트(x64), DirectX 12를 지원하는 그래픽 카드 | 코드 서명 없음. 처음 실행할 때 SmartScreen 창이 뜹니다 ([방법](docs/install-windows.md#windows의-pc-보호-창이-뜰-때-smartscreen)) |
+| Windows | Windows 11 64비트(x64), DirectX 12를 지원하는 그래픽 카드 | 코드 서명 없음. 처음 실행할 때 SmartScreen 창이 뜹니다 ([방법](docs/install-windows.md#windows의-pc-보호-창이-뜰-때-smartscreen)) |
 
 - **Intel Mac은 지원하지 않습니다.** 출시 전 시험은 macOS 26과 27에서 했습니다.
 - **Windows 10과 ARM 기반 Windows는 지원하지 않습니다.**
 - **메모리는 16 GB를 권하고, 최소 8 GB가 필요합니다.** 3D 캐릭터를 계속 그리므로 노트북이나 오래된 컴퓨터에서는 **리체 설정 › 성능**의 **절약**을 권합니다.
 - 저장 공간은 macOS 앱에 약 0.5 GB가 필요합니다. 내려받은 zip 파일이 남아 있는 동안에는 약 0.7 GB의 여유 공간이 필요합니다.
-- 에이전트의 계정·구독·API 요금과 선택 기능 JEV의 요금은 별도입니다.
+- 한 번 구매하면 같은 상품의 Windows와 macOS 파일을 모두 받을 수 있습니다. 에이전트의 계정·구독·API 요금과 선택 기능 JEV의 요금은 별도입니다.
+
+## Windows 판
+
+Windows 판은 지금 0.1.0을 판매하고 있고, 새 판을 준비하고 있습니다. Mac 판보다 기능이 적고 코드 서명이 없어 설치할 때 경고가 나옵니다. 나오는 시기는 정해지면 알려 드립니다.
+
+설치 방법은 [Windows 설치와 제거](docs/install-windows.md)에 있습니다. 다른 페이지에 나오는 Windows 설명은 공개하지 않은 판을 기준으로 적은 것이어서 지금 판매하는 파일과 다를 수 있습니다.
 
 ## 빠르게 시작하기
 
-1. 리체를 설치합니다. [macOS 설치](docs/install-mac.md)를 따라 합니다.
+1. 리체를 설치합니다. [macOS 설치](docs/install-mac.md) 또는 [Windows 설치](docs/install-windows.md)를 따라 합니다.
 2. 리체와 연결할 AI 에이전트를 하나 준비합니다. 에이전트는 리체에 들어 있지 않아서 따로 설치하고, 그 에이전트의 계정이나 구독도 따로 필요합니다. [에이전트 연결](docs/agents.md)에서 고를 수 있는 에이전트를 확인합니다.
 3. 리체를 처음 실행하고 안내에 따라 에이전트를 연결합니다. [처음 실행](docs/first-run.md)에 순서가 있습니다.
 4. 대화창에 첫 메시지를 써서 `Enter`로 보냅니다. 줄을 바꾸려면 `Shift+Enter`를 누릅니다.
@@ -38,7 +42,7 @@ Agent Liche(리체)는 바탕 화면에 사는 AI 비서입니다. 언리얼 엔
 | 문서 | 내용 |
 | --- | --- |
 | [macOS 설치와 제거](docs/install-mac.md) | 내려받기, 파일 확인, 응용 프로그램 폴더로 옮기기, Gatekeeper 확인 창, 권한, 제거와 데이터 위치 |
-| [Windows 설치와 제거 (이전에 구매하신 분)](docs/install-windows.md) | 내려받기, 파일 확인, 첫 실행, SmartScreen과 방화벽 창, 끄기, 제거와 데이터 위치 |
+| [Windows 설치와 제거](docs/install-windows.md) | 내려받기, 파일 확인, 첫 실행, SmartScreen과 방화벽 창, 끄기, 제거와 데이터 위치 |
 | [처음 실행](docs/first-run.md) | 첫 실행 안내, 연결되지 않았을 때 우는 리체와 시간이 지나면 조는 리체, 기본 조작, 답을 기다리는 시간 |
 | [에이전트 연결](docs/agents.md) | 연결할 수 있는 에이전트, 플랫폼별 연결 방법, Codex의 승인 방식, 에이전트별 모델과 생각 깊이 |
 | [감정 판단 (JEV)](docs/jev.md) | 감정 판단이 하는 일, 호출 횟수와 요금, 키 넣기와 보관, 바깥으로 보내는 정보 |

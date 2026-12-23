@@ -8,11 +8,11 @@
 | --- | --- | --- |
 | macOS | The first time you open the app from an external drive (a removable volume), macOS asks whether it may access the removable volume, and the chat window does not start until you answer | Click **Allow** (Korean: **허용**), or move the app to the **Applications** folder and open it there ([macOS installation](install-mac.md#2-moving-to-applications)) |
 | macOS | When Liche runs for a long time, the character program's memory grows slowly. This comes from the engine (Unreal Engine); before release it measured about 38 MB per hour | Quitting and reopening Liche frees it. We plan to ship the fix in an update once the engine has one |
-| Windows (earlier buyers) | The Windows version is not code-signed, so SmartScreen shows "Windows protected your PC" (Korean: "Windows의 PC 보호") on first launch | Click **More info › Run anyway** (Korean: **추가 정보 › 실행**). See [instructions](install-windows.md#when-windows-protected-your-pc-appears-smartscreen) |
-| Windows (earlier buyers) | PCs with Smart App Control enabled may block the unsigned file without a **Run anyway** button | Contact support |
-| Windows (earlier buyers) | The screen saver and automatic lock may not come while Liche runs | Lock your PC with Windows key + L when you step away |
+| Windows | The Windows version is not code-signed, so SmartScreen shows "Windows protected your PC" (Korean: "Windows의 PC 보호") on first launch | Click **More info › Run anyway** (Korean: **추가 정보 › 실행**). See [instructions](install-windows.md#when-windows-protected-your-pc-appears-smartscreen) |
+| Windows | PCs with Smart App Control enabled may block the unsigned file without a **Run anyway** button | Contact support |
+| Windows | The screen saver and automatic lock may not come while Liche runs | Lock your PC with Windows key + L when you step away |
 
-We do not sell the Windows version, and there is no plan for a new one. [Installing and uninstalling on Windows](install-windows.md) covers the file you bought before.
+See [Windows version](../README.md#windows-version) for the Windows version we sell, and [Installing and uninstalling on Windows](install-windows.md) for how to install it.
 
 ## When the connection fails
 
@@ -107,11 +107,11 @@ Create a diagnostic file with **리체 설정 › 리체 정보 › 진단 파�
 
 ## Installation and launch
 
-### (Earlier Windows buyers) Windows shows "Windows protected your PC"
+### Windows shows "Windows protected your PC"
 
 The Windows version is not code-signed, so SmartScreen shows **Unknown publisher** on first launch (Korean: **알 수 없는 게시자**). Check that the file came from the Gujo store, then click **More info**, followed by **Run anyway** (Korean: **추가 정보**, then **실행**). See [Windows installation](install-windows.md#when-windows-protected-your-pc-appears-smartscreen) for detailed steps and how to check the download's SHA-256. Do not run files from unknown sources or files Microsoft Defender detects as dangerous.
 
-### (Earlier Windows buyers) Windows shows a firewall dialog
+### Windows shows a firewall dialog
 
 On first run, Windows Firewall asks whether to allow "UnrealGame" on the network. That prompt comes from a diagnostics feature of Unreal Engine in the Windows version. Liche's character and chat do not use it, so you can click **Cancel** (Korean: **취소**) and everything keeps working. For dialogs from a separately installed agent, check that program's guidance.
 
