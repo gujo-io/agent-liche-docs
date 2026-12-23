@@ -14,7 +14,7 @@ Retina 화면에서는 카드와 리체 설정 창을 화면의 픽셀대로 선
 
 ## 1. 내려받기
 
-Gujo 스토어에 로그인한 뒤 라이브러리에서 macOS용 zip 파일(`Agent-Liche-<버전>-mac.zip`)을 내려받습니다. Finder에서 더블클릭해 풀면 **`Agent Liche.app`**이 생깁니다.
+Gujo 스토어에 로그인한 뒤 라이브러리에서 macOS용 zip 파일(`Agent-Liche-<버전>-mac.zip`)을 내려받습니다. Finder에서 더블클릭해 풀면 **`Agent Liche.app`**이 생깁니다. 같은 상품 구매에 Windows와 macOS 파일이 모두 포함됩니다.
 
 다른 압축 프로그램이나 `unzip` 명령으로 풀면 `__MACOSX` 폴더가 함께 생길 수 있습니다. macOS가 파일에 붙여 둔 정보만 들어 있는 폴더라 지워도 됩니다. Finder의 더블클릭(아카이브 유틸리티)으로 풀면 생기지 않습니다.
 

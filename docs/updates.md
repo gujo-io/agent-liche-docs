@@ -8,7 +8,7 @@
 
 최신 버전과 지원하는 Mac은 [스토어 상품 페이지](https://app.gujo.io/products/287?lang=ko)의 버전 정보와 시스템 요구 사항에서 확인합니다.
 
-Windows 판은 판매하지 않습니다. 이전에 구매하신 분은 라이브러리에서 계속 받을 수 있습니다. 새 Windows 판은 정해진 계획이 없습니다.
+Windows 판의 안내는 [Windows 판](../README.md#windows-판)에 있습니다.
 
 파일마다의 이름, 크기, SHA-256 값은 [스토어 상품 페이지](https://app.gujo.io/products/287?lang=ko)의 **버전 기록**에 있습니다.
 
@@ -25,6 +25,7 @@ Windows 판은 판매하지 않습니다. 이전에 구매하신 분은 라이�
 
 - 구매한 날부터 365일 동안 나오는 새 버전을 받을 수 있습니다.
 - 기간이 끝나도, 기간 안에 나온 버전은 계속 사용하고 다시 내려받을 수 있습니다.
+- Windows와 macOS(Apple Silicon) 판은 같은 상품에 들어 있습니다.
 
 정확한 조건은 [스토어 상품 페이지](https://app.gujo.io/products/287?lang=ko), [최종 사용자 사용권 계약 (EULA)](../legal/eula.md), [Gujo 이용약관](https://account.gujo.io/ko/terms)을 따릅니다.
 
@@ -43,9 +44,9 @@ Windows 판은 판매하지 않습니다. 이전에 구매하신 분은 라이�
 
 설정, 대화 기록, 카드 위치, 에이전트 연결은 그대로 이어집니다.
 
-## 이전에 Windows 판을 구매하신 분
+## Windows
 
-새 Windows 판은 정해진 계획이 없어서 바꿀 버전이 없습니다. 이전에 구매하신 파일은 라이브러리에서 계속 받을 수 있습니다.
+Windows 파일의 설명은 [Windows 설치와 제거](install-windows.md)에 있습니다.
 
 ### 이전 폴더 정리하기
 

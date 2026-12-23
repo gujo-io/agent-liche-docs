@@ -2,7 +2,7 @@
 
 [Guide home](../README.md) · [한국어](../../docs/first-run.md)
 
-The first time you launch Liche, she guides you through connecting an agent. If you bought the Windows version before, follow [Windows: connection settings](#windows-connection-settings-earlier-buyers) below.
+The first time you launch Liche, she guides you through connecting an agent. On Windows, follow [Windows: connection settings](#windows-connection-settings) below.
 
 ## Liche cries when she cannot connect
 
@@ -43,9 +43,9 @@ Pressing `Esc` or closing the window during setup ends it without connecting. To
 
 If 30 seconds pass after saving a connection without connecting, you see "연결을 저장한 지 30초가 지났어요. 그쪽 프로그램의 로그인 같은 자체 설정을 먼저 끝내 주세요." (It has been 30 seconds since the connection was saved. Please finish that program's own setup, such as signing in, first.) Run the agent once in a terminal to finish signing in, then select it again.
 
-## Windows: connection settings (earlier buyers)
+## Windows: connection settings
 
-The Windows version you bought before (0.1.0) starts directly as a card without full-screen setup.
+The Windows version starts directly as a card without full-screen setup.
 
 1. The chat window shows **"리체가 아직 바깥과 연결되지 않았어요"** (Liche is not connected to the outside yet). Click **연결 설정** (Connection settings).
 2. The **연결 설정** window opens with connection cards and "리체랑 이야기할 길을 골라 줘." (Choose a way to talk with Liche.)
