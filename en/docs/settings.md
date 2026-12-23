@@ -45,7 +45,7 @@ These settings are for the Liche you see on the desktop.
 | Hide while the mouse is over her | Only a faint outline stays under the pointer, and you can see and click the window behind. Hold `⌥` to keep her visible |
 | Hide while a full-screen app or game runs | Hides her while another app fills her monitor and shows her again afterwards. On at first |
 | Always on top | Keeps her above other windows. On at first |
-| Click through | Clicks on Liche and the glass go to the window behind. Hold `⌥` to grab her again |
+| Click through | Clicks on Liche and the glass go to the window behind. Only the **⋯**, on a pink tile, still takes clicks, and its menu turns this off too. The dot Liche also shows the **⋯** while this is on. Hold `⌥` to grab her again |
 | Shortcut | The shortcut that opens the work window, `⌃⇧L` at first. Click the field and press new keys to change it |
 | Glass edge color | The color of the glass card's edge |
 

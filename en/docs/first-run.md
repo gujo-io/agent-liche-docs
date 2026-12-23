@@ -80,7 +80,7 @@ After you restart the app or your Mac, the agent continues the same conversation
 | Resize the card | Drag a corner of the glass. Right-click while dragging to cancel |
 | Change the view | Scroll over Liche to zoom. Hold `⇧` and drag to turn the camera a little. **⋯ › 카메라 처음으로** (Reset the camera) puts it back |
 | Keep her out of the way | Turn on **⋯ › 마우스를 올리면 숨기기** (Hide while the mouse is over her). Only an outline stays under the pointer, and clicks go to the window behind. Hold `⌥` to keep her visible |
-| Send every click to the window behind | Turn on **⋯ › 클릭 통과** (Click through). Hold `⌥` to grab her again |
+| Send every click to the window behind | Turn on **⋯ › 클릭 통과** (Click through). The **⋯** then stands on a pink tile and is the only part that takes clicks. Left-click or right-click it to open the menu, and turn the switch off there. Hold `⌥` to grab her again |
 | Keep her above other windows | Turn **⋯ › 항상 위에 표시** (Always on top) on or off |
 | Find a lost card | Choose **리체를 화면 가운데로** (Move Liche to the middle of the screen) in the app menu, or the same item under **Settings › Liche** |
 | Open the settings | Click **⋯ › 설정** (Settings) |

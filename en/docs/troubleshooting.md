@@ -152,7 +152,7 @@ If the 3D Liche cannot be drawn, the dot Liche may appear instead. Click **Try a
 
 ### Clicks on Liche go to the window behind
 
-**Click through** or **Hide while the mouse is over her** is on. Hold `⌥` to click her. Turn them off under **Settings › Liche**.
+**Click through** or **Hide while the mouse is over her** is on. A pink tile behind the **⋯** means **Click through**. The **⋯** still takes clicks, so turn either one off in its menu or under **Settings › Liche**. Hold `⌥` to click her.
 
 ### The card is too big or too small
 
