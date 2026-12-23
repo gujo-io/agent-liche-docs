@@ -2,6 +2,8 @@
 
 [Guide home](../README.md) · [한국어](../../docs/jev.md)
 
+> Emotion judgment (JEV) is a feature of the Mac version. The Windows version does not have it.
+
 ## What emotion judgment does
 
 Emotion judgment (JEV) is an optional feature that reads the conversation and chooses Liche's expression, reaction strength, and mood. When enabled, Liche shows expressions that better fit the conversation when she receives a message and for each reply bubble. Her mood also changes gradually with the conversation.
@@ -46,11 +48,10 @@ Saving a key makes one additional small call to validate it. Long Work conversat
 
 ## Entering a key
 
-Enter your key in the **감정 판단 (JEV) 키** (Emotion judgment (JEV) key) window. You can open it from three places.
+Enter your key in the **감정 판단 (JEV) 키** (Emotion judgment (JEV) key) window. You can open it from two places.
 
 - **키 입력 ›** (Enter key ›) under **리체 설정 › 연결 › 선택 기능 › 감정 판단 (JEV) · 선택** (Liche Settings › Connections › Optional features › Emotion judgment (JEV) · Optional)
 - **키 입력** (Enter key) at the **"감정 판단 (JEV) · 선택"** (Emotion judgment (JEV) · Optional) step in macOS first-run setup
-- **감정 판단 켜기 (선택)** (Enable emotion judgment (optional)) in the Windows **연결 설정** (Connection settings) window
 
 In the key window:
 
@@ -59,14 +60,13 @@ In the key window:
 3. Liche validates the key with one small JEV call, then saves it. Saving enables emotion judgment.
 4. You are done when **저장된 키: 있음** (Saved key: present) appears at the top. Click **닫기** (Close).
 
-Both Windows and macOS packages include the judgment program `liche-judge` (Windows: `AgentLiche\Binaries\Win64\liche-judge.exe`; macOS: inside the app). If you see "이 설치에는 감정 판단 프로그램이 없어요." (This installation does not have the emotion judgment program.), that file is missing. Download and extract the package again. If the same message remains, contact support.
+The judgment program `liche-judge` is inside the app. If you see "이 설치에는 감정 판단 프로그램이 없어요." (This installation does not have the emotion judgment program.), that file is missing. Download and extract the package again. If the same message remains, contact support.
 
 ## Where the key is stored
 
 When you click **저장**, the chat window program passes the key to the judgment program with `liche-judge --store-key`. The key is passed **only through standard input (stdin)**, never as a command-line argument. Other programs on the same computer therefore cannot see the key by inspecting the running command line. After validation, the judgment program stores the key here.
 
 - **macOS:** An item named `com.agentliche.jev` in this Mac's login keychain. Only the judgment program uses and reads this item.
-- **Windows:** Encrypted for this Windows user account using DPAPI, at `%LOCALAPPDATA%\LicheWidget\chat\judge\typesafe.dpapi`. Other user accounts or PCs cannot decrypt it.
 
 The key is not displayed again or left in plain text in logs, diagnostic files, or settings files. There is no way to pass it to the judgment program through command-line arguments or environment variables.
 
@@ -104,7 +104,7 @@ If connected to Liche Bridge, the bridge handles judgment and "리체 브릿지�
 2. Click **키 지우기** (Delete key).
 3. The key is deleted when **저장된 키: 없음** (Saved key: none) appears.
 
-If you already uninstalled Liche, follow [Deleting the keychain item](install-mac.md#deleting-the-keychain-item) on macOS, or the data-folder removal steps under [Uninstalling](install-windows.md#6-uninstalling) on Windows.
+If you already uninstalled Liche, follow [Deleting the keychain item](install-mac.md#deleting-the-keychain-item).
 
 ## When a keychain dialog appears on macOS
 

@@ -2,6 +2,8 @@
 
 [Guide home](../README.md) · [한국어](../../docs/guides.md)
 
+> Guide files are a feature of the Mac version. The Windows version does not have them.
+
 Guide files define Liche's personality, tone, and what she should or should not do. They are plain text files in Markdown format. When starting a new conversation, Liche includes their locations in the first message, and the agent reads them. These are your files, so you can edit them freely.
 
 ## Guide folder location
@@ -9,7 +11,6 @@ Guide files define Liche's personality, tone, and what she should or should not 
 | Platform | Location | Path shown in settings |
 | --- | --- | --- |
 | macOS | `Liche` in your home folder (`~/Liche`) | `홈/Liche/…` |
-| Windows | `Liche` in Documents (`Documents\Liche`) | `Documents\Liche\…` |
 
 ## Folder structure
 
@@ -94,5 +95,5 @@ Here are examples to add to or replace parts of the default guides. Change them 
 ## Things to know
 
 - How well guides are followed depends on the connected agent and model.
-- Guide files stay on your computer. Check this folder yourself before deleting it when uninstalling Liche ([Windows](install-windows.md#6-uninstalling), [macOS](install-mac.md#7-uninstalling)).
+- Guide files stay on your computer. Check this folder yourself before deleting it when uninstalling Liche ([macOS](install-mac.md#7-uninstalling)).
 - Do not put passwords or API keys in guide files. The agent reads these files and may send their contents to its AI service.

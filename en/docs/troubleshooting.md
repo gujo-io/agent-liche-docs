@@ -2,6 +2,8 @@
 
 [Guide home](../README.md) · [한국어](../../docs/troubleshooting.md)
 
+> Entries that do not mention Windows describe the Mac version. For Windows, see [Differences from the Mac version](install-windows.md#differences-from-the-mac-version).
+
 ## Known issues
 
 | Platform | Issue | Solution or workaround |
@@ -15,6 +17,15 @@
 See [Windows version](../README.md#windows-version) for the Windows version we sell, and [Installing and uninstalling on Windows](install-windows.md) for how to install it.
 
 ## When the connection fails
+
+### Windows version
+
+The Windows version connects to Hermes only and shows its status on the Hermes card in **연결 설정** (Connection settings).
+
+- If it shows **설치 안 됨** (Not installed), install Hermes and its ACP extra, then click **다시 확인** (Check again). See [the steps](agents.md#connecting-on-windows).
+- If it shows **확인 필요** (Check needed), or a message says Hermes is not connected to an AI provider, run `hermes model` in PowerShell to set it up, then click the card again.
+
+### Mac version
 
 Liche runs the agent you chose (OpenClaw, Claude Code, Codex, Hermes) herself to talk with it. If the agent cannot start, Liche reads the reason, shows it, and tells you what to do, with the command. Liche never installs, starts, or reconfigures an agent for you. Run the commands yourself.
 
@@ -37,7 +48,7 @@ While she is not connected, Liche cries inside her card. She stops as soon as th
 
 ### Common reasons
 
-Paste the commands into Terminal on macOS or PowerShell on Windows.
+Paste the commands into Terminal.
 
 #### OpenClaw
 
@@ -91,7 +102,7 @@ Paste the commands into Terminal on macOS or PowerShell on Windows.
 #### Every agent
 
 - **(에이전트)에 필요한 Node.js를 찾지 못했어요** / **(에이전트)에 필요한 Node.js가 오래됐어요** (Node.js needed by (agent) was not found / is too old)
-  The ACP adapters of OpenClaw, Claude Code, and Codex run on Node.js. Install or update it with the command shown (`brew install node`, `brew upgrade node`, or `winget install OpenJS.NodeJS` on Windows).
+  The ACP adapters of OpenClaw, Claude Code, and Codex run on Node.js. Install or update it with the command shown (`brew install node` or `brew upgrade node`).
 - **(에이전트)가 리체와 맞지 않는 오래된 버전이에요** ((Agent) is an old version that does not work with Liche)
   Install the new version of the agent with the installation command shown.
 - **(에이전트)를 실행하지 못했어요** (Could not run (agent))
@@ -201,7 +212,7 @@ The default guides tell Liche to suggest the other mode once for requests outsid
 
 - Click **옮기기** (Move) under **리체 설정 › 창 › 카드를 화면 가운데로** (Liche Settings › Window › Center card on screen). The card moves at its current size to the center of the display containing the pointer.
 - macOS: Right-click the Agent Liche Dock icon and choose **카드를 화면 가운데로** (Center card on screen), or press `⌥⌘L` when Agent Liche is the active app.
-- Windows: Hold Shift and right-click Liche's taskbar button, or click Liche and press `Alt+Space`. Choose **카드를 화면 가운데로** from the window menu.
+- The Windows version does not have this feature.
 
 Liche checks that the glass card and icons are on-screen when you release a drag, when display arrangements change, and every second. If outside the screen, she moves them to the nearest valid position. If you disconnect a monitor, she moves to roughly the same position on the main display. Liche's head above the glass is left as it is, even if off-screen.
 
@@ -229,10 +240,11 @@ Liche continuously renders a 3D character, so she steadily uses CPU and GPU reso
 
 1. Set **리체 설정 › 성능 › 성능 프로필** (Liche Settings › Performance › Performance profile) to **절약** (Power saving). On a Retina Mac the profile also sets Liche's image quality: **고품질** (High quality, 2×) uses the most and **절약** (1×) the least ([Retina screens](settings.md#retina-screens-macos)).
 2. Lower **최대 프레임** (Maximum frame rate). 15 uses the fewest resources.
-3. Keep **가려지면 쉬기** (Pause when hidden) enabled. On Windows and macOS, rendering pauses when Liche is not visible, such as when another window fully covers her.
-4. On Windows, setting **선명도** (Sharpness) to **보통** (Normal) greatly reduces GPU use. Restart Liche to apply it.
+3. Keep **가려지면 쉬기** (Pause when hidden) enabled. Rendering pauses when Liche is not visible, such as when another window fully covers her.
 
 After more than 20 seconds without changes, Liche automatically lowers rendering to **가만히 있을 때 프레임** (Idle frame rate). Check actual usage under **지금 리체가 쓰는 양** (Liche's current resource use) at the bottom of **성능** (Performance).
+
+The Windows version has no performance settings. [Quit Liche](install-windows.md#4-quitting) when you are not using her.
 
 ## Notifications
 
@@ -247,10 +259,10 @@ After more than 20 seconds without changes, Liche automatically lowers rendering
 ## What to include when contacting support
 
 - Operating system and version, such as Windows 11 24H2 or macOS 26.5
-- Version line under **리체 설정 › 리체 정보** (Liche Settings › About Liche), such as `버전 <number> (date · commit)` (Version <number> (date · commit))
+- Version line under **리체 설정 › 리체 정보** (Liche Settings › About Liche), such as `버전 <number> (date · commit)` (Version <number> (date · commit)). On Windows, the name of the zip file you downloaded
 - Connected agent and its version
 - What you did, what happened, and the exact wording shown on-screen
 - If possible, attach the desktop `Liche-diagnostics-날짜-시각.zip` made with **리체 설정 › 리체 정보 › 진단 파일 만들기** (Liche Settings › About Liche › Create diagnostic file). It contains logs, settings, recent crash reports, version, and display information. It excludes chat history, attachments, JEV key files, and memory dumps. It redacts chat text, keys, tokens, and user paths in logs. It is not sent automatically. **Open and check it yourself** before sending.
-- If you cannot create diagnostics, use **리체 설정 › 일반 › 기록 폴더 › 폴더 열기** (Liche Settings › General › History folder › Open folder) and check `input.log` inside `logs`. This original log does not have the diagnostic zip's redaction. Check for sensitive content yourself before sending.
+- If you cannot create diagnostics, use **리체 설정 › 일반 › 기록 폴더 › 폴더 열기** (Liche Settings › General › History folder › Open folder) and check `input.log` inside `logs`. On Windows, it is `input.log` in `%LOCALAPPDATA%\LizeWidget\logs`. This original log does not have the diagnostic zip's redaction. Check for sensitive content yourself before sending.
 
 Contact: help@ranode.net, https://support.gujo.io, 010-2193-6227 (weekdays, 10 a.m. to 6 p.m.)

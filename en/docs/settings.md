@@ -2,7 +2,9 @@
 
 [Guide home](../README.md) · [한국어](../../docs/settings.md)
 
-Hover over **⋯** (More) at the top right of the card, then click **설정** (Settings), the gear, to open **리체 설정** (Liche Settings). Click it again or use the window's close button to close it. The settings layout in 0.2.0 differs from 0.1.0.
+> This page describes the Mac version. For Windows, see [Differences from the Mac version](install-windows.md#differences-from-the-mac-version).
+
+Hover over **⋯** (More) at the top right of the card, then click **설정** (Settings), the gear, to open **리체 설정** (Liche Settings). Click it again or use the window's close button to close it.
 
 ## Window layout
 
@@ -10,15 +12,13 @@ Hover over **⋯** (More) at the top right of the card, then click **설정** (S
 - **Right pane:** Cards show the selected page's options. On/off options use switches, single-choice options use chips, and options that open windows use buttons.
 - **설정 검색:** Enter a word to see matching options and their locations, such as `모드 > 업무 > 옷차림` (Modes > Work > Outfit). Related Korean words also work, such as "의상" (outfit), "다크 모드" (dark mode), "고정핀" (pin), "알람" (alarm), and "글꼴" (font).
 
-Options marked "(Windows)" are Windows-only. They do not appear on macOS because they are not supported there yet.
-
 ## Connections
 
 The card at the top of the sidebar shows the connected agent and status, such as `Hermes · 연결됨` (Hermes · Connected) or `OpenClaw · 다시 시도 중 (3/8)` (OpenClaw · Retrying (3/8)). The status is one of **연결 중** (Connecting), **다시 시도 중** (Retrying), **해결 필요** (Needs a fix), and **연결됨** (Connected). Click the card to open the connection page.
 
 | Option | Description |
 | --- | --- |
-| **연결 설정 열기** (Open connection settings) | Opens agent selection. On macOS, this is the connection step of first-run setup. On Windows, it opens **연결 설정** (Connection settings). If there is a connection problem, the reason appears in one line under the agent's name. What to do for each reason is in [When the connection fails](troubleshooting.md#when-the-connection-fails) |
+| **연결 설정 열기** (Open connection settings) | Opens agent selection, the connection step of first-run setup. If there is a connection problem, the reason appears in one line under the agent's name. What to do for each reason is in [When the connection fails](troubleshooting.md#when-the-connection-fails) |
 | **선택 기능 › 감정 판단 (JEV) · 선택** (Optional features › Emotion judgment (JEV) · Optional) | Uses the conversation to choose Liche's emotions and reaction strength. Enable or disable it with the switch on the right, and open the key window with **키 입력 ›** (Enter key ›). Without a key the switch shows off, and pressing it opens the key window. When enabled, part of your conversation goes to TypeSafe AI in the United States. You need your own JEV key and separate credits. Only input tokens are charged. **자세히 ›** (Details ›) opens [Emotion judgment (JEV)](jev.md) |
 
 If the chat window program is not running, the card shows **리체 대화 꺼짐** (Liche chat is off). See [Troubleshooting](troubleshooting.md).
@@ -73,7 +73,7 @@ Get desktop notifications about Liche while using other windows.
 | **더 보기** (More) | **리체를 보고 있을 때도 알림** (Notify even while viewing Liche) | When off, notifications for the current conversation stay quiet while the chat window is in front. Other-mode notifications still arrive |
 | **더 보기** | **테스트 알림** (Test notification) | Sends a notification now to test your settings, with **보내기** (Send) |
 
-If operating-system notifications are off, a warning appears at the top with **Windows 설정 열기** (Open Windows Settings) or **시스템 설정 > 알림** (System Settings > Notifications; Liche's button).
+If operating-system notifications are off, a warning appears at the top with a **시스템 설정 > 알림** (System Settings > Notifications) button.
 
 ## Display
 
@@ -90,32 +90,30 @@ Text size is independent of card size. Enlarging the card does not enlarge the t
 | Group | Option | Description |
 | --- | --- | --- |
 | **창** (Window) | **항상 위** (Always on top) | Pins Liche above other windows. Same as the widget's pin |
-| **창** | **카드를 화면 가운데로** (Center card on screen) | If the card is off-screen or hard to reach behind a menu bar or taskbar, moves it at its current size to the center of the display containing the pointer. Use **옮기기** (Move) |
+| **창** | **카드를 화면 가운데로** (Center card on screen) | If the card is off-screen or hard to reach behind the menu bar, moves it at its current size to the center of the display containing the pointer. Use **옮기기** (Move) |
 | **대화창** (Chat window) | **대화창 스타일** (Chat window style) | Choose **떠 있는 창** (Floating window: a floating chat window matching the glass card) or a bordered **클래식 창** (Classic window) |
 | **대화창** | **캐릭터 옆에 두기** (Beside the character) | In the floating window, attaches the chat on the left and character on the right, side by side. In the classic window, the selection is remembered but inactive |
 | **대화창** | **대화창 배치** (Chat layout) | **붙이기** (Attach) attaches chat to the glass panel beside the character. **떼기** (Detach) lets you move and resize chat separately. The classic window is always detached. Same as the chat-header button |
-| **작업 방해 줄이기** (Reduce interruptions) | **커서가 가까이 오면 흐리게** (Fade when the pointer approaches) | With the pin enabled, the card fades as the pointer approaches, and clicks pass through to the window behind it. Hold the `Ctrl` key (Windows) or the `Option` (`⌥`) key (macOS) while approaching to interact immediately, even while faded. **Caution:** if the desktop is behind the faded card, a click reaches the desktop. On macOS with **System Settings › Desktop & Dock › Click wallpaper to show desktop** set to **Always**, your windows move aside. To click the card, approach it holding `Option`, release the key once the card is solid again, then click |
+| **작업 방해 줄이기** (Reduce interruptions) | **커서가 가까이 오면 흐리게** (Fade when the pointer approaches) | With the pin enabled, the card fades as the pointer approaches, and clicks pass through to the window behind it. Hold the `Option` (`⌥`) key while approaching to interact immediately, even while faded. **Caution:** if the desktop is behind the faded card, a click reaches the desktop. On macOS with **System Settings › Desktop & Dock › Click wallpaper to show desktop** set to **Always**, your windows move aside. To click the card, approach it holding `Option`, release the key once the card is solid again, then click |
 | **작업 방해 줄이기** | **흐려졌을 때 남는 진하기** (Opacity while faded) | Sets how visible Liche remains while faded |
 | **작업 방해 줄이기** | **전체 화면 앱이나 게임을 쓸 땐 숨기기** (Hide during full-screen apps or games) | Hides Liche when another app uses her monitor full-screen, then shows her again afterward. On by default |
 
-Centering the card is also available from the macOS Dock icon menu and app menu (`⌥⌘L`), and the Windows window menu (`Alt+Space`, or hold Shift and right-click the taskbar button).
+Centering the card is also available from the Dock icon menu and the app menu (`⌥⌘L`).
 
 ## Performance
 
 | Group | Option | Description |
 | --- | --- | --- |
 |  | **성능 프로필** (Performance profile) | Choose **절약** (Power saving), **균형** (Balanced), or **고품질** (High quality). Balanced is the default. Changing any value below shows **사용자 지정** (Custom). Choose Balanced to restore defaults |
-| **화질** (Image quality, Windows) | **선명도** (Sharpness) | Choose **보통** (Normal) or **선명하게** (Sharp). Sharp gives smoother edges but uses more GPU. Restart Liche to apply it, using **지금 다시 시작** (Restart now) |
 | **움직임** (Motion) | **최대 프레임** (Maximum frame rate) | Maximum times per second Liche is rendered. Choose **15**, **30**, or **60** |
 | **움직임** | **가만히 있을 때 프레임** (Idle frame rate) | Renders at this rate after more than 20 seconds of only the default idle animation, without nearby mouse movement (inside the card or within half its height around it), clicks, settings/chat activity, or expression/action changes. Never drops below 15. Mouse movement far away in another app does not count |
 | **아끼기** (Saving resources) | **가려지면 쉬기** (Pause when hidden) | Pauses rendering while Liche is not visible, such as when fully covered by another window. Chat and notifications continue |
-| **아끼기** (Windows) | **뒤 배경 흐림** (Background blur) | When off, the background behind Liche uses color without blur, reducing the load a little |
 
-| Profile | Idle frame rate | Maximum frame rate | Other values (Windows) |
-| --- | --- | --- | --- |
-| **절약** | 15 | 30 | Normal sharpness, background blur off |
-| **균형** (default) | 20 | 30 | Sharp, background blur on |
-| **고품질** | 30 | 60 | Sharp, background blur on |
+| Profile | Idle frame rate | Maximum frame rate |
+| --- | --- | --- |
+| **절약** | 15 | 30 |
+| **균형** (default) | 20 | 30 |
+| **고품질** | 30 | 60 |
 
 All three profiles have **가려지면 쉬기** enabled. In 0.2.0, Balanced and High quality idle rates were lowered from 30/60 to 20/30. Settings files retaining the old Balanced or High quality values are read as the same profiles with the new values. Liche always renders at the maximum rate while speaking, reacting, being dragged, or fading.
 
@@ -131,13 +129,13 @@ On a Retina screen, the card's glass, icons, the marks above her head, text, and
 
 On a non-Retina screen, Liche is drawn as before in every profile. Higher quality uses more CPU and GPU. On laptops, we recommend **균형** or **절약**. If you move the card to a screen with another scale, Liche redraws for that screen at once.
 
-At the bottom, **지금 리체가 쓰는 양** (Liche's current resource use) shows frame rate, CPU, GPU, and memory use every second. All changes except sharpness apply immediately. **지금 다시 시작** relaunches only the character, without interrupting chat or the connection.
+At the bottom, **지금 리체가 쓰는 양** (Liche's current resource use) shows frame rate, CPU, GPU, and memory use every second. All changes apply immediately.
 
 ## General
 
 | Group | Option | Description |
 | --- | --- | --- |
-| **시작** (Startup) | **컴퓨터를 켜면 리체도 시작** (Start Liche when the computer starts) | Starts Liche and her connection when you sign in. Also registers a login item on macOS. If approval is needed, allow Agent Liche through **시스템 설정 열기 ›** (Open System Settings ›). See [macOS instructions](install-mac.md#5-starting-automatically-at-login) |
+| **시작** (Startup) | **컴퓨터를 켜면 리체도 시작** (Start Liche when the computer starts) | Starts Liche and her connection when you sign in. It registers a login item. If approval is needed, allow Agent Liche through **시스템 설정 열기 ›** (Open System Settings ›). See [macOS instructions](install-mac.md#5-starting-automatically-at-login) |
 | **기록** (History) | **기록 폴더** (History folder) | Opens the folder storing chat history and this window's settings, with **폴더 열기** |
 | **초기화** (Reset) | **초기화…** (Reset…) | Deletes both Everyday and Work chat histories, attachments, and Liche's memories. A confirmation appears first. Deleted history cannot be recovered |
 

@@ -4,7 +4,7 @@
 
 > For the version we sell and the new one, see [Windows version](../README.md#windows-version).
 
-This page covers the Windows file 0.1.0 (`Liche-0.1.0-windows-x64.zip`). Notes about Windows on the other pages of this guide were written for an edition that was not published, and may differ from this file.
+This page covers the Windows file 0.1.0 (`Liche-0.1.0-windows-x64.zip`). Features that only the Mac version has are listed under [Differences from the Mac version](#differences-from-the-mac-version).
 
 ## What you need
 
@@ -91,12 +91,34 @@ There is no installer, so Liche does not appear under **Settings › Apps**. Del
 | --- | --- |
 | `%LOCALAPPDATA%\LizeWidget` | Chat history and attachments, saved connection, display and notification settings, card position, and logs |
 | `Documents\LizeWidget` | Widget settings `settings.json` and error records |
-| `Documents\Lize` | Guides and agent working files. Check for files you created first |
+| `Documents\Lize` | The folder Hermes works in. Check for files you created first |
 | `%LOCALAPPDATA%\a001_Cartoon` | Unreal Engine settings and logs, if any remain |
 
 Enter `%LOCALAPPDATA%` in `Win+R` to open that folder. **Documents** is the Documents folder on the left side of File Explorer. It may be inside OneDrive.
 
 The connected agent is a separate program. Uninstalling Liche leaves that program and its data in place.
+
+## Differences from the Mac version
+
+| Item | Windows version |
+| --- | --- |
+| Agents | Connects to Hermes only ([how to connect](first-run.md#windows-connection-settings)) |
+| Chat | You can switch between an everyday view, **일상**, and a developer view, **개발자**. Both share one chat history |
+| Reply waiting time | Liche stops waiting after two minutes without an update, also while the agent uses tools |
+| **⋯** icons on the card | **고정핀** (Pin), **위치이동** (Move), **크기조절** (Resize), and **설정** (Settings). Drag the icon to move or resize the card |
+| **리체 설정** (Liche Settings) | Tabs **일반** (General: connection settings, light mode, chat colors, always on top), **알림** (Notifications), **캐릭터** (Character: glasses, reset), **상태** (Status), and **개발자** (Developer) |
+| New versions | The app does not tell you. Check the [store product page](https://app.gujo.io/products/287?lang=en) |
+| Diagnostic log | Open `input.log` in `%LOCALAPPDATA%\LizeWidget\logs` yourself |
+
+These features are in the Mac version only:
+
+- Entering a key for [emotion judgment (JEV)](jev.md) and turning it on
+- [Guide files](guides.md) and the default guides
+- Separate Everyday and Work conversations, and an outfit for each mode
+- Settings search, text size, color schemes, and performance settings
+- Centering the card on the screen, fading when the pointer approaches, and hiding during full-screen apps
+- Starting Liche when the computer starts
+- New version notifications, creating a diagnostic file, and opening the history folder from settings
 
 ## Next steps
 
