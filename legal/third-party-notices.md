@@ -18,7 +18,7 @@ Mac 판에서는 **설정 › 정보 › 제3자 고지**에서 이 파일을 �
 ## Mac 판 고지 파일의 구성
 
 1. **패키지:** 작업 창, 서비스, 명령줄 도구, 위젯이 쓰는 Rust와 npm 패키지의 이름, 버전, 라이선스
-2. **Unreal Engine:** Unreal® Engine 사용권의 표시 문구, 3D 리체 프로그램에 들어 있는 엔진의 제3자 소프트웨어, KawaiiPhysics 플러그인
+2. **Unreal Engine:** Unreal® Engine 사용권의 표시 문구, 3D 리체 프로그램에 들어 있는 엔진의 제3자 소프트웨어와 글꼴, KawaiiPhysics 플러그인
 3. **라이선스 전문:** 위 구성 요소의 라이선스 글
 
 3D 리체 프로그램 안의 `GUJO Agent Liche.app/Contents/Helpers/LicheCharacter.app/Contents/UE/NOTICES.txt`에도 엔진의 고지가 있습니다.
@@ -30,6 +30,7 @@ Mac 판에서는 **설정 › 정보 › 제3자 고지**에서 이 파일을 �
 | Unreal® Engine | Epic Games, Inc. | 3D 리체를 그리는 엔진입니다 |
 | KawaiiPhysics | pafuhana1213 | 머리카락과 옷의 흔들림을 계산하는 플러그인입니다. MIT 라이선스 |
 | NEXON Lv.1 Gothic | NEXON Korea | 3D 리체 카드의 글꼴입니다. 앱 안에 포함해서만 씁니다 |
+| Roboto, Droid Sans, Noto | Google | 엔진이 3D 리체 프로그램에 함께 넣는 글꼴입니다. Apache License 2.0(Roboto, Droid Sans), SIL Open Font License 1.1(Noto) |
 | Rust와 npm 패키지 | 각 패키지의 저작자 | 각자의 라이선스를 따릅니다 |
 | Microsoft Visual C++ 재배포 패키지 | Microsoft Corporation | Windows 패키지에만 들어 있습니다. 필요한 PC에서만 시작 파일이 설치를 묻습니다 |
 

@@ -18,7 +18,7 @@ On the Mac version, see this file under **Settings › About › Third-party not
 ## Contents of the Mac notice file
 
 1. **Packages:** The names, versions, and licenses of the Rust and npm packages used by the work window, the service, the command line tool, and the widget
-2. **Unreal Engine:** The Unreal® Engine license attribution, the third-party software of the engine in the 3D Liche program, and the KawaiiPhysics plugin
+2. **Unreal Engine:** The Unreal® Engine license attribution, the third-party software and fonts of the engine in the 3D Liche program, and the KawaiiPhysics plugin
 3. **License texts:** The license texts of these components
 
 The engine's notices are also in `GUJO Agent Liche.app/Contents/Helpers/LicheCharacter.app/Contents/UE/NOTICES.txt`, inside the 3D Liche program.
@@ -30,6 +30,7 @@ The engine's notices are also in `GUJO Agent Liche.app/Contents/Helpers/LicheCha
 | Unreal® Engine | Epic Games, Inc. | Engine that renders the 3D Liche |
 | KawaiiPhysics | pafuhana1213 | Plugin that calculates hair and clothing movement. MIT License |
 | NEXON Lv.1 Gothic | NEXON Korea | Font on the 3D Liche card. Used only inside the app |
+| Roboto, Droid Sans, and Noto | Google | Fonts that the engine puts into the 3D Liche program. Apache License 2.0 (Roboto and Droid Sans), SIL Open Font License 1.1 (Noto) |
 | Rust and npm packages | The authors of each package | Each under its own license |
 | Microsoft Visual C++ Redistributable | Microsoft Corporation | Included only in the Windows package. The launcher asks to install it only on PCs that need it |
 
