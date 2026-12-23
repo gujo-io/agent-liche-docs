@@ -32,7 +32,6 @@ Mac 판에서는 **설정 › 정보 › 제3자 고지**에서 이 파일을 �
 | NEXON Lv.1 Gothic | NEXON Korea | 3D 리체 카드의 글꼴입니다. 앱 안에 포함해서만 씁니다 |
 | Roboto, Droid Sans, Noto | Google | 엔진이 3D 리체 프로그램에 함께 넣는 글꼴입니다. Apache License 2.0(Roboto, Droid Sans), SIL Open Font License 1.1(Noto) |
 | Rust와 npm 패키지 | 각 패키지의 저작자 | 각자의 라이선스를 따릅니다 |
-| Microsoft Visual C++ 재배포 패키지 | Microsoft Corporation | Windows 패키지에만 들어 있습니다. 필요한 PC에서만 시작 파일이 설치를 묻습니다 |
 
 Agent Liche uses Unreal® Engine. Unreal® is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere.
 

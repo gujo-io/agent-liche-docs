@@ -32,7 +32,6 @@ The engine's notices are also in `GUJO Agent Liche.app/Contents/Helpers/LicheCha
 | NEXON Lv.1 Gothic | NEXON Korea | Font on the 3D Liche card. Used only inside the app |
 | Roboto, Droid Sans, and Noto | Google | Fonts that the engine puts into the 3D Liche program. Apache License 2.0 (Roboto and Droid Sans), SIL Open Font License 1.1 (Noto) |
 | Rust and npm packages | The authors of each package | Each under its own license |
-| Microsoft Visual C++ Redistributable | Microsoft Corporation | Included only in the Windows package. The launcher asks to install it only on PCs that need it |
 
 Agent Liche uses Unreal® Engine. Unreal® is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere.
 
