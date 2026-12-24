@@ -2,36 +2,36 @@
 
 [안내서 처음으로](../README.md) · [English](../en/legal/third-party-notices.md)
 
-Agent Liche에는 다른 회사와 개인이 만든 소프트웨어, 글꼴, 엔진이 들어 있어요. 리체 자체(프로그램, 캐릭터, 그림과 그 밖의 콘텐츠)는 판매자의 것이며 아래 라이선스로 배포하지 않아요. 리체의 사용 조건은 [최종 사용자 사용권 계약 (EULA)](eula.md)에 있고, 각 구성 요소에는 그 구성 요소의 라이선스가 적용돼요.
+Agent Liche에는 다른 회사와 개인이 만든 소프트웨어, 글꼴, 엔진이 들어 있습니다. 리체 자체(프로그램, 캐릭터, 그림과 그 밖의 콘텐츠)는 판매자의 것이며 아래 라이선스로 배포하지 않습니다. 리체의 사용 조건은 [최종 사용자 사용권 계약 (EULA)](eula.md)에 있고, 각 구성 요소에는 그 구성 요소의 라이선스가 적용됩니다.
 
 ## 고지 파일
 
-Mac 판의 전체 목록과 라이선스 전문은 패키지에 들어 있는 **`THIRD-PARTY-NOTICES.txt`**가 기준입니다. 이 페이지는 그 파일을 찾는 방법과 주요 구성 요소를 요약해요. 이 페이지와 고지 파일이 다르면 고지 파일이 우선해요.
+전체 목록과 라이선스 전문은 패키지에 들어 있는 고지 파일이 기준입니다. 이 페이지는 그 파일을 찾는 방법과 주요 구성 요소를 요약합니다. 이 페이지와 고지 파일이 다르면 고지 파일이 우선합니다.
 
 | 플랫폼 | 고지 파일의 위치 |
 | --- | --- |
 | Windows | 압축을 푼 폴더 맨 위의 `NOTICES.txt`, 그리고 `a001_Cartoon\Binaries\Win64`의 글꼴 안내 `Pretendard-OFL.txt`와 `Liche-Font-Sources.md` |
-| macOS | `Agent Liche.app/Contents/Resources/THIRD-PARTY-NOTICES.txt` (Finder에서 앱을 오른쪽 클릭 › **패키지 내용 보기**) |
+| macOS | `GUJO Agent Liche.app/Contents/Resources/THIRD_PARTY_NOTICES`와 `NOTICE` (Finder에서 앱을 오른쪽 클릭 › **패키지 내용 보기**) |
 
-Mac 판에서 **리체 설정 › 리체 정보 › 도움말과 약관 › 제3자 고지**를 누르면 이 파일이 기본 텍스트 앱으로 열립니다. 파일을 찾지 못하면 이 페이지를 열어요.
+Mac 판에서는 **설정 › 정보 › 제3자 고지**에서 이 파일을 봅니다.
 
 ## Mac 판 고지 파일의 구성
 
-1. **Unreal Engine:** Unreal® Engine 사용권의 표시 문구, 리체 캐릭터 프로그램(Shipping 빌드)이 실제로 쓰는 엔진의 제3자 모듈과 그 라이선스 전문(엔진의 모듈 목록에서 만든 것), 엔진 모듈 안에 들어 있는 다른 출처의 코드
-2. **Unreal Engine 플러그인:** KawaiiPhysics와 프로젝트의 다른 플러그인
-3. **글꼴과 그 밖의 자료:** NEXON Lv.1 Gothic, 교보 손글씨 2019, Hermes Agent 아이콘, 화면 라이브러리의 기본 글꼴
-4. **Rust 라이브러리:** 대화창 프로그램(`LicheInput`)과 감정 판단 프로그램(`liche-judge`)이 쓰는 모든 크레이트와 그 라이선스 전문
+1. **패키지:** 작업 창, 서비스, 명령줄 도구, 위젯이 쓰는 Rust와 npm 패키지의 이름, 버전, 라이선스
+2. **Unreal Engine:** Unreal® Engine 사용권의 표시 문구, 3D 리체 프로그램에 들어 있는 엔진의 제3자 소프트웨어, KawaiiPhysics 플러그인
+3. **라이선스 전문:** 위 구성 요소의 라이선스 글
+
+3D 리체 프로그램 안의 `GUJO Agent Liche.app/Contents/Helpers/LicheCharacter.app/Contents/UE/NOTICES.txt`에도 엔진의 고지가 있습니다.
 
 ## 주요 구성 요소
 
 | 구성 요소 | 권리자 | 비고 |
 | --- | --- | --- |
-| Unreal® Engine 5.8 | Epic Games, Inc. | 리체 캐릭터를 그리는 엔진이에요 |
-| KawaiiPhysics | pafuhana1213 | 머리카락과 옷의 흔들림을 계산하는 플러그인이에요. MIT 라이선스 |
-| NEXON Lv.1 Gothic | NEXON Korea | 설정 창과 메뉴의 글꼴이에요 |
-| 교보 손글씨 2019 | 교보문고 | 대화창 말풍선의 글꼴이에요. 앱 안에 포함해서만 써요 |
-| Rust 라이브러리 | 각 라이브러리의 저작자 | 대화창 프로그램과 Mac 판의 감정 판단 프로그램이 쓰는 라이브러리입니다. 각자의 라이선스를 따라요 |
-| Microsoft Visual C++ 재배포 패키지 | Microsoft Corporation | Windows 패키지에만 들어 있어요. 필요한 PC에서만 시작 파일이 설치를 물어요 |
+| Unreal® Engine | Epic Games, Inc. | 3D 리체를 그리는 엔진입니다 |
+| KawaiiPhysics | pafuhana1213 | 머리카락과 옷의 흔들림을 계산하는 플러그인입니다. MIT 라이선스 |
+| NEXON Lv.1 Gothic | NEXON Korea | 3D 리체 카드의 글꼴입니다. 앱 안에 포함해서만 씁니다 |
+| Rust와 npm 패키지 | 각 패키지의 저작자 | 각자의 라이선스를 따릅니다 |
+| Microsoft Visual C++ 재배포 패키지 | Microsoft Corporation | Windows 패키지에만 들어 있습니다. 필요한 PC에서만 시작 파일이 설치를 묻습니다 |
 
 Agent Liche uses Unreal® Engine. Unreal® is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere.
 
@@ -41,7 +41,4 @@ Portions of this software are copyright © The FreeType Project (http://www.free
 
 ## 함께 쓰는 바깥 서비스
 
-아래는 리체에 들어 있지 않고, 여러분이 고르면 함께 쓰는 서비스예요. 각 서비스의 약관을 따라요.
-
-- 여러분이 연결한 AI 에이전트(Claude Code, Codex, OpenClaw, Hermes 등)와 그 AI 서비스
-- Mac 판에서 감정 판단(JEV)을 켰을 때의 TypeSafe AI
+여러분이 연결한 AI 에이전트(Claude Code, Codex, OpenClaw, Hermes 등)와 그 AI 서비스는 리체에 들어 있지 않습니다. 각 서비스의 약관을 따릅니다.

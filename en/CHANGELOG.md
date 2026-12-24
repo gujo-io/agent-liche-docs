@@ -4,38 +4,74 @@
 
 This page lists changes in each version of Agent Liche. See [Updating](docs/updates.md) for how to switch to a new version.
 
+## 0.3.1 (macOS)
+
+The app is now called GUJO Agent Liche. Chats, bots, folders, and settings share one work window, and the 3D Liche stays on your desktop. To move from the earlier app, see [Moving from the earlier Agent Liche](docs/updates.md#moving-from-the-earlier-agent-liche).
+
+### What is new
+
+- **First connection:** On first open, Liche looks for an AI agent on this computer and connects it. A button installs the connector for Claude Code or Codex. Node.js must be installed first. See [Connecting an agent](docs/agents.md).
+- **Bringing things over:** Liche brings over the chat history and settings of the earlier Agent Liche. She only reads the earlier files and never changes them.
+- **Conversations that continue:** After a restart, your agent continues the same conversation. If it cannot, Liche tells you and starts a new one.
+- **Bots:** Make a bot that does one job. Say what it should do, and Claude Code or Codex drafts its name, character, and rules. See [Making a bot](docs/guides.md#making-a-bot).
+- **Asking your folders:** Search the text of a registered folder and ask questions about it. Claude Code or Codex answers. You can also put several folders in a group and ask them all at once. See [Asking your folders](docs/folders.md).
+- **Replying from a notification:** Reply to an answer straight from its Mac notification. Approvals happen only in the work window.
+- **File previews:** Click a file that your agent made or changed to preview it.
+- **Less in your way:** Turn **Hide while the mouse is over her**, **Always on top**, and **Click through** on and off in Liche's ⋯ menu.
+- **Easier to move:** Drag Liche or any part of the glass to move her, and drag a corner of the glass to resize the card.
+- **Dot Liche, or none:** Choose the light dot Liche instead of 3D, or turn her off and call her from the menu bar or with the shortcut.
+- **English:** The work window is in Korean and English.
+
+### What is gone
+
+- The handwritten speech bubbles beside Liche, the separate chat window, and the Liche settings window
+- The color sets, brightness, and text size of the chat window. The work window follows the light or dark appearance of your system.
+- A separate model and thinking depth for each mode. Daily and Work share one setting.
+- The optional [emotion judgment (JEV)](docs/jev.md). Her expressions follow what happens in the chat.
+- The automatic notice of a new version. **Settings › About › Check for a new version** opens the product page in the store.
+
+### Known issues
+
+For current issues and what to do about them, see [Troubleshooting](docs/troubleshooting.md#known-issues).
+
+## 0.2.1 (macOS, 2026-12-17)
+
+- The icons of the app and the chat companion show the new Liche artwork.
+- Libraries used by the app got security updates.
+- In the first 20-minute memory check before release, the chat companion grew by 5.5 MB per hour, above the 5 MB limit. One recheck, planned in advance, passed both limits with -6.2 MB for the companion and 31.6 MB for the widget.
+
 ## 0.2.0
 
 ### Read this first
 
 - **The macOS edition comes first.** 0.2.0 is **the first macOS edition of Agent Liche**. ~~Windows 0.2.0 is not published yet; until it is, the Windows file you get from the store is **0.1.0**. When Windows 0.2.0 is out, this changelog and [Windows installation](docs/install-windows.md) will say so.~~ **(Correction, 2026-12-23) Windows 0.2.0 was not published. For Windows today, see [Windows version](README.md#windows-version).**
 - **macOS:** The app is **`Agent Liche.app`** and supports **only Apple Silicon Macs** running macOS 14 or later. It is Developer ID signed and notarized by Apple. On first launch, you only see the confirmation asking whether to open an app downloaded from the Internet. 16 GB of memory is recommended; 8 GB is the minimum.
-- **Checking files:** Each file's name, size, and SHA-256 are listed under **Version history** on the [store product page](https://app.gujo.io/products/287?lang=en). See [macOS installation](docs/install-mac.md#checking-your-download-optional) for how to check them.
-- ~~**Windows 0.2.0 will start like a fresh installation.** The app and internal names now match Agent Liche, so on Windows, people coming from 0.1.0 start with fresh settings, chat history, layout, and agent connections, and the old data stays in the old folders. When Windows 0.2.0 is out, read [Cleaning up old folders](docs/updates.md#cleaning-up-old-folders) first. Windows 0.2.0 starts from **`AgentLiche.exe`** at the top of the extracted folder and is not code-signed, so SmartScreen appears on first launch (**More info › Run anyway**).~~ **(Correction, 2026-12-23) Windows 0.2.0 was not published.**
+- **Checking files:** Each file's name, size, and SHA-256 are listed under **Version history** on the [store product page](https://app.gujo.io/products/287?lang=en). See [macOS installation](https://github.com/gujo-io/agent-liche-docs/blob/10195bc6e828c5bf0f4457245621089223f57481/en/docs/install-mac.md#checking-your-download-optional) for how to check them.
+- ~~**Windows 0.2.0 will start like a fresh installation.** The app and internal names now match Agent Liche, so on Windows, people coming from 0.1.0 start with fresh settings, chat history, layout, and agent connections, and the old data stays in the old folders. When Windows 0.2.0 is out, read [Cleaning up old folders](https://github.com/gujo-io/agent-liche-docs/blob/10195bc6e828c5bf0f4457245621089223f57481/en/docs/updates.md#cleaning-up-old-folders) first. Windows 0.2.0 starts from **`AgentLiche.exe`** at the top of the extracted folder and is not code-signed, so SmartScreen appears on first launch (**More info › Run anyway**).~~ **(Correction, 2026-12-23) Windows 0.2.0 was not published.**
 
 ### Chat and Liche's reactions
 
 - **Everyday and Work:** Keep two separate conversations, with clothes and glasses chosen for each mode. Everyday defaults to pajamas. Work defaults to a maid outfit and glasses.
-- **Model and thinking depth for every agent:** Choose a separate model and thinking depth for each mode under **리체 설정 › 모드 › 일상/업무 › 대화** (Liche Settings › Modes › Everyday/Work › Chat). Claude Code, Codex, OpenClaw, and Hermes all show the choices that agent reports, and a choice applies to that mode's conversation right away. The thinking depths of the chosen model update at once. The gear in the chat header takes you there directly. See [Choices by agent](docs/agents.md#models-and-thinking-depth-by-agent).
-- **Default guides:** Default `common.md`, `daily.md`, and `developer.md` guides are included so Liche replies in character from the start. Files are created only when missing. Your edits are never overwritten. Deleted files return with default content on the next launch. To disable a guide, leave its file empty. See [Guide files](docs/guides.md#default-guides).
+- **Model and thinking depth for every agent:** Choose a separate model and thinking depth for each mode under **리체 설정 › 모드 › 일상/업무 › 대화** (Liche Settings › Modes › Everyday/Work › Chat). Claude Code, Codex, OpenClaw, and Hermes all show the choices that agent reports, and a choice applies to that mode's conversation right away. The thinking depths of the chosen model update at once. The gear in the chat header takes you there directly. See [Choices by agent](https://github.com/gujo-io/agent-liche-docs/blob/10195bc6e828c5bf0f4457245621089223f57481/en/docs/agents.md#models-and-thinking-depth-by-agent).
+- **Default guides:** Default `common.md`, `daily.md`, and `developer.md` guides are included so Liche replies in character from the start. Files are created only when missing. Your edits are never overwritten. Deleted files return with default content on the next launch. To disable a guide, leave its file empty. See [Guide files](https://github.com/gujo-io/agent-liche-docs/blob/10195bc6e828c5bf0f4457245621089223f57481/en/docs/guides.md#default-guides).
 - **Requests outside the current mode:** The default guides tell Liche to suggest the other mode once, then help in the current mode if you prefer. She does not refuse because of the mode.
-- **Long tool tasks:** The two-minute "응답이 없어요" (No response) limit does not apply while an agent uses tools. The chat shows "작업 중이에요 · 경과 시간" (Working · elapsed time). Liche only stops waiting after 30 minutes without an update. Set `LICHE_INPUT_TOOL_TIMEOUT_MINUTES` to change this to 2–1440 minutes. See [Reply waiting times](docs/first-run.md#reply-waiting-times).
+- **Long tool tasks:** The two-minute "응답이 없어요" (No response) limit does not apply while an agent uses tools. The chat shows "작업 중이에요 · 경과 시간" (Working · elapsed time). Liche only stops waiting after 30 minutes without an update. Set `LICHE_INPUT_TOOL_TIMEOUT_MINUTES` to change this to 2–1440 minutes. See [Reply waiting times](https://github.com/gujo-io/agent-liche-docs/blob/10195bc6e828c5bf0f4457245621089223f57481/en/docs/first-run.md#reply-waiting-times).
 - **Approve and reject:** When an agent asks before using a tool, choose **승인** (Approve) or **거절** (Reject) in the chat window. Liche answers only with the one-time option the agent sent with its request and never picks a lasting rule such as "always allow".
-- **Codex asks you:** Codex connects in **Workspace access** mode. It asks for approval in the chat window before writing outside its work folder and the temporary folders, or before using the network. See [How Codex asks for approval](docs/agents.md#how-codex-asks-for-approval).
+- **Codex asks you:** Codex connects in **Workspace access** mode. It asks for approval in the chat window before writing outside its work folder and the temporary folders, or before using the network. See [How Codex asks for approval](https://github.com/gujo-io/agent-liche-docs/blob/10195bc6e828c5bf0f4457245621089223f57481/en/docs/agents.md#how-codex-asks-for-approval).
 - **Switching agents while connected:** Pick another agent while one is connected and the button changes to **연결하기** (Connect). Press it and both modes reconnect to the new agent.
 - **Long replies arrive line by line:** A long reply without blank lines (Hermes, for example) appears line by line instead of all at once at the end.
 - **Chat polish:** A code block's language name is a small label above the block. Approval cards use the chat's handwriting, with paths and commands in a fixed-width font. A reply stopped with **■ 중지** (Stop) ends with "멈췄어요" (Stopped).
 - **Hanja conversion on macOS:** While typing a Korean syllable in the input box, press `⌥Return` to open the Hanja candidate list.
 - **Ending an agent ends what it started:** When you quit Liche or switch agents, Liche also ends the commands the agent started. **■ 중지** (Stop) only stops the current reply; the agent decides what it keeps running.
 - **Reactions without emotion judgment:** Liche looks thoughtful while waiting, types on a laptop during Work tool tasks, looks surprised at approval requests, and looks happy when a reply ends. These are rule-based reactions to situations, not emotions inferred from the conversation.
-- **Emotion judgment (JEV) is optional:** Use your own key to choose expressions and moods that match the conversation. Each judged exchange calls JEV **twice**: once for emotion and once for speech-bubble reactions. When enabled, it sends part of the conversation to TypeSafe AI in the United States and incurs separate fees. Keys are passed to `liche-judge --store-key` only through standard input, then stored in the macOS keychain. See [Keys, fees, and information sent](docs/jev.md).
+- **Emotion judgment (JEV) is optional:** Use your own key to choose expressions and moods that match the conversation. Each judged exchange calls JEV **twice**: once for emotion and once for speech-bubble reactions. When enabled, it sends part of the conversation to TypeSafe AI in the United States and incurs separate fees. Keys are passed to `liche-judge --store-key` only through standard input, then stored in the macOS keychain. See [Keys, fees, and information sent](https://github.com/gujo-io/agent-liche-docs/blob/10195bc6e828c5bf0f4457245621089223f57481/en/docs/jev.md).
 - **She cries when she cannot connect:** If Liche is not connected to an agent, or the connection is lost, she cries. She stops as soon as the connection is back.
 - **She dozes as time passes:** When nobody talks to her for a while, she dozes with Zz above her head, and later falls fast asleep. Click her or talk to her to wake her.
-- **Why a connection fails, and what to do:** When an agent cannot start, Liche reads the reason and shows **연결 중** (Connecting), **다시 시도 중** (Retrying), **해결 필요** (Needs a fix), or **연결됨** (Connected), with the command to run, a **복사** (Copy) button, and **다시 연결** (Reconnect). For OpenClaw, Liche checks that its gateway is running even before connecting. See [When the connection fails](docs/troubleshooting.md#when-the-connection-fails).
+- **Why a connection fails, and what to do:** When an agent cannot start, Liche reads the reason and shows **연결 중** (Connecting), **다시 시도 중** (Retrying), **해결 필요** (Needs a fix), or **연결됨** (Connected), with the command to run, a **복사** (Copy) button, and **다시 연결** (Reconnect). For OpenClaw, Liche checks that its gateway is running even before connecting. See [When the connection fails](https://github.com/gujo-io/agent-liche-docs/blob/10195bc6e828c5bf0f4457245621089223f57481/en/docs/troubleshooting.md#when-the-connection-fails).
 
 ### Display and settings
 
-- **Sharp on Retina:** On a Retina screen, the card (Liche, the icons, the marks above her head) and the Liche Settings window are drawn at the screen's own pixels. Liche's 3D image follows the performance profile: **고품질** (High quality) 2×, **균형** (Balanced) 1.5×, **절약** (Power saving) 1×. Non-Retina screens are unchanged. See [Performance](docs/settings.md#performance).
+- **Sharp on Retina:** On a Retina screen, the card (Liche, the icons, the marks above her head) and the Liche Settings window are drawn at the screen's own pixels. Liche's 3D image follows the performance profile: **고품질** (High quality) 2×, **균형** (Balanced) 1.5×, **절약** (Power saving) 1×. Non-Retina screens are unchanged. See [Performance](https://github.com/gujo-io/agent-liche-docs/blob/10195bc6e828c5bf0f4457245621089223f57481/en/docs/settings.md#performance).
 - **She appears on a busy Mac:** On a Mac whose GPU is busy with other apps, Liche started in the background (as a login item, for example) no longer gives up when her first frames are slow; she waits and appears.
 - **She does not keep your Mac awake:** While Liche runs, display sleep, the screen saver, sleep, and the lock screen happen as your Mac's settings say. Liche pauses drawing meanwhile.
 - **Every Mac draws the same way:** From M1 to the newest Macs, Liche uses the same rendering path (Metal SM5), which uses less memory and makes the package smaller.
@@ -51,10 +87,10 @@ This page lists changes in each version of Agent Liche. See [Updating](docs/upda
 
 - **Agent installation helper:** If no agent is installed, Liche shows the steps, commands to copy, and official instructions. Liche does not install them for you.
 - **About Liche:** Shows the guide, license agreement, third-party notices, contact details, and an AI notice explaining that replies come from the connected AI agent.
-- **Third-party notices:** The package includes `THIRD-PARTY-NOTICES.txt`. Open it through **리체 정보 › 제3자 고지** (About Liche › Third-party notices). See [Third-party notices](legal/third-party-notices.md).
+- **Third-party notices:** The package includes `THIRD-PARTY-NOTICES.txt`. Open it through **리체 정보 › 제3자 고지** (About Liche › Third-party notices). See [Third-party notices](https://github.com/gujo-io/agent-liche-docs/blob/10195bc6e828c5bf0f4457245621089223f57481/en/legal/third-party-notices.md).
 - **Create diagnostic file:** Makes a desktop zip of logs, settings, and recent crash reports for support. It excludes chat history, attachments, JEV key files, and memory dumps. It redacts chat text, keys, tokens, and user paths in logs. It is not sent automatically.
 - **New version notifications:** Once a day and when you open About Liche, Liche checks a small version file that the Gujo store makes for the product, then tells you if a new version is available. The store may see your IP address. Turn this off with **리체 정보 › 새 버전 알림** (About Liche › New version notifications). The app is not downloaded or installed automatically.
-- **External connections:** [Privacy and data](docs/privacy.md#external-connections) lists everything Liche sends over the network. The retail package has no telemetry, crash report uploads, or listening ports.
+- **External connections:** [Privacy and data](https://github.com/gujo-io/agent-liche-docs/blob/10195bc6e828c5bf0f4457245621089223f57481/en/docs/privacy.md#external-connections) lists everything Liche sends over the network. The retail package has no telemetry, crash report uploads, or listening ports.
 
 ### Known issues
 

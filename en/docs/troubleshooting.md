@@ -8,8 +8,10 @@
 
 | Platform | Issue | Solution or workaround |
 | --- | --- | --- |
-| macOS | The first time you open the app from an external drive (a removable volume), macOS asks whether it may access the removable volume, and the chat window does not start until you answer | Click **Allow** (Korean: **허용**), or move the app to the **Applications** folder and open it there ([macOS installation](install-mac.md#2-moving-to-applications)) |
-| macOS | When Liche runs for a long time, the character program's memory grows slowly. This comes from the engine (Unreal Engine); before release it measured about 38 MB per hour | Quitting and reopening Liche frees it. We plan to ship the fix in an update once the engine has one |
+| macOS | When you first open the app from an external drive, macOS asks about access to a removable volume, and the app waits until you answer | Click **Allow**, or move the app to **Applications** and open it there. See [macOS installation](install-mac.md#2-moving-to-applications) |
+| macOS | The 3D Liche uses a lot of memory. She uses more on a larger screen, and a little more the longer she runs | Quit and reopen Liche to free it. To use less, choose **Dot** under **Settings › Liche › Display** |
+| macOS | After you change the agent of a bot, the running conversation is still answered by the earlier agent | Click **New conversation** |
+| macOS | If you replace the app with a new version while an answer is running, that answer is cut off | Wait until the answer ends, quit Liche, then replace the app |
 | Windows | The Windows version is not code-signed, so SmartScreen shows "Windows protected your PC" (Korean: "Windows의 PC 보호") on first launch | Click **More info › Run anyway** (Korean: **추가 정보 › 실행**). See [instructions](install-windows.md#when-windows-protected-your-pc-appears-smartscreen) |
 | Windows | PCs with Smart App Control enabled may block the unsigned file without a **Run anyway** button | Contact support |
 | Windows | The screen saver and automatic lock may not come while Liche runs | Lock your PC with Windows key + L when you step away |
@@ -27,94 +29,40 @@ The Windows version connects to Hermes only and shows its status on the Hermes c
 
 ### Mac version
 
-Liche runs the agent you chose (OpenClaw, Claude Code, Codex, Hermes) herself to talk with it. If the agent cannot start, Liche reads the reason, shows it, and tells you what to do, with the command. Liche never installs, starts, or reconfigures an agent for you. Run the commands yourself.
+If the agent cannot start, Liche shows the reason and what to do. You see it above the message box in the work window and under **Settings › Connection**. Click **Copy** to copy a command, run it in Terminal, and click **Reconnect** when the problem is fixed. Liche does not run these commands for you.
 
-### Where it appears
+The state and the reason are in Korean even when the work window is in English, so this page lists the Korean text.
 
-- **리체 시작하기 › 리체를 연결해 주세요** (Start Liche › Please connect Liche, macOS): The chosen agent's row shows the status, and a box below it shows the reason and the command. Click **복사** (Copy) beside the command to copy it.
-- **The chat window** (above the input box): The same reason and command, **복사** (Copy), and **다시 연결** (Reconnect).
-- **리체 설정 › 연결** (Liche Settings › Connections): The status appears beside the agent's name, with the reason in one line below it. **연결 설정 열기** (Open connection settings) opens the connection screen above.
-
-### Status names
-
-| Status | Meaning | What to do |
+| State | Meaning | What to do |
 | --- | --- | --- |
-| 연결 중 (Connecting) | Liche is starting the agent. | Wait a moment. |
-| 다시 시도 중 (3/8) (Retrying (3/8)) | The agent could not start, so Liche is trying again on her own. The number is the attempt; she tries up to 8 times. | Fix the reason below, then click **다시 연결** (Reconnect) to try again at once instead of waiting. |
-| 해결 필요 (Needs a fix) | Liche stopped trying again. | Fix the reason, then click **다시 연결**. |
-| 연결됨 (Connected) | You can chat. | |
+| Connecting… | The agent is starting | Wait a moment |
+| 다시 시도 중 (3/8) (Trying again) | It could not start, and Liche is trying again by herself | Fix the reason and click **Reconnect** to try at once |
+| 해결 필요 (Action needed) | Liche stopped trying | Fix the reason and click **Reconnect** |
+| Sign-in needed | You need to sign in to the agent. Your text stays as a draft | Sign in with the steps above the message box |
+| Connects when you send the first message | The agent has not started yet | Send a message |
+| Connected | You can chat | |
 
-While she is not connected, Liche cries inside her card. She stops as soon as the connection is back.
+### What to do, by reason
 
-### Common reasons
-
-Paste the commands into Terminal.
-
-#### OpenClaw
-
-- **OpenClaw 설정에 고칠 곳이 있어요** (OpenClaw's settings need fixing)
-  OpenClaw's settings file has a value this version does not know. This often happens after another OpenClaw version changed the settings.
-  ```
-  openclaw doctor --fix
-  ```
-- **OpenClaw 게이트웨이가 꺼져 있어요** (OpenClaw's gateway is off)
-  OpenClaw talks through its gateway service. If you never installed the gateway, run both commands in order; if you did, run only the second.
-  ```
-  openclaw gateway install
-  openclaw gateway start
-  ```
-  Liche checks that the gateway is running even before connecting, and says so in the OpenClaw row if it is off.
-- **OpenClaw 게이트웨이가 인증을 요구해요** (OpenClaw's gateway requires authentication)
-  Appears when the gateway's token or pairing does not match. Run OpenClaw's check with the command below and follow what it says.
-  ```
-  openclaw doctor
-  ```
-- **OpenClaw가 자기 데이터를 정리하는 중이에요** (OpenClaw is tidying its own data)
-  While OpenClaw tidies its data, it cannot start for a moment. When it finishes, Liche reconnects on her own. Nothing to do.
-- **OpenClaw가 오래된 버전이에요** (OpenClaw is an old version)
-  ```
-  npm install -g openclaw@latest --allow-scripts=openclaw
-  ```
-
-#### Claude Code
-
-- **Claude Code에 로그인해야 해요** (You need to sign in to Claude Code)
-  ```
-  claude auth login
-  ```
-
-#### Codex
-
-- **Codex에 로그인해야 해요** (You need to sign in to Codex)
-  If the codex command already exists, run only the second command.
-  ```
-  npm install -g @openai/codex
-  codex login
-  ```
-
-#### Hermes
-
-- **Hermes가 아직 AI 제공자와 연결되지 않았어요** (Hermes is not connected to an AI provider yet)
-  ```
-  hermes model
-  ```
-
-#### Every agent
-
-- **(에이전트)에 필요한 Node.js를 찾지 못했어요** / **(에이전트)에 필요한 Node.js가 오래됐어요** (Node.js needed by (agent) was not found / is too old)
-  The ACP adapters of OpenClaw, Claude Code, and Codex run on Node.js. Install or update it with the command shown (`brew install node` or `brew upgrade node`).
-- **(에이전트)가 리체와 맞지 않는 오래된 버전이에요** ((Agent) is an old version that does not work with Liche)
-  Install the new version of the agent with the installation command shown.
-- **(에이전트)를 실행하지 못했어요** (Could not run (agent))
-  Appears when the agent was deleted or moved. Reinstall it with the installation command shown.
-- **(에이전트)가 응답하지 않아요** ((Agent) is not responding)
-  Check that the agent is running. On macOS, answer any permission dialog first. Liche tries to reconnect after a short wait. See [Connecting an agent](agents.md#when-the-agent-does-not-respond) for detailed steps.
-- **(에이전트)가 대화를 시작하지 못했어요 · (에이전트)가 남긴 말: “…”** ((Agent) could not start a conversation · What (agent) said: "…")
-  When Liche cannot tell the reason, she shows the first line of the agent's own error. Keys, tokens, email addresses, and your user folder name in it are masked. If the agent suggested a command itself (for example, `openclaw doctor`), it is shown too.
+| Reason you see | What to do |
+| --- | --- |
+| **Claude Code 로그인 필요** (sign-in needed) | Run `claude auth login`, or the command shown above the message box |
+| **Codex 로그인 필요** (sign-in needed) | Click **Sign in with ChatGPT**, or run `codex login` |
+| **Hermes AI 제공자 연결 안 됨** (no AI provider) | Run `hermes model` to choose a provider and a model |
+| **OpenClaw 설정 문제** (settings problem) | Run `openclaw doctor --fix`. This often happens after another version of OpenClaw changed the settings |
+| **OpenClaw 게이트웨이 꺼짐** (gateway is off) | Run `openclaw gateway start`. If you never installed the gateway, run `openclaw gateway install` first |
+| **OpenClaw 게이트웨이 인증 필요** (gateway needs authentication) | Run `openclaw doctor` and follow its advice |
+| **OpenClaw 데이터 정리 중** (cleaning up its data) | Wait. Liche reconnects by herself when it is done |
+| **OpenClaw 버전 오래됨**, **(agent) 버전이 리체와 안 맞음** (outdated version) | Install the new version with the command you see |
+| **(agent)에 필요한 Node.js 없음**, **Node.js 오래됨** (Node.js missing or outdated) | Install Node.js with the command you see or from the [official download page](https://nodejs.org/en/download) |
+| **(agent) 실행 안 됨** (does not run) | The agent was deleted or moved. Install it again |
+| **(agent) 응답 없음** (no response) | If a macOS permission dialog is open, answer it first. Run the agent once in Terminal and check that its first setup is finished |
+| **(agent) 연결 끊김** (connection lost) | Liche reconnects by herself. If it does not come back, click **Reconnect** |
+| **(agent) 대화 시작 못 함** (could not start a conversation) | Read the agent's own message shown with it. Keys, tokens, and user names in it are masked |
 
 ### If it still does not work
 
-Create a diagnostic file with **리체 설정 › 리체 정보 › 진단 파일 만들기** (Liche Settings › About Liche › Create diagnostic file) and send it to support. Chat text, keys, and account names are masked in it. Also see [What to include when contacting support](#what-to-include-when-contacting-support) below.
+Make a diagnostics file with **Settings › About › Make a diagnostics file** and send it to support. Also see [What to include when contacting support](#what-to-include-when-contacting-support) below.
 
 ## Installation and launch
 
@@ -128,141 +76,116 @@ On first run, Windows Firewall asks whether to allow "UnrealGame" on the network
 
 ### The app will not open on macOS
 
-The macOS app is Developer ID signed and notarized by Apple. On first launch, the confirmation says "“Agent Liche” is an app downloaded from the Internet. Are you sure you want to open it?" and "Apple checked it for malicious software and none was detected." Click **Open**. A warning that the developer cannot be verified or the app is damaged may mean you received a different file. Check that it came from the Gujo store and send support the warning's wording. See [macOS installation](install-mac.md#gatekeeper-confirmation).
+When you open the app for the first time, macOS asks whether to open an app from the internet. Click **Open**. If a warning says that the developer cannot be verified or that the app is damaged, the file may not be the one we made. Do not open it, and tell support the exact text. See [Gatekeeper confirmation](install-mac.md#gatekeeper-confirmation).
 
-The app does not open on Intel Macs. Only Apple Silicon Macs are supported.
+Liche does not run on Intel Macs.
 
 ### macOS asks for permissions
 
-Liche herself asks only for notifications and, when using emotion judgment, keychain access. The first time you open the app from an external drive, macOS also asks about removable volume access; the chat window does not start until you answer, so click **Allow** (Korean: **허용**) or move the app to Applications. Other requests, such as Documents folder access, usually come from the connected agent. The agent pauses until you respond, so answer first. See [macOS installation](install-mac.md#4-permissions-macos-may-request) for which dialogs appear and why.
+[Permissions macOS may request](install-mac.md#4-permissions-macos-may-request) explains which dialog appears and why. The app or the agent waits until you answer. The dialog can be hidden behind other windows.
 
-## Connections
+### "The earlier Agent Liche is running" appears
 
-### The chat says Liche is not connected yet
+While the earlier app runs, the Daily and Work chats of the new app pause. They go on by themselves once you quit the earlier app. If the earlier app opens at every login, [remove it from the login items](updates.md#moving-from-the-earlier-agent-liche).
 
-"리체가 아직 바깥과 연결되지 않았어요" (Liche is not connected to the outside yet) means no agent is connected. Click **연결 설정** (Connection settings) on Windows or **리체 연결하기** (Connect Liche) on macOS to choose one. See [Connecting an agent](agents.md).
+### Liche does not start when I log in
 
-### Liche is crying
-
-She is not connected to an agent, or the connection was lost. Check the status and reason on the connection card at the top of the **리체 설정** (Liche Settings) sidebar, and follow [When the connection fails](#when-the-connection-fails) above. She stops crying as soon as she connects. Clicking her does not stop it.
-
-### Liche is dozing or asleep
-
-When nobody talks to her for a while, Liche dozes with Zz above her head, and later falls fast asleep. This is normal. Click her or send a message to wake her. From a deep sleep, two clicks wake her fully.
-
-### The agent is not responding
-
-"(에이전트)가 응답하지 않아요" ((Agent) is not responding) means the agent did not answer within 45 seconds. Check permission dialogs, agent login, and the installation location in that order. Liche tries reconnecting after a short wait. See [Connecting an agent](agents.md#when-the-agent-does-not-respond) for detailed steps.
-
-### Codex gives no reply after a rejection
-
-If Codex asks to run a command that needs more than its workspace allows and you choose **거절** (Reject), Codex stops that turn and ends without a reply. Tell it what to do differently. See [How Codex asks for approval](agents.md#how-codex-asks-for-approval).
-
-### It has been 30 seconds since saving the connection
-
-If "연결을 저장한 지 30초가 지났어요" (It has been 30 seconds since the connection was saved) appears, the agent is likely waiting for login or initial setup. Run it once in a terminal, finish setup, then select it again.
-
-### The connection card says Liche chat is off
-
-"리체 대화 꺼짐" (Liche chat is off) means the chat window program is not running. The character program relaunches it if it stops. If it still does not return, quit Liche completely and reopen her.
-
-### Liche cannot find an installed agent (macOS)
-
-Liche searches PATH, `/opt/homebrew/bin`, `/usr/local/bin`, and `~/.local/bin`. If you installed elsewhere, such as through nvm, click **복사** (Copy) under **에이전트로 연결하기** (Connect through an agent) in first-run setup and paste the copied text into your agent.
-
-### The connection does not support per-mode conversations
-
-"이 연결은 아직 모드별 대화를 지원하지 않아요" (This connection does not yet support per-mode conversations) means the connected agent cannot open separate conversations for each mode. Each mode still keeps its own history, but only one mode can wait for a reply at a time. Sending from the other mode shows a notice and leaves your draft in place.
+1. Check the switch under **Settings › Start with the computer**.
+2. If Liche is off in the background list under **System Settings › General › Login Items**, turn her on.
 
 ## Chat
 
 ### I cannot send a message
 
-You cannot send another message while waiting for a reply in the same mode. Wait for the reply to finish or click **■ 중지** (Stop). Your draft stays in the input field. You can switch to the other mode and send there.
+- If no agent is connected or a sign-in is needed, the steps appear above the message box.
+- If an answer is running, wait until it ends or click **Stop**. If your agent supports it, you can use **Add to answer**.
+- If an approval request is open, answer it first.
 
-### A reply stopped with no response
+Your text stays in the message box.
 
-"응답이 없어요" (No response) means there was no update for over two minutes (120 seconds) while the agent was not using tools. It may still be thinking. Ask again after a short wait. If this happens often, check the agent's status.
+### Liche stopped waiting after 2 minutes without an answer
 
-There is no two-minute limit while the agent uses tools. Keep waiting while the chat shows a message such as "작업 중이에요 · 3분 12초" (Working · 3 minutes 12 seconds). See [Reply waiting times](first-run.md#reply-waiting-times).
+The agent sent nothing for 2 minutes. Send the same message again. If this happens often, check the agent.
 
 ### Liche stopped waiting after 30 minutes without an update
 
-"작업이 30분 넘게 아무 소식이 없어서 기다리기를 멈췄어요" (I stopped waiting because there has been no update on the task for over 30 minutes) means no progress update arrived for 30 minutes during tool use. Check the agent's terminal or task results. If you often assign tasks that take over 30 minutes without updates, increase the timeout with `LICHE_INPUT_TOOL_TIMEOUT_MINUTES` (2–1440 minutes). See [Reply waiting times](first-run.md#reply-waiting-times).
+The agent was using a tool and sent nothing for 30 minutes. Ask it whether the work is finished, or send the same message again. See [Reply waiting times](first-run.md#reply-waiting-times).
+
+### Liche says she could not continue the earlier conversation
+
+The agent could not open the earlier conversation again, so she started a new one. The earlier chat stays in the window, but the agent does not remember it. If you want to go on, tell it what it needs to know.
 
 ### An approval request disappeared
 
-Clicking **■ 중지** or disconnecting cancels all pending approval requests. Ask the agent again.
+When you click **Stop** or the connection drops, open approval requests are cancelled. Ask the agent again.
 
-### Liche's expressions do not match the conversation
+### Codex gives no reply after a rejection
 
-With emotion judgment (JEV) off, Liche uses only preset rule-based reactions. Turn on [Emotion judgment (JEV)](jev.md) for expressions that fit the conversation.
+Codex ended its turn. Tell it what to do instead. See [How Codex asks for approval](agents.md#how-codex-asks-for-approval).
 
-### A deleted guide file came back
+### My changes to the guide or a bot's rules have no effect
 
-Liche recreates `common.md`, `daily.md`, and `developer.md` with default guides if missing. To disable a guide, leave its file empty instead of deleting it. Liche does not refill empty files. See [Guide files](guides.md#default-guides) for the full rules.
+Changes apply from the next **New conversation**.
 
-### Liche suggests Work mode when I ask for work in Everyday mode
+### A group chat cannot read a PDF or a picture
 
-The default guides tell Liche to suggest the other mode once for requests outside the current mode. If you still ask her to do it, she helps in the current mode.
+Group chats read text and code files only. To ask about a PDF, save the part you need as a text file in the folder.
 
-## Display and windows
+## Liche on the screen
 
-### The card is off-screen and I cannot reach it
+### Liche is crying
 
-- Click **옮기기** (Move) under **리체 설정 › 창 › 카드를 화면 가운데로** (Liche Settings › Window › Center card on screen). The card moves at its current size to the center of the display containing the pointer.
-- macOS: Right-click the Agent Liche Dock icon and choose **카드를 화면 가운데로** (Center card on screen), or press `⌥⌘L` when Agent Liche is the active app.
-- The Windows version does not have this feature.
+No agent is connected, or a sign-in is needed. Follow [When the connection fails](#when-the-connection-fails). She stops as soon as the agent is connected.
 
-Liche checks that the glass card and icons are on-screen when you release a drag, when display arrangements change, and every second. If outside the screen, she moves them to the nearest valid position. If you disconnect a monitor, she moves to roughly the same position on the main display. Liche's head above the glass is left as it is, even if off-screen.
+### Liche is dozing or asleep
 
-### The icons do not open
+Nobody has talked to her for a while. Click her or send a message to wake her.
 
-Hover briefly over **⋯** (More) at the top right of the card to unfold the icons. Clicking **⋯** does not open anything; this is normal.
+### I cannot see Liche
+
+- Check whether **Settings › Liche › Display** is **Off**. The same place shows her current state in one line.
+- When **Hide while the mouse is over her** is on, only an outline shows until the mouse leaves.
+- She hides while you use a full-screen app. Change this with **Hide while a full-screen app or game runs**.
+- If she is off the screen, click **Move** next to **Move Liche to the middle of the screen** under **Settings › Liche**.
+
+If the 3D Liche cannot be drawn, the dot Liche may appear instead. Click **Try again** to start 3D again.
+
+### Clicks on Liche go to the window behind
+
+**Click through** or **Hide while the mouse is over her** is on. Hold `⌥` to click her. Turn them off under **Settings › Liche**.
 
 ### The card is too big or too small
 
-Drag inside a rounded corner of the glass card to resize it. After releasing, click the briefly visible **100%로** (Reset to 100%) to restore the default size.
-
-### Chat text is too small or too large
-
-Change **리체 설정 › 화면 › 글자 크기** (Liche Settings › Display › Text size). Changing the card size leaves text size unchanged.
-
-### Changing appearance does not change chat colors
-
-If the color scheme is **직접** (Custom) and your custom Light and Dark colors are identical, switching appearance does not change colors. Choose another scheme, or switch appearance and set its colors through **직접 고르기 ›** (Choose custom colors ›).
+Drag a corner of the glass card to resize it.
 
 ## Performance and battery
 
-### CPU or GPU use is high and the battery drains quickly
+### Liche uses a lot of CPU, GPU, or memory
 
-Liche continuously renders a 3D character, so she steadily uses CPU and GPU resources. Reduce usage in this order.
+Liche renders a 3D character continuously. To use less, go through these steps in order.
 
-1. Set **리체 설정 › 성능 › 성능 프로필** (Liche Settings › Performance › Performance profile) to **절약** (Power saving). On a Retina Mac the profile also sets Liche's image quality: **고품질** (High quality, 2×) uses the most and **절약** (1×) the least ([Retina screens](settings.md#retina-screens-macos)).
-2. Lower **최대 프레임** (Maximum frame rate). 15 uses the fewest resources.
-3. Keep **가려지면 쉬기** (Pause when hidden) enabled. Rendering pauses when Liche is not visible, such as when another window fully covers her.
+1. Under **Settings › Liche › Advanced**, set the performance profile to **Saver**.
+2. Keep **Rest while covered** on.
+3. Set **Display** to **Dot**. It is a still picture and much lighter.
 
-After more than 20 seconds without changes, Liche automatically lowers rendering to **가만히 있을 때 프레임** (Idle frame rate). Check actual usage under **지금 리체가 쓰는 양** (Liche's current resource use) at the bottom of **성능** (Performance).
-
-The Windows version has no performance settings. [Quit Liche](install-windows.md#4-quitting) when you are not using her.
+The Windows version has no performance settings. [Quit](install-windows.md#4-quitting) Liche when you do not use her.
 
 ## Notifications
 
 ### Notifications do not arrive
 
-1. Check that **리체 설정 › 알림 › 알림 받기** (Liche Settings › Notifications › Receive notifications) is enabled.
-2. If a warning at the top says operating-system notifications are off, use its button to open settings and enable Agent Liche notifications.
-3. Test with **보내기** (Send) under **테스트 알림** (Test notification).
-4. Notifications for the current conversation stay quiet while you view chat. To always receive them, turn on **리체를 보고 있을 때도 알림** (Notify even while viewing Liche).
-5. If Windows 11 **방해 금지** (Do not disturb) turns on automatically "게임을 플레이할 때" (When playing a game), Windows may treat Liche as a game and hide banners. Notifications remain in Notification Center. Turn off that option under **설정 › 시스템 › 알림 › 자동으로 방해 금지 켜기** (Settings › System › Notifications › Turn on do not disturb automatically).
+1. Check that **Settings › Language and notifications › Notifications** is on.
+2. Click **Send a test notification**. If it says that notifications are off, turn on GUJO Agent Liche under **System Settings › Notifications**.
+3. The chat you are looking at sends no notification. To always get one, turn on **Also while you look at the Liche window**.
+4. If Windows 11 **방해 금지** (Do not disturb) turns on automatically "게임을 플레이할 때" (When playing a game), Windows may treat Liche as a game and hide banners. Notifications remain in Notification Center. Turn off that option under **설정 › 시스템 › 알림 › 자동으로 방해 금지 켜기** (Settings › System › Notifications › Turn on do not disturb automatically).
 
 ## What to include when contacting support
 
-- Operating system and version, such as Windows 11 24H2 or macOS 26.5
-- Version line under **리체 설정 › 리체 정보** (Liche Settings › About Liche), such as `버전 <number> (date · commit)` (Version <number> (date · commit)). On Windows, the name of the zip file you downloaded
-- Connected agent and its version
-- What you did, what happened, and the exact wording shown on-screen
-- If possible, attach the desktop `Liche-diagnostics-날짜-시각.zip` made with **리체 설정 › 리체 정보 › 진단 파일 만들기** (Liche Settings › About Liche › Create diagnostic file). It contains logs, settings, recent crash reports, version, and display information. It excludes chat history, attachments, JEV key files, and memory dumps. It redacts chat text, keys, tokens, and user paths in logs. It is not sent automatically. **Open and check it yourself** before sending.
-- If you cannot create diagnostics, use **리체 설정 › 일반 › 기록 폴더 › 폴더 열기** (Liche Settings › General › History folder › Open folder) and check `input.log` inside `logs`. On Windows, it is `input.log` in `%LOCALAPPDATA%\LizeWidget\logs`. This original log does not have the diagnostic zip's redaction. Check for sensitive content yourself before sending.
+- Your operating system and its version
+- The version line under **Settings › About**. For the Windows version, the name of the zip file you downloaded
+- The agent you connected and its version
+- What you did and what you saw, with the exact text on the screen
+- For the Mac version, the `Liche-diagnostics-<date>-<time>.zip` on your desktop, made with **Settings › About › Make a diagnostics file**. It has no chat history or attachments and is not sent by itself. **Open it and check it before you send it.**
+- For the Windows version, `input.log` in `%LOCALAPPDATA%\LizeWidget\logs`. This original log is not masked, so check it for sensitive content before you send it.
 
 Contact: help@ranode.net, https://support.gujo.io, 010-2193-6227 (weekdays, 10 a.m. to 6 p.m.)

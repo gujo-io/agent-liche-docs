@@ -1,99 +1,87 @@
-# Guide files
+# Liche's guide and bots
 
 [Guide home](../README.md) · [한국어](../../docs/guides.md)
 
-> Guide files are a feature of the Mac version. The Windows version does not have them.
+> The features on this page are in the Mac version. The Windows version does not have them.
 
-Guide files define Liche's personality, tone, and what she should or should not do. They are plain text files in Markdown format. When starting a new conversation, Liche includes their locations in the first message, and the agent reads them. These are your files, so you can edit them freely.
+**Liche's guide** sets how Liche speaks and works. If you want someone who does only one job, make a **bot**. The guide and the bots' texts are plain text files (Markdown) on your computer, and you can edit them freely.
 
-## Guide folder location
+## Liche's guide
 
-| Platform | Location | Path shown in settings |
-| --- | --- | --- |
-| macOS | `Liche` in your home folder (`~/Liche`) | `홈/Liche/…` |
+1. Under **Settings › Connection › Liche's guide**, click **Edit**.
+2. Change the text and click **Save**.
+3. Click **New conversation** in the chat. Your changes apply from the next new conversation.
 
-## Folder structure
+At first, the guide holds a default text about how Liche speaks and what she does in Daily and Work. **Restore default** brings that text back and keeps yours in a backup file. Updates never change a text you edited.
+
+To say different things for Daily and Work, write them under the headings `## 일상` (Daily) and `## 업무` (Work). Keep these headings in Korean. Each conversation reads its own part and everything before the first of these headings.
+
+```markdown
+# Liche
+
+- Speak English with me.
+- Say so when you do not know something.
+
+## 일상
+
+- Chat with me casually.
+
+## 업무
+
+- Always ask before you delete or overwrite a file.
+- When you finish, sum up what you did in three lines.
+```
+
+If you edited the guide files of the earlier `Agent Liche.app`, the new app has copied that text into Liche's guide. The earlier files (`common.md`, `daily/daily.md`, and `developer/developer.md`) stay, but editing them has no effect in the new app.
+
+## Making a bot
+
+A bot has its own name, personality, rules, memory, and chat. For example, one bot can pick the tasks out of your meeting notes, and another can point out only the bugs in your code.
+
+1. Click **+ New bot** on the left of the work window.
+2. Under **What should it do for you?**, describe the job and click **Get a draft**. Your connected agent drafts the name, what it does, its character, and its rules. This counts toward your agent's usage.
+3. Edit the draft yourself, or write what to change and click **Write again**.
+4. Click **Create**. The bot does not exist before that.
+
+You can get a draft when Claude Code or Codex is connected. With another agent, click **Create a blank bot** and write its character and rules in the bot's settings.
+
+## Bot settings
+
+Open **Bot settings** from the bot's chat.
+
+| Tab | Contents |
+| --- | --- |
+| **Basic** | Name, what it does, picture, agent, model, and thinking depth. What you leave empty follows Liche's connection |
+| **Personality (SOUL)** | The bot's personality and tone |
+| **Rules (AGENTS)** | The rules it follows and how it works |
+| **Memory (MEMORY)** | What it should always know |
+| **Skills** | Skills it can use. Put `<name>/SKILL.md` in the skills folder and it appears in the list |
+
+- Changes apply from the next **New conversation**. The same goes for a changed agent.
+- A **Paused** bot takes no messages. Turn it off to go on.
+- **Archive bot** hides the bot from the list. Its folder and chat are not deleted. Restore it from **Show archived bots**.
+- You cannot archive the built-in bot, Liche.
+
+## Where the files are
+
+**Open in Finder** in the bot's settings opens its folder. You can edit the files with another editor.
 
 ```text
-Liche/
-├── common.md            Common guide: both modes read it first (includes default content)
-├── daily/               Everyday mode folder (where the agent works in Everyday chats)
-│   ├── AGENTS.md        Everyday entry file (no default content; create it if you want)
-│   ├── daily.md         Everyday guide (includes default content)
-│   └── skills/          Skills for Everyday mode
-└── developer/           Work mode folder (where the agent works in Work chats)
-    ├── AGENTS.md        Work entry file (no default content; create it if you want)
-    ├── developer.md     Work guide (includes default content)
-    └── skills/          Skills for Work mode
-```
-
-- Each mode's agent uses that mode's folder as its working folder. If you ask the agent to create a file in Work mode without specifying a path, it may be created in `developer`.
-
-## Default guides
-
-Starting with 0.2.0, Liche includes **default guides** for `common.md`, `daily/daily.md`, and `developer/developer.md`. They define her personality, tone, reply length for small speech bubbles, expression tags, and each mode's role, so a fresh installation can reply in character from the start. The default guides are written in Korean.
-
-- **Created only when missing.** If a file is missing when Liche starts, when a mode's conversation starts, or when you click **열기** (Open) for that file in settings, Liche creates it with the default guide.
-- **Your files are never overwritten.** Existing files stay as they are, whether edited, empty, or replaced with different content. Updates do not change them.
-- **Deleted files return.** If you delete a default guide file, Liche recreates it with default content on the next launch.
-- **Leave a file empty to disable its guide.** Liche does not refill empty files.
-- **To restore the original content, delete that file and restart Liche.**
-- `AGENTS.md` has no default guide. Liche points the agent directly to the three files, so the agent does not read the same content twice.
-- If the folder is not writable, Liche skips creating the file.
-
-### Requests outside the current mode
-
-The default guides tell Liche to **suggest the other mode once, then help in the current mode if you prefer** when you ask for work in Everyday mode or chat casually in Work mode. She does not refuse a request because of the mode. Edit the guide files if you want different behavior.
-
-## The order Liche uses for guides
-
-When starting a new conversation, Liche gives the agent the file locations in this order. Missing files are skipped.
-
-1. `common.md`
-2. That mode's `AGENTS.md`
-3. That mode's guide file (`daily.md` or `developer.md`)
-
-Guide edits apply from that mode's next conversation. Restart Liche to apply them to the conversation you are continuing now.
-
-`AGENTS.md` is an entry file that many agents look for and read first in their working folder. How the `skills` folder is used depends on the agent. Check your agent's instructions.
-
-## Opening files
-
-1. Open **리체 설정 › 모드** (Liche Settings › Modes).
-2. Click **일상** (Everyday) or **업무** (Work) to open that mode's page.
-3. In **지침** (Guides), click **열기** for **공통 지침** (Common guide), **일상 지침** (Everyday guide), or **업무 지침** (Work guide). The file opens in your default text editor. If missing, it is created with default content first.
-4. To view a whole folder, click **폴더 열기** (Open folder) for **일상 폴더** (Everyday folder) or **업무 폴더** (Work folder). You can also use **폴더 열기** under **지침 폴더** (Guide folder) on the Modes page.
-
-## Example edits
-
-Here are examples to add to or replace parts of the default guides. Change them as you like.
-
-### Adding to `common.md`
-
-```markdown
-## About me
-
-- Call me "Master."
-- Keep replies short and polite.
-- Say when you do not know something.
-```
-
-### Adding to `daily/daily.md`
-
-```markdown
-- Keep our chats light here.
-- If I ask for code work or file organization, suggest Work mode once. If I still ask you to do it, go ahead.
-```
-
-### Adding to `developer/developer.md`
-
-```markdown
-- Always ask before deleting or overwriting files.
-- When a task is done, summarize what you did in three lines.
+~/Liche/
+├── bots/
+│   ├── liche/            Liche. AGENTS.md is Liche's guide
+│   │   ├── SOUL.md
+│   │   ├── AGENTS.md
+│   │   ├── MEMORY.md
+│   │   ├── memory/
+│   │   └── skills/
+│   └── <bot's folder>/   One folder of the same form for each bot
+├── daily/                Where the agent works in Daily
+└── developer/            Where the agent works in Work
 ```
 
 ## Things to know
 
-- How well guides are followed depends on the connected agent and model.
-- Guide files stay on your computer. Check this folder yourself before deleting it when uninstalling Liche ([macOS](install-mac.md#7-uninstalling)).
-- Do not put passwords or API keys in guide files. The agent reads these files and may send their contents to its AI service.
+- How well an agent follows these texts depends on the agent and the model.
+- The texts go to the agent with the first message of a new conversation. Do not put passwords or API keys in them.
+- The `~/Liche` folder stays when you delete the app. Check it for files you need before you delete it. See [Uninstalling](install-mac.md#7-uninstalling).

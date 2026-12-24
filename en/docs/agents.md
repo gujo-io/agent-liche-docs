@@ -2,190 +2,119 @@
 
 [Guide home](../README.md) · [한국어](../../docs/agents.md)
 
-> The Windows version connects to **Hermes only**. See [Connecting on Windows](#connecting-on-windows). Everything else here describes the Mac version.
+> The Windows version connects to **Hermes only**. See [Connecting on Windows](#connecting-on-windows). Everything else on this page describes the Mac version.
 
-Liche does not create replies herself. **The AI agent you connect creates the replies.** Liche displays the conversation and reacts with expressions and gestures. Install the agent separately.
+Liche does not write the answers herself. **The AI agent you connect writes them**, and Liche shows the conversation and reacts with her face and gestures.
 
 ## Read this first
 
-- **Accounts and fees are separate.** Get the agent's account, subscription, or API key from that service. Liche does not receive or store that login information or those keys.
-- **Connections use ACP.** ACP (Agent Client Protocol) is an open way to talk with agents. Claude Code connects through the `claude-agent-acp` adapter, and Codex through `codex-acp`.
-- **Conversations go to the agent.** The agent may send content to its AI service to create a reply. Read [Privacy and data](privacy.md).
-- **Finish signing in and initial setup first.** Follow the agent's official instructions to finish login and model setup before Liche can receive replies.
-- Choose models and thinking depth separately for each mode under **리체 설정 › 모드 › 일상(또는 업무) › 대화** (Liche Settings › Modes › Everyday (or Work) › Chat). See [Liche Settings](settings.md#models-and-thinking-depth-for-each-mode).
+- **Accounts and fees are separate.** You arrange the agent's account, subscription, or API key with its service. Liche never receives or stores sign-in details or keys.
+- **Liche connects through ACP.** ACP (Agent Client Protocol) is an open way to talk with agents. Claude Code and Codex connect through a connector (`claude-agent-acp` and `codex-acp`).
+- **Your conversation goes to the agent.** The agent may send it to its AI service to write an answer. See [Privacy and data](privacy.md).
+- **You connect one agent at a time.** Daily, Work, and new bots all use this connection. You can also choose another agent for a single bot.
 
 ## Available agents
 
 | Agent | ACP command Liche runs | macOS | Windows |
 | --- | --- | --- | --- |
-| Claude Code | `claude-agent-acp` | Select under **이 컴퓨터에서 찾은 연결** (Connections found on this computer) in first-run setup | Not available |
-| Codex | `codex-acp` | Select under **이 컴퓨터에서 찾은 연결** in first-run setup | Not available |
-| OpenClaw | `openclaw acp` | Select under **이 컴퓨터에서 찾은 연결** in first-run setup | Not available |
-| Hermes | `hermes-acp` | Select under **이 컴퓨터에서 찾은 연결** in first-run setup | Hermes card in **연결 설정** (Connection settings) |
-| Other ACP agents | The project's ACP launch command | **에이전트로 연결하기** (Connect through an agent) | Not available |
-| **리체 브릿지** (Liche Bridge) | Separate program | Not included in the retail package. Listed only if installed separately | Not included in the retail package |
+| Claude Code | `claude-agent-acp` | Install and connect with a button | Not supported |
+| Codex | `codex-acp` | Install and connect with a button | Not supported |
+| OpenClaw | `openclaw acp` | Prepare it with the commands shown, then connect | Not supported |
+| Hermes | `hermes-acp` | Prepare it with the commands shown, then connect | The Hermes card in **연결 설정** (Connection settings) |
+| Other ACP agents | The project's own ACP command | Enter the program yourself | Not supported |
 
-Liche launches and talks to all agents in the same way, through ACP. Each project sets its own installation, login, and model usage requirements, which may change. Check first that the official project supports your operating system.
+Each project decides how its agent is installed, how you sign in, and which models you can use. These can change.
 
-## Installing an agent
+What you can do depends on the agent.
 
-The commands and requirements below were **checked against official documentation and release information on 2026-11-02**. No fresh installations, logins, or connection tests were performed while preparing this guide. Installers may change, so also check each project's official instructions.
-
-### Node.js and npm
-
-The Claude Code and Codex ACP adapters, and OpenClaw, require Node.js/npm. Install the version for your operating system from the [official Node.js download page](https://nodejs.org/en/download). npm is included. Also see the [official npm installation guide](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm).
-
-- The Claude ACP adapter requires Node.js 22 or later.
-- The current OpenClaw release requires **24.x from 24.22.1 onward, or 26.12.1 or later**. We recommend Node.js 26.13.0 if you use several agents together.
-- Check your installation in Terminal.
-
-```sh
-node -v
-npm -v
-```
-
-### Claude Code + claude-agent-acp
-
-1. Follow the macOS steps in the [official Claude Code installation guide](https://code.claude.com/docs/en/setup). Open Claude Code and sign in.
-2. With Node.js/npm ready, install the ACP adapter.
-
-```sh
-npm install -g @agentclientprotocol/claude-agent-acp
-```
-
-Liche connects using `claude-agent-acp`. Check requirements in the [official ACP project](https://github.com/agentclientprotocol/claude-agent-acp). Claude Code and the adapter are separate programs.
-
-### Codex + codex-acp
-
-With Node.js/npm ready, install the adapter.
-
-```sh
-npm install -g @agentclientprotocol/codex-acp
-```
-
-Liche connects using `codex-acp`. **The adapter includes a compatible Codex, so a separate global Codex installation is not required.** If you also want the standalone Codex CLI, follow the [official Codex guide](https://developers.openai.com/codex/cli). See the [official ACP project](https://github.com/agentclientprotocol/codex-acp#installation) for authentication and installation details.
-
-### OpenClaw + openclaw acp
-
-Follow the [official installation guide](https://docs.openclaw.ai/install) and [Node.js requirements](https://docs.openclaw.ai/install/node). When installing through Node.js/npm, the command depends on your npm version.
-
-**npm 11.16 or later, or npm 12:**
-
-```sh
-npm install -g openclaw@latest --allow-scripts=openclaw
-```
-
-**npm 11.15 or earlier:**
-
-```sh
-npm install -g openclaw@latest
-```
-
-After installation, follow the official instructions to set up the model, authentication, and Gateway. `openclaw acp` is a built-in connection feature and needs a working Gateway. See the [official ACP guide](https://docs.openclaw.ai/cli/acp).
-
-### Hermes + hermes-acp
-
-1. Follow the steps for your operating system in the [official Hermes installation guide](https://hermes-agent.nousresearch.com/docs/getting-started/installation).
-2. Follow the [official ACP guide](https://hermes-agent.nousresearch.com/docs/user-guide/features/acp) to prepare the **ACP extra (`acp` extra)** too. Do not assume the base installation includes ACP. The source-folder example in the official ACP documentation is for macOS/Linux. Do not paste it unchanged on Windows.
-3. Finish login and model setup, then select Hermes in Liche. Liche connects using `hermes-acp`. The official project also supports `hermes acp`.
-
-This guide does not provide a separate command for installing the Hermes ACP extra on Windows. On Windows, follow the Windows steps in the [official Hermes ACP guide](https://hermes-agent.nousresearch.com/docs/user-guide/features/acp). You can also refer to the [commands and extras in the official source](https://github.com/NousResearch/hermes-agent/blob/main/pyproject.toml).
-
-### The installation helper in Liche
-
-If no agent is installed, Liche shows installation steps, commands to copy, and an **설치 안내** (Installation guide) link. **Liche does not install the agent for you.**
-
-- **macOS:** Under **리체를 연결해 주세요** (Please connect Liche) in first-run setup, click a row marked **설치 안 됨** (Not installed). Click **복사** (Copy) beside a command and run it in Terminal. Liche checks again about every five seconds.
-- **Windows:** There is no installation helper. After installing Hermes, click **다시 확인** (Check again) in **연결 설정** (Connection settings).
-- Once the agent is shown as installed, click its **연결하기** (Connect) button.
-
-The helper guides you through the following steps. Installation commands come from the official projects and may change. Check their latest official requirements too.
-
-| What to prepare | macOS |
-| --- | --- |
-| Node.js/npm | With Homebrew, `brew install node`. For an old version, `brew upgrade node`, or use the [official download](https://nodejs.org/en/download) |
-| OpenClaw | `npm install -g openclaw@latest --allow-scripts=openclaw` |
-| Claude Code | `curl -fsSL https://claude.ai/install.sh \| bash`, then `npm install -g @agentclientprotocol/claude-agent-acp` |
-| Codex ACP | `npm install -g @agentclientprotocol/codex-acp` |
-| Hermes base installation | `curl -fsSL https://hermes-agent.nousresearch.com/install.sh \| bash` |
-
-Hermes also needs the ACP extra after the base installation. For the default source installation on macOS, run the following two commands in order. If you changed the installation location or Python environment, do not copy them unchanged. Follow the [official ACP guide](https://hermes-agent.nousresearch.com/docs/user-guide/features/acp). On Windows, follow that guide's Windows steps.
-
-```sh
-cd ~/.hermes/hermes-agent
-python -c "import pm; pm.sync_venv(['acp'], explicit=True)"
-```
-
-If Node.js is too old, the helper treats the agent as not installed. For Hermes, it also checks ACP readiness with `hermes-acp --check`. Downloaded installation scripts come from the official projects. Check their source before running them.
+| Feature | Claude Code, Codex | OpenClaw, Hermes, others |
+| --- | --- | --- |
+| Daily and Work chats, chats with bots | Yes | Yes |
+| [Drafting a bot](guides.md#making-a-bot) | Yes | No. Start with a blank bot and write it yourself |
+| [Folder chat](folders.md#folder-chat) | Yes | No |
 
 ## Connecting on macOS
 
-Choose under **리체를 연결해 주세요** in first-run setup. If you closed it, return through **리체 연결하기** (Connect Liche) in the chat window or **리체 설정 › 연결 › 연결 설정 열기** (Liche Settings › Connections › Open connection settings).
+Connect an agent on the screen that appears when you first open Liche. To change it later, click **Settings › Connection › Switch AI**.
 
-- **이 컴퓨터에서 찾은 연결:** Liche searches PATH, `/opt/homebrew/bin`, `/usr/local/bin`, and `~/.local/bin`. Select an installed row and click **연결하기**.
-- **에이전트로 연결하기:** If your agent is not listed or is installed elsewhere, click **복사** and paste the copied text into the agent you use. The agent registers Liche's MCP server and connects as her conversation partner.
+### Claude Code and Codex
+
+1. If you do not have Node.js, click **Get Node.js**, install [Node.js](https://nodejs.org/en/download), and click **Look again**. Liche tells you if your version is too old.
+2. Choose the agent under **Install and connect**. Liche runs the single `npm` command you see and installs the connector in your user folder (`~/.local`). No administrator password is needed.
+3. If you need to sign in, Liche guides you next.
+   - **Codex:** Click **Sign in with ChatGPT** and sign in with your browser.
+   - **Claude Code:** Copy the command you see and run it in Terminal. Sign in when the browser opens.
+
+If you already use Claude Code or Codex in Terminal, Liche uses that sign-in. She does not read or change the sign-in files. To install the programs yourself, see the official instructions: [Claude Code](https://code.claude.com/docs/en/setup), [claude-agent-acp](https://github.com/agentclientprotocol/claude-agent-acp), and [codex-acp](https://github.com/agentclientprotocol/codex-acp#installation).
+
+### OpenClaw + openclaw acp
+
+Choose OpenClaw under **Use another AI** to see what to do first. Click **Copy**, run the command in Terminal, then click **Look again**.
+
+OpenClaw talks through its gateway. After you install it, follow the [official installation instructions](https://docs.openclaw.ai/install) to set up a model, sign in, and start the gateway. The [official ACP instructions](https://docs.openclaw.ai/cli/acp) describe the connection.
+
+### Hermes + hermes-acp
+
+1. Install Hermes as described in the [official installation instructions](https://hermes-agent.nousresearch.com/docs/getting-started/installation). On a Mac, you can also use the command shown for Hermes under **Use another AI**.
+2. Install the **ACP extra**. The basic installation does not include it. On a Mac, run the command Liche shows. If you changed the installation folder or use Windows, follow the [official ACP instructions](https://hermes-agent.nousresearch.com/docs/user-guide/features/acp). Their source folder example is for macOS and Linux, so do not paste it on Windows.
+3. Run `hermes model` in Terminal to choose an AI provider and a model. Then choose Hermes in Liche.
+
+### Other ACP agents
+
+At the bottom of **Use another AI**, the field for developers takes the path or name of an ACP agent's program. Enter it and click **Connect**.
+
+Liche looks for agents on your PATH and in the folders of Homebrew, `~/.local/bin`, and Node version managers. If yours is somewhere else, enter its full path in this field.
 
 ## Connecting on Windows
 
 The Windows version connects to Hermes only.
 
-1. Install Hermes and its [ACP extra](#hermes--hermes-acp) on Windows, then finish login and model setup. **Hermes installed only inside WSL cannot be connected.**
-2. Click the Hermes card in the [connection settings window](first-run.md#windows-connection-settings). You are done when **연결됨** (Connected) appears.
-
-## What agents can do
-
-- **Chat:** Continue separate Everyday and Work conversations. Per-mode working folders are `~/Liche/<모드>`. On the Windows version, Hermes works in `Documents\Lize`.
-- **Approval requests:** Choose **승인** (Approve) or **거절** (Reject) before tool use. Liche does not approve automatically. See [Approval requests](#approval-requests) below.
-- **Long tool tasks:** While the agent uses tools, the two-minute "응답이 없어요" (No response) limit does not apply. Liche stops waiting only after 30 minutes without an update. The chat shows "작업 중이에요 · 경과 시간" (Working · elapsed time). See [Reply waiting times](first-run.md#reply-waiting-times).
-- **Long replies:** Text is shown as the agent sends it. Even a long paragraph without blank lines appears line by line instead of all at once at the end.
-- **Liche's MCP server:** Agents can change expressions and actions and show short speech bubbles. This server cannot read chat history, settings, or keys.
-- **Models and thinking depth:** Choose each under **리체 설정 › 모드 › 일상(또는 업무) › 대화**. **에이전트 기본값** (Agent default) uses the agent's own value. What you can choose differs by agent. See [Models and thinking depth by agent](#models-and-thinking-depth-by-agent) below.
-- **Attachments:** The attachment button appears only if the connection supports it. Features vary by agent.
+1. Install Hermes and its [ACP extra](#hermes--hermes-acp) on Windows, then finish signing in and choosing a model. **Hermes installed only inside WSL cannot be connected.**
+2. Click the Hermes card in the [connection settings window](first-run.md#windows-connection-settings). When it shows **연결됨** (Connected), you are done.
 
 ## Approval requests
 
-When the agent asks before using a tool, such as editing files or running commands, the chat window shows **확인이 필요해요** (Your confirmation is needed) with **승인** (Approve) and **거절** (Reject).
+When the agent asks before using a tool, the work window shows **Approval request** with **Allow once** and **Reject**.
 
-- Liche answers with the option, among those the agent sent with its request, that allows or rejects **this one time only**. She never picks a lasting rule such as "always allow".
-- **■ 중지** (Stop) or a lost connection cancels all pending requests.
-- The agent decides what it asks about. Claude Code follows your own Claude Code permission setting (`permissions.defaultMode`), and Hermes asks before editing files by default.
+- Your answer covers **this one time**. Liche never makes a lasting rule such as "always allow".
+- She waits until you answer. If you click **Stop** or the connection drops, open requests are cancelled.
+- You approve only in the work window, not in a notification or on the card.
+
+The agent and its mode decide what to ask. Liche starts Claude Code and Codex in a mode that asks you.
 
 ### How Codex asks for approval
 
-Liche connects Codex in **Workspace access** mode. In this mode, Codex asks for approval in the chat window **before writing files outside its work folder and the temporary folders, or before using the network**. In codex-acp's default mode ("Auto review"), Codex's own reviewer model approves its requests and nothing reaches you, so Liche chooses this mode when it connects.
+Liche starts Codex in a mode that **asks before it writes outside its working folder or uses the network**. You cannot change this mode in Liche.
 
-- You cannot change Codex's mode in Liche. codex-acp does not read the approval setting in `~/.codex/config.toml` either.
-- If Codex asks to run a command that needs more than its workspace allows and you choose **거절** (Reject), Codex stops that turn and ends without a reply. Only your rejection line stays in the chat. Tell it what to do differently.
+If you **Reject** a command that needs more access than its workspace allows, Codex may end without an answer. Tell it what to do instead.
+
+### Claude Code's own settings in Liche
+
+Liche starts Claude Code in a mode that asks before it edits files or runs commands. Your Claude Code sign-in and model settings are used. Your `CLAUDE.md`, hooks, skills, plugins, MCP servers, and permission rules are not loaded in Liche's chats. The Claude Code you use in Terminal is not affected. Put what Liche should always know in [Liche's guide](guides.md#liches-guide).
 
 ## Models and thinking depth by agent
 
-Liche shows the models and thinking depths the connected agent reports. A choice in **리체 설정** (Liche Settings) applies to that mode's conversation right away, and the thinking depths of the chosen model appear again at once. Liche does not change the agent's own setting files.
+Choose **Model** and **Thinking depth** under **Settings › Connection**. Daily and Work share this setting, and each bot can have its own. Liche shows what the agent offers and never changes the agent's settings files.
 
 | Agent | Model | Thinking depth |
 | --- | --- | --- |
-| Claude Code | The model list Claude Code reports | The depths the chosen model takes (for example, 낮음 (Low) to 최대 (Max)) |
-| Codex | The model list Codex reports | Differs by model; some models lack some depths |
-| OpenClaw | No list; only **에이전트 기본값** (Agent default) appears | OpenClaw's thinking levels (끔 (Off), 최소 (Minimal), 낮음 (Low), 보통 (Medium), 높음 (High), 자동 (Adaptive)) |
-| Hermes | The model Hermes reports | Not available; the row says "이 모델은 생각 깊이를 고르지 않아요" (This model does not take a thinking depth) |
+| Claude Code | The list from Claude Code | What the chosen model takes |
+| Codex | The list from Codex | What the chosen model takes |
+| OpenClaw | No choice. OpenClaw's own settings apply | What OpenClaw offers |
+| Hermes | The list from Hermes | No choice |
 
-The lists can differ by agent, its version, and your account. The settings rows are described in [Liche Settings](settings.md#models-and-thinking-depth-for-each-mode).
+The list appears after you connect. It depends on the agent's version and your account.
 
-## When the connection fails or "Not responding" appears
+## Where the agent works
 
-When an agent cannot start, Liche reads the reason and shows it on the connection screen, in the chat window, and under **리체 설정 › 연결** (Liche Settings › Connections), with the command to run and a **다시 연결** (Reconnect) button. Status names and what to do for each reason are collected in [When the connection fails](troubleshooting.md#when-the-connection-fails) in Troubleshooting.
-
-### When the agent does not respond
-
-If no response arrives within 45 seconds of launching the agent, the connection card and chat window show "(agent)가 응답하지 않아요" ((Agent) is not responding).
-
-1. If an operating-system permission dialog is open, check the requesting program and request, then respond.
-2. Open the agent directly and finish login and model setup.
-3. Check the installation location and ACP extra components.
-4. Liche tries reconnecting after a short wait. To try at once after fixing it, click **다시 연결** (Reconnect).
-5. If the problem remains, [contact support with diagnostics](troubleshooting.md#what-to-include-when-contacting-support).
+The agent works in `~/Liche/daily` for Daily, in `~/Liche/developer` for Work, and in each bot's own folder. If you ask for a file without naming a place, it may appear there.
 
 ## Changing or disconnecting an agent
 
-Selecting a new agent on the connection screen changes the saved connection. If you pick another agent while one is connected, the button changes to **연결하기** (Connect); click it and both Everyday and Work reconnect to the new agent. You cannot switch while either mode is waiting for a reply or has a pending approval request. Click **■ 중지** or wait for it to finish.
+Choose a new agent under **Settings › Connection › Switch AI**. You cannot switch while an answer is running or an approval request is open. Click **Stop** or wait until it ends.
 
-When you switch agents or quit Liche, Liche ends that agent together with the commands it started. **■ 중지** only stops the current reply and leaves the agent running, so the agent decides whether a program it was running stays.
+- The new agent does not know your earlier conversation. The earlier chat stays in the work window.
+- If you changed the agent of a bot, click **New conversation** so that the new agent answers.
+- When you switch agents or quit Liche, she ends the agent she started and the commands that agent started.
+
+If the connection fails, see [Troubleshooting](troubleshooting.md#when-the-connection-fails).

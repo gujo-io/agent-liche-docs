@@ -2,52 +2,39 @@
 
 [Guide home](../README.md) · [한국어](../../docs/first-run.md)
 
-> Apart from the Windows connection settings, this page describes the Mac version. For Windows, see [Differences from the Mac version](install-windows.md#differences-from-the-mac-version).
+> Except for the connection settings window, this page describes the Mac version. For Windows, see [Differences from the Mac version](install-windows.md#differences-from-the-mac-version).
 
-The first time you launch Liche, she guides you through connecting an agent. On Windows, follow [Windows: connection settings](#windows-connection-settings) below.
+When you open Liche for the first time, the work window opens and guides you through connecting an agent. On Windows, follow [Windows: connection settings](#windows-connection-settings) below.
 
-## Liche cries when she cannot connect
+## macOS: first setup
 
-Liche's replies come from the connected agent, so she cannot answer without a connection. Until then, she cries inside her card. As soon as an agent connects, she stops.
+On a Mac that had the earlier `Agent Liche.app`, the screen **Bring over from the earlier Agent Liche** comes first. Click **Bring over** to bring your chat history and settings, or **Don't bring over** to start fresh. Liche only reads the earlier files. You can bring them over later under **Settings › About**. See [Moving from the earlier Agent Liche](updates.md#moving-from-the-earlier-agent-liche).
 
-- She cries both when she never connects and when a connection is lost. If she has not connected since starting, she starts crying after about 45 seconds; after a lost connection, after about 8 seconds. Meanwhile Liche tries to reconnect on her own, and the chat window shows why.
-- Clicking her does not stop the crying. Only the connection coming back does.
-- No Zz appears above her head while she cries.
-- If your connected agent does not respond, a gray **연결 안 됨 — 지금은 보낼 수 없어요** (Not connected — can't send right now) appears at the bottom of the chat window, above the input box. The card shows no status text. For the reasons and what to do, see [When the connection fails](troubleshooting.md#when-the-connection-fails).
-- During the macOS first-run story you only hear her crying; she does not cry on the stage before she comes out to her desktop card.
+### 1. Connecting an AI
 
-## Liche dozes as time passes
+Liche's replies come from the AI agent you connect. She looks for agents on this Mac and shows the easiest way first.
 
-Even when she is connected, if nobody talks to her for a while, Liche gets bored, then dozes with Zz above her head. Later she falls fast asleep. Dozing and sleeping are normal.
+| What you see | What to do |
+| --- | --- |
+| **Use this computer's AI** | Select the agent she found and click **Connect**. Your existing sign-in is used |
+| **Install and connect** | Install the connector for Claude Code or Codex with a button and connect at once. No administrator password is needed. If Node.js is missing, install it with **Get Node.js**, then click **Look again** |
+| **Sign in** | Only the sign-in is left. For Codex, click **Sign in with ChatGPT** and a browser opens. For other agents, copy the command you see and run it in Terminal |
 
-- Click her to wake her; she shows a waking face. From a deep sleep, one click brings her to dozing and two clicks wake her fully.
-- Sending a message also wakes her.
-- While she waits for a reply, a thought bubble floats above her head.
+- To use OpenClaw, Hermes, or another agent, click **Use another AI**. For an agent that is not ready, Liche shows what to do first, one step at a time, with the command. After you run it, click **Look again**. [Connecting an agent](agents.md) describes each agent.
+- If the connection fails, Liche shows the reason and what to do. See [When the connection fails](troubleshooting.md#when-the-connection-fails).
+- The first setup ends only after an agent is connected. If you close the window, you continue from this step next time.
 
-## macOS: full-screen first-run setup
+### 2. Notifications
 
-On macOS, the first launch begins with a short story that fills the screen. Use the **이전** (Previous) and **다음 단계** (Next step) arrows at the top to move between steps.
+To be told when an answer arrives or an approval is needed, click **Allow notifications**. macOS then asks for your permission. Otherwise, click **Skip**. You can change this later under **Settings › Language and notifications**. This step is skipped if notifications are already allowed.
 
-1. **"어디선가 울음소리가 들려요"** (You hear someone crying somewhere): Click **왜 울어?** (Why are you crying?). You can read the [End User License Agreement (EULA, Korean)](../../legal/eula.md) through **사용권 계약 (EULA) 보기** (View license agreement (EULA)) below.
-2. **"여기서 나가고 싶어요..."** (I want to get out of here...): Liche appears and speaks for the first time. Click **내가 꺼내 줄게** (I'll get you out).
-3. **"리체를 연결해 주세요"** (Please connect Liche): Choose an agent. **리체의 대답은 연결한 AI 에이전트가 만들어요.** (Liche's replies come from the connected AI agent.) There are two ways.
-   - **에이전트로 연결하기** (Connect through an agent): Let an agent you already use handle the connection. Click **복사** (Copy) to copy connection instructions to the clipboard. Paste them into your agent, such as Claude Code or Codex in a terminal. The agent connects itself to Liche. This row shows **연결됨** (Connected) when done.
-   - **이 컴퓨터에서 찾은 연결** (Connections found on this computer): A list of agents Liche found on this Mac. It includes OpenClaw, Hermes, Claude Code, and Codex. Each row shows a status on the right, such as **찾는 중** (Searching), **설치 안 됨** (Not installed), **연결 중** (Connecting), **다시 시도 중** (Retrying), **해결 필요** (Needs a fix), or **연결됨**. Select an installed row, then click **연결하기** (Connect).
-   - Installed agents appear first. **리체 브릿지** (Liche Bridge) is a separate program not included in the retail package. It appears only if you installed it separately on this Mac.
-   - Click a **설치 안 됨** row to see installation steps and commands to copy. Liche does not install the agent for you. She checks again every few seconds after installation. See [The installation helper in Liche](agents.md#the-installation-helper-in-liche).
-   - For OpenClaw, Liche checks that its gateway is running even before connecting, and says so in the OpenClaw row if it is off.
-   - If the connection fails, a box under the chosen row shows the reason and the command to run, with **복사** (Copy) beside the command. After fixing it, click **다시 연결** (Reconnect) to try again at once instead of waiting. See [When the connection fails](troubleshooting.md#when-the-connection-fails) for what to do for each reason.
-   - Once connected, the button changes to **다음** (Next). If you pick another row after connecting, the button changes to **연결하기** (Connect); click it to reconnect to the new agent.
-4. **"감정 판단 (JEV) · 선택"** (Emotion judgment (JEV) · Optional): An optional step to enable emotion judgment. If you have a key, click **키 입력** (Enter key) and enter it. Otherwise, click **건너뛰기** (Skip). Liche still reacts using preset rules if you skip this step. See [Emotion judgment (JEV)](jev.md) for details. This step does not appear if the judgment program is missing from the installation.
-5. **"세부 설정을 확인해 주세요"** (Please check the detailed settings): Shows the connected agent and widget status. Click **리체 내보내기** (Let Liche out) to close setup and bring Liche to her desktop card.
+### 3. Basic settings
 
-Pressing `Esc` or closing the window during setup ends it without connecting. To reopen it at the connection step, click **리체 연결하기** (Connect Liche) in the chat window or **리체 설정 › 연결 › 연결 설정 열기** (Liche Settings › Connections › Open connection settings).
-
-If 30 seconds pass after saving a connection without connecting, you see "연결을 저장한 지 30초가 지났어요. 그쪽 프로그램의 로그인 같은 자체 설정을 먼저 끝내 주세요." (It has been 30 seconds since the connection was saved. Please finish that program's own setup, such as signing in, first.) Run the agent once in a terminal to finish signing in, then select it again.
+Choose which notifications you want and how they look, and decide whether to turn on **Start Liche when the computer starts**. Click **Start**. The first setup ends and Liche greets you.
 
 ## Windows: connection settings
 
-The Windows version starts directly as a card without full-screen setup.
+The Windows version starts directly as a card, without a first setup screen.
 
 1. The chat window shows **"리체가 아직 바깥과 연결되지 않았어요"** (Liche is not connected to the outside yet). Click **연결 설정** (Connection settings).
 2. The **연결 설정** window opens with connection cards and "리체랑 이야기할 길을 골라 줘." (Choose a way to talk with Liche.)
@@ -59,53 +46,76 @@ The Windows version starts directly as a card without full-screen setup.
 
 ## Your first conversation
 
-If there is no chat history, Liche speaks first. Write in the input field at the bottom of the chat window and press `Enter` to send.
+Type in the box at the bottom of the work window and press `Enter` to send.
 
-- `Shift+Enter`: New line
-- Hanja on macOS: while typing a Korean syllable, press `⌥Return` to open the Hanja candidate list under the input field. Press the number in front of a candidate to choose it.
-- You cannot send another message in the same mode while waiting for a reply. Your draft stays in the input field.
-- **■ 중지** (Stop): Stops the current reply. A stopped reply ends with "멈췄어요" (Stopped).
-- When the agent wants to edit files or run commands, **확인이 필요해요** (Your confirmation is needed) appears with **승인** (Approve) and **거절** (Reject) buttons. Paths and commands on the approval card are in a fixed-width font. Liche does not approve on her own. What each agent asks about is in [Connecting an agent](agents.md#approval-requests).
-- See [Reply waiting times](#reply-waiting-times) below for how long Liche waits.
+- **New line:** Press `Shift+Enter`.
+- **Attachments:** Click **Add photos and files**, or drag files into the window. You can also paste pictures and long text. You can attach up to 10 files at a time, 20 MB each.
+- **Stop an answer:** Click **Stop**. "멈췄어요" (stopped) stays at that place.
+- **Say more while she answers:** If your agent supports it, **Add to answer** adds your text to the current answer. Otherwise your text stays as a draft.
+- **New conversation:** The agent forgets the earlier conversation and starts fresh. The earlier chat stays in the window.
+- **Approval requests:** When the agent wants to edit a file or run a command, you see **Approval request** with **Allow once** and **Reject**. Liche never allows anything by herself. See [Approval requests](agents.md#approval-requests).
+- **Changed files:** Files that the agent made or edited appear under the answer. Click a file to preview it. **Open** and **Show in Finder** are there too.
+
+After you restart the app or your Mac, the agent continues the same conversation. If it cannot, you see "앞 대화를 이어받지 못해 새로 시작했어요." (could not continue, so she started a new one), and the agent does not know the earlier messages.
 
 ### Reply waiting times
 
-| Situation | How long Liche waits | What the chat shows |
+| Situation | How long Liche waits | What the work window shows |
 | --- | --- | --- |
-| The agent is thinking or writing | **2 minutes (120 seconds)** since the last update | After two minutes without an update, Liche leaves "응답이 없어요" (No response) and stops waiting |
-| The agent is using tools (reading/editing files, running commands, waiting for approval, and so on) | **No two-minute limit.** Stops only after **30 minutes** without an update | Shows time since sending, such as "작업 중이에요 · 3분 12초" (Working · 3 minutes 12 seconds). After 30 minutes without an update, shows "작업이 30분 넘게 아무 소식이 없어서 기다리기를 멈췄어요" (I stopped waiting because there has been no update on the task for over 30 minutes) |
+| The agent is thinking or writing | **2 minutes** after its last update | A notice that there was no answer for more than 2 minutes, and she stops waiting |
+| The agent is using a tool, such as reading or editing files or running a command | **30 minutes** after its last update | The elapsed time, such as "Working · 3m 12s", and the tools in use. After 30 minutes without an update, she stops and tells you |
+| An approval request waits for you | No limit | The request stays |
 
-- Every tool progress update restarts the 30-minute timer. Liche keeps waiting for long builds or tests as long as updates continue.
-- The 30-minute limit during tool use is in the Mac version only. The Windows version uses the two-minute rule during tool use too.
-- The tool timeout applies to ACP agents such as Claude Code, Codex, OpenClaw, and Hermes. Liche Bridge connections use only the two-minute rule.
-- If 30 minutes does not suit you, set the environment variable `LICHE_INPUT_TOOL_TIMEOUT_MINUTES` to a number of minutes from 2 to 1440 (24 hours). Liche reads it once at startup.
-  - Run `launchctl setenv LICHE_INPUT_TOOL_TIMEOUT_MINUTES 60` in Terminal, then restart Liche. This value is cleared when you restart your Mac.
-- You can stop waiting at any time with **■ 중지**.
+- Each update from the agent starts the count again.
+- If a tool has sent nothing for 15 seconds, you see "No word yet." This also happens when a macOS permission dialog is hidden behind other windows.
+- The Windows version uses the 2-minute rule even while the agent uses tools.
 
 ## Basic controls
 
 | What you want to do | How |
 | --- | --- |
-| Reveal icons | Hover briefly over **⋯** (More) at the top right of the card. Icons unfold below it |
-| Pin Liche above other windows | Click **고정핀** (Pin) among the unfolded icons. Click again to unpin |
-| Move the card | Drag the **위치이동** (Move) icon. On the Mac version you can also hold `⌥` and drag anywhere on the card where Liche is visible |
-| Resize the card | On Windows, drag the **크기조절** (Resize) icon. On the Mac version, drag inside a rounded corner of the glass card. Size ranges from 60% to 160%. Right-click while dragging to cancel. After releasing, briefly visible **100%로** (Reset to 100%) restores the original size |
-| Detach or attach the chat window | Use the attach/detach button in the chat header, or choose under **리체 설정 › 창 › 대화창 배치** (Liche Settings › Window › Chat layout). The same area also has **대화창 스타일** (Chat window style): **떠 있는 창** (floating window) or a bordered classic window |
-| Open settings | Click **설정** (Settings), the gear among the unfolded icons, to open **리체 설정** (Liche Settings). The gear in the chat header goes directly to model and thinking-depth settings for the current mode |
-| Switch between Everyday and Work | Click the speech-bubble icon (Everyday) or the `</>` icon (Work) at the top of the chat window |
-| Find a lost card | Click **옮기기** (Move) under **리체 설정 › 창 › 카드를 화면 가운데로** (Liche Settings › Window › Center card on screen). See [Troubleshooting](troubleshooting.md) |
+| Open the work window | Double-click Liche, click the chat icon at the top left of the card, or press the shortcut (`⌃⇧L` at first). You can also open it from the speech bubble in the menu bar |
+| Open the menu | Click **⋯** at the top right of the card, or right-click the card |
+| Move the card | Drag Liche or any part of the glass |
+| Resize the card | Drag a corner of the glass. Right-click while dragging to cancel |
+| Change the view | Scroll over Liche to zoom. Hold `⇧` and drag to turn the camera a little. **⋯ › 카메라 처음으로** (Reset the camera) puts it back |
+| Keep her out of the way | Turn on **⋯ › 마우스를 올리면 숨기기** (Hide while the mouse is over her). Only an outline stays under the pointer, and clicks go to the window behind. Hold `⌥` to keep her visible |
+| Send every click to the window behind | Turn on **⋯ › 클릭 통과** (Click through). Hold `⌥` to grab her again |
+| Keep her above other windows | Turn **⋯ › 항상 위에 표시** (Always on top) on or off |
+| Find a lost card | Choose **리체를 화면 가운데로** (Move Liche to the middle of the screen) in the app menu, or the same item under **Settings › Liche** |
+| Open the settings | Click **⋯ › 설정** (Settings) |
+| Quit | Click **⋯ › 리체 끝내기** (Quit Liche). Closing the work window only hides it |
 
-### Everyday and Work modes
+The **⋯** menu and the Mac app menu are in Korean, even when the work window is in English.
 
-Liche has two conversations.
+### Daily and Work modes
 
-- **일상** (Everyday): A conversation for casual chat. By default, Liche wears pajamas without glasses.
-- **업무** (Work): A conversation for tasks. By default, Liche wears a maid outfit and glasses. She types on a laptop while the agent works.
+Liche keeps two conversations. Switch between **Daily** and **Work** in the work window.
 
-Each conversation has its own history, connection, pending reply, and approval requests. Switching modes does not stop work in the other mode. If a new reply or approval request arrives in the mode you are not viewing, an orange dot appears on that mode's icon and you receive a notification. Choose clothes and glasses for each mode in [Liche Settings](settings.md).
+- **Daily:** For small talk. She wears pajamas at first.
+- **Work:** For giving her tasks. She wears a maid outfit and glasses at first, and types on a laptop while the agent works.
+
+The two conversations have separate histories, and the agent remembers them separately. They share one model and one thinking depth. Switching modes does not stop work in the other mode. When an answer or an approval request arrives in the mode you are not looking at, that mode shows a mark and you get a notification. Choose the outfit for each mode in [Settings](settings.md#liche).
+
+### Replying from a notification
+
+When a Mac notification says an answer has arrived, choose **답장** (Reply) and type your text. It goes to the same conversation. You cannot answer an approval request from a notification. Click the notification to open the work window, check the request, and allow or reject it there.
+
+## Liche cries when she cannot connect
+
+When no agent is connected or the sign-in has expired, Liche cannot answer, and she cries in the card. When there is no agent or a sign-in is needed, **인증 필요 · 눌러서 연결** (Sign-in needed, click to connect) appears at the bottom of the glass. Click it to open the work window, which shows what to do.
+
+- She does not cry during a short interruption. She first tries to reconnect by herself.
+- Clicking her does not stop the crying. She stops as soon as the connection is back.
+- Without a connection, you can still read earlier chats, change settings, and bring over your earlier history.
+
+## Liche dozes as time passes
+
+When nobody talks to her for a while, Liche shows Zz above her head, dozes, and then falls fast asleep. This is normal. Click her or send a message to wake her. When she is fast asleep, click once more.
 
 ## Next steps
 
 - [Connecting an agent](agents.md)
-- [Liche Settings](settings.md)
-- [Guide files](guides.md)
+- [Liche's guide and bots](guides.md)
+- [Asking your folders](folders.md)
+- [Settings](settings.md)
