@@ -135,7 +135,7 @@ The Windows version connects to Hermes only.
 ## What agents can do
 
 - **Chat:** Continue separate Everyday and Work conversations. Per-mode working folders are `~/Liche/<모드>`. On the Windows version, Hermes works in `Documents\Lize`.
-- **Approval requests:** Choose **승인** (Approve) or **거절** (Reject) before tool use. Liche does not approve automatically. See [Approval requests](#approval-requests) below.
+- **Approval requests:** When the agent asks before using a tool, choose **승인** (Approve) or **거절** (Reject). The agent decides when it asks and can do some work without asking. Liche does not approve automatically. See [Approval requests](#approval-requests) below.
 - **Long tool tasks:** While the agent uses tools, the two-minute "응답이 없어요" (No response) limit does not apply. Liche stops waiting only after 30 minutes without an update. The chat shows "작업 중이에요 · 경과 시간" (Working · elapsed time). See [Reply waiting times](first-run.md#reply-waiting-times).
 - **Long replies:** Text is shown as the agent sends it. Even a long paragraph without blank lines appears line by line instead of all at once at the end.
 - **Liche's MCP server:** Agents can change expressions and actions and show short speech bubbles. This server cannot read chat history, settings, or keys.
@@ -148,11 +148,11 @@ When the agent asks before using a tool, such as editing files or running comman
 
 - Liche answers with the option, among those the agent sent with its request, that allows or rejects **this one time only**. She never picks a lasting rule such as "always allow".
 - **■ 중지** (Stop) or a lost connection cancels all pending requests.
-- The agent decides what it asks about. Claude Code follows your own Claude Code permission setting (`permissions.defaultMode`), and Hermes asks before editing files by default.
+- The agent decides what it asks about. Claude Code follows your own Claude Code permission setting (`permissions.defaultMode`), so it may not ask, and Hermes asks before editing files by default.
 
 ### How Codex asks for approval
 
-Liche connects Codex in **Workspace access** mode. In this mode, Codex asks for approval in the chat window **before writing files outside its work folder and the temporary folders, or before using the network**. In codex-acp's default mode ("Auto review"), Codex's own reviewer model approves its requests and nothing reaches you, so Liche chooses this mode when it connects.
+Liche connects Codex in **Workspace access** mode. In this mode, Codex asks for approval in the chat window **before writing files outside its work folder and the temporary folders, or before using the network**. In codex-acp's default mode ("Auto review"), Codex's own reviewer model approves its requests and nothing reaches you, so Liche chooses this mode when it connects. If that mode is not available, Codex follows its own settings (codex-acp's default mode) and may not ask you.
 
 - You cannot change Codex's mode in Liche. codex-acp does not read the approval setting in `~/.codex/config.toml` either.
 - If Codex asks to run a command that needs more than its workspace allows and you choose **거절** (Reject), Codex stops that turn and ends without a reply. Only your rejection line stays in the chat. Tell it what to do differently.
