@@ -10,8 +10,8 @@ The app is now called GUJO Agent Liche. Chats, bots, folders, and settings share
 
 ### What is new
 
-- **First connection:** On first open, Liche looks for an AI agent on this computer and connects it. A button installs the connector for Claude Code or Codex. Node.js must be installed first. See [Connecting an agent](docs/agents.md).
-- **Bringing things over:** Liche brings over the chat history and settings of the earlier Agent Liche. She only reads the earlier files and never changes them.
+- **First connection:** On first open, Liche looks for AI agents on this computer, and connects one by herself if exactly one is ready. A button installs the connector for Claude Code or Codex. Node.js must be installed first. See [Connecting an agent](docs/agents.md).
+- **Bringing things over:** Liche can bring over the chat history and settings of the earlier Agent Liche. She only reads the earlier files and never changes them.
 - **Conversations that continue:** After a restart, your agent continues the same conversation. If it cannot, Liche tells you and starts a new one.
 - **Bots:** Make a bot that does one job. Say what it should do, and Claude Code or Codex drafts its name, character, and rules. See [Making a bot](docs/guides.md#making-a-bot).
 - **Asking your folders:** Search the text of a registered folder and ask questions about it. Claude Code or Codex answers. You can also put several folders in a group and ask them all at once. See [Asking your folders](docs/folders.md).

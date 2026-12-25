@@ -12,7 +12,7 @@ This page explains what Liche leaves on your computer and when she connects to t
 - Liche's replies come from the AI agent you connect. The agent may send your conversation to its AI service to write an answer.
 - Liche does not send usage statistics or crash reports by herself.
 - When an answer has a web address, Liche opens that page to make a preview. You can turn this off.
-- Liche does not talk to another device until you add it as a trusted device.
+- With Tailscale, Liche connects without asking to Liche on your other computers of the same Tailscale user and on tagged devices you choose. Each can see the other's file names, read and edit text in registered folders, and use folder chats.
 
 ## AI notice
 
@@ -39,7 +39,7 @@ This table lists every connection Liche makes herself. The program that draws th
 | --- | --- | --- | --- | --- |
 | Link previews | Public web pages named in an answer | When an answer has a web address | A request for the page, without cookies or sign-in details. The site can see your IP address | Turn off **Settings › Language and notifications › Link previews** |
 | Installing a connector | npm (`registry.npmjs.org`) | Only when you click the install button for Claude Code or Codex | A request for the connector | No connection is made unless you click |
-| Liche on another device | Devices in your own Tailscale network | Only when you open **Trusted tagged devices** or have added a trusted device | What you use together with that device, such as folder names, search results, and folder chats | Remove the trusted device |
+| Liche on another device | In your own Tailscale network, computers of the same user and tagged devices you choose | By itself, when Tailscale is on and there is such a device. After you quit Liche, her background service still accepts connections while it runs | File and folder names, search words and results, text in registered folders, folder chats, the version, and a few shared settings. The other device can also register folders. Daily, Work, and bot chats are not sent | Turn off Tailscale. For a tagged device, uncheck it under **Trusted tagged devices** |
 
 Your browser opens the following when you click a button or link. It sends what browsers usually send when they open a page.
 

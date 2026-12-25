@@ -84,13 +84,13 @@ The agent and its mode decide what to ask. Liche starts Claude Code and Codex in
 
 ### How Codex asks for approval
 
-Liche starts Codex in a mode that **asks before it writes outside its working folder or uses the network**. You cannot change this mode in Liche.
+Liche starts Codex in a mode that **asks before it writes outside its working folder and the temporary folders or uses the network**. It does not ask about work inside its working folder. You cannot change this mode in Liche.
 
 If you **Reject** a command that needs more access than its workspace allows, Codex may end without an answer. Tell it what to do instead.
 
 ### Claude Code's own settings in Liche
 
-Liche starts Claude Code in a mode that asks before it edits files or runs commands. Your Claude Code sign-in and model settings are used. Your `CLAUDE.md`, hooks, skills, plugins, MCP servers, and permission rules are not loaded in Liche's chats. The Claude Code you use in Terminal is not affected. Put what Liche should always know in [Liche's guide](guides.md#liches-guide).
+Liche starts Claude Code in a mode that asks before it edits files or runs commands. It may not ask about commands that only read. Your Claude Code sign-in and model settings are used. Your `CLAUDE.md`, hooks, skills, plugins, MCP servers, and permission rules are not loaded in Liche's chats. The Claude Code you use in Terminal is not affected. Put what Liche should always know in [Liche's guide](guides.md#liches-guide).
 
 ## Models and thinking depth by agent
 

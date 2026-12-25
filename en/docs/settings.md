@@ -19,7 +19,7 @@ Click **⋯ › 설정** (Settings) at the top right of the card, or open **Sett
 
 | Setting | What it does |
 | --- | --- |
-| UI language | Shows the work window in Korean or English. Liche's ⋯ menu and the Mac app menu are in Korean |
+| UI language | Shows the work window in Korean or English. Liche's ⋯ menu, the Mac app menu, and some messages are in Korean |
 | Notifications | Turns all notifications on or off |
 | Liche's replies, Approval cards | Chooses which news you get |
 | Show the text | Shows the beginning of the answer in the notification. When it is off, you only learn that something came |
@@ -42,7 +42,7 @@ These settings are for the Liche you see on the desktop.
 | Outfit | Choose **Maid outfit** or **Pajamas** for Daily and for Work. **Glasses** are for Work only. 3D only |
 | Move Liche to the middle of the screen | Brings her to the middle of the screen with the pointer when she is off the screen or behind the menu bar. It is also in the app menu |
 | Reset the camera | Undoes your zoom and turn |
-| Hide while the mouse is over her | Only a faint outline stays under the pointer, and you can see and click the window behind. Hold `⌥` to keep her visible |
+| Hide while the mouse is over her | Only a faint outline and her two buttons stay under the pointer, and you can see and click the window behind. Hold `⌥` to keep her visible |
 | Hide while a full-screen app or game runs | Hides her while another app fills her monitor and shows her again afterwards. On at first |
 | Always on top | Keeps her above other windows. On at first |
 | Click through | Clicks on Liche and the glass go to the window behind. Only the **⋯**, on a pink tile, still takes clicks, and its menu turns this off too. The dot Liche also shows the **⋯** while this is on. Hold `⌥` to grab her again |
@@ -76,7 +76,7 @@ When **Start Liche when the computer starts** is on, Liche starts when you log i
 | --- | --- |
 | Version | Tell us this line when you contact support |
 | User guide, License agreement (EULA), Third-party notices, Support | Opens the web page or the file in the app |
-| Check for a new version | Opens the product page in the store. The app does not check or download anything by itself. See [Updating](updates.md) |
+| Check for a new version | Opens the product page in the store. The app does not check for or download new versions by itself. See [Updating](updates.md) |
 | Make a diagnostics file | Makes a zip file on your desktop for support. It is not sent anywhere. See [Creating a diagnostic file](privacy.md#creating-a-diagnostic-file) |
 | Earlier Agent Liche | Shows whether your earlier chats and settings were brought over, and lets you bring them over again |
 | Clean up before removing… | Use this before you delete Liche or go back to the earlier app. See [Uninstalling](install-mac.md#7-uninstalling) |
@@ -86,7 +86,7 @@ When **Start Liche when the computer starts** is on, Liche starts when you log i
 **Advanced**, lower in the list of settings, holds items for several devices and for developers. If you use Liche on one Mac, you do not need to change them.
 
 - **Index:** Shows the state of the search index and adds folders to it.
-- **Devices and Trusted tagged device:** Adds the Liche on another device in your Tailscale network as a trusted device. Before you add one, Liche does not talk to other devices.
+- **Devices and Trusted tagged device:** Works with Liche on other devices in your Tailscale network. Computers of the same Tailscale user connect without being added, and tagged devices only when you choose them. See [External connections](privacy.md#external-connections) for what is sent.
 - **App connections and Open connections:** Chooses which app opens the files in your folders.
 - **Updates:** On a Mac with Gujo Cloud Apps, chooses whether new versions are installed automatically.
 - **Developer:** Diagnostic and test tools. Keep them off.

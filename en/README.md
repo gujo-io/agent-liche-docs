@@ -4,7 +4,7 @@
 
 Agent Liche is an AI assistant who lives on your desktop. Liche is a 3D character made with Unreal Engine who stands inside a translucent glass card. You talk with her in the work window. To open it, double-click Liche or click the chat icon at the top left of the card.
 
-Liche's replies come from the AI agent you connect yourself. She exchanges messages with agents such as Claude Code, Codex, OpenClaw, and Hermes, and her expression follows what happens in the chat. In Work mode, she types on a laptop while the agent works. When the agent wants to edit files or run commands, the work window asks for your permission first.
+Liche's replies come from the AI agent you connect yourself. She exchanges messages with agents such as Claude Code, Codex, OpenClaw, and Hermes, and her expression follows what happens in the chat. In Work mode, she types on a laptop while the agent works. When the agent asks before it edits files or runs commands, you allow or reject it in the work window.
 
 This guide is for buyers of [Agent Liche](https://app.gujo.io/products/287?lang=en) (product 287) from the Gujo store. The seller is Ranode.
 
@@ -54,7 +54,7 @@ See [Installing and uninstalling on Windows](docs/install-windows.md). The other
 
 ## Getting help
 
-Contact us below if you have a problem. On the Mac version, use **Settings › About › Make a diagnostics file** to make a zip file for support. It contains no chats, attachments, or keys, and it is not sent anywhere. Check its contents, then attach it yourself. Also see [What to include when contacting support](docs/troubleshooting.md#what-to-include-when-contacting-support).
+Contact us below if you have a problem. On the Mac version, use **Settings › About › Make a diagnostics file** to make a zip file for support. It leaves out chat history and attachments, masks chat text and keys left in the logs, and is not sent anywhere. Check its contents, then attach it yourself. Also see [What to include when contacting support](docs/troubleshooting.md#what-to-include-when-contacting-support).
 
 - Email: help@ranode.net
 - Support: https://support.gujo.io

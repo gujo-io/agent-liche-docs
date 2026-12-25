@@ -53,7 +53,7 @@ Type in the box at the bottom of the work window and press `Enter` to send.
 - **Stop an answer:** Click **Stop**. "멈췄어요" (stopped) stays at that place.
 - **Say more while she answers:** If your agent supports it, **Add to answer** adds your text to the current answer. Otherwise your text stays as a draft.
 - **New conversation:** The agent forgets the earlier conversation and starts fresh. The earlier chat stays in the window.
-- **Approval requests:** When the agent wants to edit a file or run a command, you see the name of that task with **Allow once** and **Reject**. Liche never allows anything by herself. See [Approval requests](agents.md#approval-requests).
+- **Approval requests:** When the agent asks before it edits a file or runs a command, you see the name of that task with **Allow once** and **Reject**. Liche never allows a request from Daily or Work for you. See [Approval requests](agents.md#approval-requests).
 - **Changed files:** Files that the agent made or edited appear under the answer. Click a file to preview it. **Open** and **Show in Finder** are there too.
 
 After you restart the app or your Mac, the agent continues the same conversation. If it cannot, you see "앞 대화를 이어받지 못해 새로 시작했어요." (could not continue, so she started a new one), and the agent does not know the earlier messages.
@@ -79,7 +79,7 @@ After you restart the app or your Mac, the agent continues the same conversation
 | Move the card | Drag Liche or any part of the glass |
 | Resize the card | Drag a corner of the glass. Right-click while dragging to cancel |
 | Change the view | Scroll over Liche to zoom. Hold `⇧` and drag to turn the camera a little. **⋯ › 카메라 처음으로** (Reset the camera) puts it back |
-| Keep her out of the way | Turn on **⋯ › 마우스를 올리면 숨기기** (Hide while the mouse is over her). Only an outline stays under the pointer, and clicks go to the window behind. Hold `⌥` to keep her visible |
+| Keep her out of the way | Turn on **⋯ › 마우스를 올리면 숨기기** (Hide while the mouse is over her). Only an outline and her two buttons stay under the pointer, and clicks go to the window behind. Hold `⌥` to keep her visible |
 | Send every click to the window behind | Turn on **⋯ › 클릭 통과** (Click through). The **⋯** then stands on a pink tile and is the only part that takes clicks. Left-click or right-click it to open the menu, and turn the switch off there. Hold `⌥` to grab her again |
 | Keep her above other windows | Turn **⋯ › 항상 위에 표시** (Always on top) on or off |
 | Find a lost card | Choose **리체를 화면 가운데로** (Move Liche to the middle of the screen) in the app menu, or the same item under **Settings › Liche** |
@@ -92,8 +92,8 @@ The **⋯** menu and the Mac app menu are in Korean, even when the work window i
 
 Liche keeps two conversations. Switch between **Daily** and **Work** in the work window.
 
-- **Daily:** For small talk. She wears pajamas at first.
-- **Work:** For giving her tasks. She wears a maid outfit and glasses at first, and types on a laptop while the agent works.
+- **Daily:** For small talk. She wears the maid outfit at first.
+- **Work:** For giving her tasks. She wears glasses, and the maid outfit at first, and types on a laptop while the agent works.
 
 The two conversations have separate histories, and the agent remembers them separately. They share one model and one thinking depth. Switching modes does not stop work in the other mode. When an answer or an approval request arrives in the mode you are not looking at, that mode shows a mark and you get a notification. Choose the outfit for each mode in [Settings](settings.md#liche).
 

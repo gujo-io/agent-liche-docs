@@ -24,7 +24,7 @@ Liche does not read build output, caches, repository data, or folders with priva
 Click **Folder chat › New chat**, choose a folder, and send your question. Claude Code or Codex reads the text in that folder and answers.
 
 - A chat is **Read only** at first. Liche only reads and searches the folder.
-- To let her edit files, open **Answering AI, instructions, file access** when you start the chat and switch from **Read only** to **File access**. She then reads and edits text and code inside that folder only.
+- To let her edit files, open **Answering AI, instructions, file access** when you start the chat and switch from **Read only** to **File access**. She then reads and edits text and code inside that folder only, and saves without asking each time.
 - A folder chat is deleted 90 days after its last message. Daily, Work, and bot chats are kept.
 - The folder's text can go to the agent's AI service. Do not register a folder whose contents must not leave your computer.
 
