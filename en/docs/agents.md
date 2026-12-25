@@ -152,7 +152,7 @@ When the agent asks before using a tool, such as editing files or running comman
 
 ### How Codex asks for approval
 
-Liche connects Codex in **Workspace access** mode. In this mode, Codex asks for approval in the chat window **before writing files outside its work folder and the temporary folders, or before using the network**. In codex-acp's default mode ("Auto review"), Codex's own reviewer model approves its requests and nothing reaches you, so Liche chooses this mode when it connects.
+Liche connects Codex in **Workspace access** mode. In this mode, Codex asks for approval in the chat window **before writing files outside its work folder and the temporary folders, or before using the network**. In codex-acp's default mode ("Auto review"), Codex's own reviewer model approves its requests and nothing reaches you, so Liche chooses this mode when it connects. If that mode is not available, Codex follows its own settings (codex-acp's default mode) and may not ask you.
 
 - You cannot change Codex's mode in Liche. codex-acp does not read the approval setting in `~/.codex/config.toml` either.
 - If Codex asks to run a command that needs more than its workspace allows and you choose **거절** (Reject), Codex stops that turn and ends without a reply. Only your rejection line stays in the chat. Tell it what to do differently.
