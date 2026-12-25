@@ -13,6 +13,7 @@ This page explains what Liche leaves on your computer and when she connects outs
 - Retail Liche does not open ports for incoming connections. Agent connections also run between programs on the same computer.
 - Liche's replies come from the connected AI agent. The agent may send conversations to its AI service to create replies.
 - JEV is optional. Information needed for judgment goes to TypeSafe AI in the United States only when you enable it and enter a key.
+- When a conversation has a public web address, Liche opens that page herself to get its title and picture. This is on from the start. You can turn it off.
 - New version notifications check a small file that the Gujo store makes for the product. The store can learn your IP address during this check. You can turn it off.
 
 ## AI notice
@@ -40,11 +41,12 @@ The table below lists everything Liche herself sends over the network. The progr
 | Who | Destination | When | What is sent | How to turn it off |
 | --- | --- | --- | --- | --- |
 | Update check in the chat window program | `https://app.gujo.io/products/287/latest.json` (the version information file the Gujo store makes from the product's published files) | Automatically up to once a day, starting 30 seconds after launch; also when you open **리체 정보** (About Liche), up to once every 10 minutes | Only a request for the file. No query string, browser information (User-Agent), cookies, account information, or device information is sent. HTTPS only, and redirects are not followed. The store can learn your IP address during the connection | Turn off **리체 설정 › 리체 정보 › 새 버전 알림** (Liche Settings › About Liche › New version notifications) |
+| Link previews in the chat window program | Public web addresses (`http`, `https`) in Liche's replies and in the messages you send, and the address each page names for its picture | On from the start. Liche connects when a message with an address is visible in the chat window, without a click. This also happens when you look at earlier conversations after restarting the app. Up to two addresses per message; **링크 더 보기** (Show more links) opens the rest | A request for the page and the picture. The site receives the address, including the values after a question mark. No cookies, sign-in details, or browser information (User-Agent) are sent. The site can learn your IP address | Right-click an empty part of the chat window or a message with a link, and turn off **링크 미리보기 표시** (Show link previews) |
 | Emotion judgment program `liche-judge` (optional) | `https://api.typesafe.ai/v1/systemone` (TypeSafe AI, United States) | Only when JEV is enabled and your own key is saved. Once to validate a saved key, then twice per judged exchange | Your message in that exchange, Liche's reply and speech bubbles, up to five preceding exchanges, Liche's personality description and mood, and the key attached to the request | Turn off **리체 설정 › 연결 › 감정 판단 (JEV) · 선택** (Liche Settings › Connections › Emotion judgment (JEV) · Optional), or have no key saved |
 | Legacy file classification window in the chat window program | `/v1/systemone` on the server specified in your environment variables | Only when both the server address and key are set in environment variables and you drop a file into the old standalone window. There is no default server | The dropped file's name and the world name | Does not run without those environment variables (the default) |
 | Default browser or mail app | Guide, license agreement, third-party notices, support, store pages, and links in conversations | Only when you click a link | The usual information a browser sends when opening a page | Does not open unless clicked |
 
-The update check does not download or install files based on the response. It reads at most 64 KiB and uses only `https` links to the store (`app.gujo.io`, `asset.gujo.io`) and guide (`github.com`) from the received file. The legacy file classification window passes the key and request through `curl` standard input, so other programs cannot see the key on the command line.
+The update check does not download or install files based on the response. It reads at most 64 KiB and uses only `https` links to the store (`app.gujo.io`, `asset.gujo.io`) and guide (`github.com`) from the received file. Link previews do not connect to internal addresses of a home or company network, or to addresses of this computer. They also skip an address that contains a user name or password, that names an action such as signing in, signing out, unsubscribing, or deleting, or that has a value such as `token`, `key`, or `code`. This check looks for known names, so it cannot recognize every private address. Liche follows up to three redirects and checks each one the same way. The legacy file classification window passes the key and request through `curl` standard input, so other programs cannot see the key on the command line.
 
 ### The agents you connect
 
@@ -64,7 +66,7 @@ Liche's MCP connection uses local standard input/output, not a network server. A
 
 - Chat history, attachments, the connection, and settings are saved on your computer, not uploaded to the seller's servers. For the locations and how to delete them, see [Uninstalling on Windows](install-windows.md#6-uninstalling).
 - Conversations go to the Hermes agent you connect. Hermes may send content to its AI service to create a reply.
-- There is no update check and no emotion judgment (JEV) program, so the first two connections in the table above are not made.
+- There is no update check, no link preview, and no emotion judgment (JEV) program, so the first three connections in the table above are not made.
 - A firewall dialog may appear on first run. For the reason and what to do, see [When a firewall dialog appears](install-windows.md#when-a-firewall-dialog-appears).
 - There is no diagnostic file. The `input.log` you send to support is the original log, and sensitive content in it is not masked. Check it yourself before sending.
 
