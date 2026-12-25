@@ -65,7 +65,7 @@ If there is no chat history, Liche speaks first. Write in the input field at the
 - Hanja on macOS: while typing a Korean syllable, press `⌥Return` to open the Hanja candidate list under the input field. Press the number in front of a candidate to choose it.
 - You cannot send another message in the same mode while waiting for a reply. Your draft stays in the input field.
 - **■ 중지** (Stop): Stops the current reply. A stopped reply ends with "멈췄어요" (Stopped).
-- When the agent wants to edit files or run commands, **확인이 필요해요** (Your confirmation is needed) appears with **승인** (Approve) and **거절** (Reject) buttons. Paths and commands on the approval card are in a fixed-width font. Liche does not approve on her own. What each agent asks about is in [Connecting an agent](agents.md#approval-requests).
+- When the agent asks before it edits files or runs commands, **확인이 필요해요** (Your confirmation is needed) appears with **승인** (Approve) and **거절** (Reject) buttons. Paths and commands on the approval card are in a fixed-width font. Liche does not approve on her own. The agent can also do some work without asking. What each agent asks about is in [Connecting an agent](agents.md#approval-requests).
 - See [Reply waiting times](#reply-waiting-times) below for how long Liche waits.
 
 ### Reply waiting times
