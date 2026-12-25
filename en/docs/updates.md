@@ -24,7 +24,7 @@ The exact conditions follow the [store product page](https://app.gujo.io/product
 ## Updating on macOS
 
 1. Download and extract the new macOS zip file.
-2. If an answer is running, wait until it ends. Then quit Liche with **⋯ › 리체 끝내기** (Quit Liche).
+2. If an answer or a background command of your agent is running, wait until it ends. Then quit Liche with **⋯ › 리체 끝내기** (Quit Liche).
 3. Replace `GUJO Agent Liche.app` in Applications with the new app. If Finder asks, click **Replace**.
 4. Open the new app.
 

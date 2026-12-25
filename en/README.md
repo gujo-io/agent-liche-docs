@@ -18,7 +18,7 @@ This guide is for buyers of [Agent Liche](https://app.gujo.io/products/287?lang=
 | Windows | Windows 11 64-bit (x64), with a graphics card that supports DirectX 12 | Not code-signed. SmartScreen appears on first launch ([instructions](docs/install-windows.md#when-windows-protected-your-pc-appears-smartscreen)) |
 
 - **Intel Macs, Windows 10, and ARM-based Windows are not supported.**
-- The memory and storage you need are listed under system requirements on the [store product page](https://app.gujo.io/products/287?lang=en). Liche renders a 3D character continuously. On a laptop or an older Mac, we recommend the **Saver** [performance profile](docs/settings.md#performance) or the light **Dot** Liche.
+- The memory and storage you need are listed under system requirements on the [store product page](https://app.gujo.io/products/287?lang=en). Drawing a 3D character uses battery and memory. On a laptop or an older Mac, we recommend the **Saver** [performance profile](docs/settings.md#performance).
 - One purchase includes both the Windows and macOS downloads for this product. Agent accounts, subscriptions, and API fees are separate.
 
 ## Windows version

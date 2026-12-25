@@ -11,8 +11,8 @@ This page explains what Liche leaves on your computer and when she connects to t
 - Your chat history and settings are saved on your computer. They are not uploaded to the seller's servers.
 - Liche's replies come from the AI agent you connect. The agent may send your conversation to its AI service to write an answer.
 - Liche does not send usage statistics or crash reports by herself.
-- When an answer has a web address, Liche opens that page to make a preview. You can turn this off.
-- With Tailscale, Liche connects without asking to Liche on your other computers of the same Tailscale user and on tagged devices you choose. Each can see the other's file names, read and edit text in registered folders, and use folder chats.
+- When a Daily or Work answer has a public web address, Liche opens that page to make a preview. You can turn this off.
+- Liche does not connect to Liche on other computers. That feature is off at first and works only after you turn it on on both computers. See [Connecting to other devices](#connecting-to-other-devices) for what it opens.
 
 ## AI notice
 
@@ -37,9 +37,9 @@ This table lists every connection Liche makes herself. The program that draws th
 
 | What | Where | When | What is sent | How to turn it off |
 | --- | --- | --- | --- | --- |
-| Link previews | Public web pages named in an answer | When an answer has a web address | A request for the page, without cookies or sign-in details. The site can see your IP address | Turn off **Settings › Language and notifications › Link previews** |
+| Link previews | Public web pages named in Daily and Work answers, and the address each page names for its picture | On from the start. When an answer has a web address, Liche connects without a click. Addresses in the messages you send are not opened | A request for the page and the picture. The site receives the address, including the values after a question mark. No cookies or sign-in details are sent. The site can see your IP address | Turn off **Settings › Language and notifications › Link previews** |
 | Installing a connector | npm (`registry.npmjs.org`) | Only when you click the install button for Claude Code or Codex | A request for the connector | No connection is made unless you click |
-| Liche on another device | In your own Tailscale network, computers of the same user and tagged devices you choose | By itself, when Tailscale is on and there is such a device. After you quit Liche, her background service still accepts connections while it runs | File and folder names, search words and results, text in registered folders, folder chats, the version, and a few shared settings. The other device can also register folders. Daily, Work, and bot chats are not sent | Turn off Tailscale. For a tagged device, uncheck it under **Trusted tagged devices** |
+| Liche on another device | In your own Tailscale network, computers of the same user and tagged devices you choose | Only when **Connect to other devices** is on on both computers. It is off at first | Names, sizes, and dates of files and folders, search words and results, text in registered folders, folder chats, the version, and two shared lists (trusted tagged devices and the app ranking). Daily, Work, and bot chats are not sent | Turn off **Settings › Advanced › Devices › Connect to other devices** |
 
 Your browser opens the following when you click a button or link. It sends what browsers usually send when they open a page.
 
@@ -47,6 +47,27 @@ Your browser opens the following when you click a button or link. It sends what 
 - **Check for a new version.** It opens the product page in the store. Liche does not check for new versions by herself.
 
 The automatic update check and the [emotion judgment (JEV)](jev.md) of the earlier `Agent Liche.app` are not in the current Mac version.
+
+### Connecting to other devices
+
+This feature links Liche with Liche on another computer, so that you can search and read folders there. **It is off at first.** While it is off, Liche accepts no connection from another computer, sends nothing to one, and does not call Tailscale. If you do not need it, leave it off.
+
+To use it, install Tailscale separately on both computers and turn on **Connect to other devices** under **Settings › Advanced › Devices** on each. You can switch it only in the Liche window of that computer. Once it is on, **all computers of the same Tailscale user are trusted**, without choosing or confirming them one by one. Tagged devices are trusted only if you check them under **Trusted tagged device**. Devices of other people and devices shared with you are refused.
+
+While it is on, trusted devices can do the following on this computer, **without a question each time**:
+
+- See the names, sizes, and dates of files in every folder, also folders you did not register.
+- Read, change, and create text (Markdown) in registered folders, and register or unregister any folder by themselves.
+- Use folder chats, which Claude Code or Codex on this computer answers, and read or delete the folder chats kept here.
+- Approve or remove installed app connections, and turn automatic updates of Liche on or off. They can also change the list of trusted tagged devices, but a tagged device cannot.
+
+There is more to know.
+
+- Daily, Work, and bot chats do not go to another device.
+- While it is on, the background service accepts connections as long as it runs, also after you choose **리체 끝내기** (Quit Liche). Turning the switch off ends open connections at once.
+- A request from another computer is not passed on to a third one. But the list of trusted tagged devices and the ranking of your preferred apps are copied to every connected computer, and a change on one changes the others.
+- The encryption of this link is Tailscale's.
+- We have not yet tested it between two computers over the real Tailscale. When you turn it on for the first time, try it with folders that do not matter.
 
 ### The agents you connect
 

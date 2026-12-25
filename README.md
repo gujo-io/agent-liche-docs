@@ -18,7 +18,7 @@ Agent Liche(리체)는 바탕 화면에 사는 AI 비서입니다. 언리얼 엔
 | Windows | Windows 11 64비트(x64), DirectX 12를 지원하는 그래픽 카드 | 코드 서명 없음. 처음 실행할 때 SmartScreen 창이 뜹니다 ([방법](docs/install-windows.md#windows의-pc-보호-창이-뜰-때-smartscreen)) |
 
 - **Intel Mac, Windows 10, ARM 기반 Windows는 지원하지 않습니다.**
-- 필요한 메모리와 저장 공간은 [스토어 상품 페이지](https://app.gujo.io/products/287?lang=ko)의 시스템 요구 사항에 있습니다. 리체는 3D 캐릭터를 계속 그립니다. 노트북이나 오래된 Mac에서는 [성능 프로필](docs/settings.md#성능)의 **절약**이나 가벼운 **도트** 리체를 권합니다.
+- 필요한 메모리와 저장 공간은 [스토어 상품 페이지](https://app.gujo.io/products/287?lang=ko)의 시스템 요구 사항에 있습니다. 리체는 3D 캐릭터를 그리므로 배터리와 메모리를 씁니다. 노트북이나 오래된 Mac에서는 [성능 프로필](docs/settings.md#성능)의 **절약**을 권합니다.
 - 한 번 구매하면 같은 상품의 Windows와 macOS 파일을 모두 받을 수 있습니다. 에이전트의 계정·구독·API 요금은 별도입니다.
 
 ## Windows 판

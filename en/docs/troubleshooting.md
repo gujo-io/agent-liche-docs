@@ -9,9 +9,8 @@
 | Platform | Issue | Solution or workaround |
 | --- | --- | --- |
 | macOS | When you first open the app from an external drive, macOS asks about access to a removable volume, and the app waits until you answer | Click **Allow**, or move the app to **Applications** and open it there. See [macOS installation](install-mac.md#2-moving-to-applications) |
-| macOS | The 3D Liche uses a lot of memory. She uses more on a larger screen, and a little more the longer she runs | Quit and reopen Liche to free it. To use less, choose **Dot** under **Settings › Liche › Display** |
-| macOS | After you change the agent of a bot, the running conversation is still answered by the earlier agent | Click **New conversation** |
-| macOS | If you replace the app with a new version while an answer is running, that answer is cut off | Wait until the answer ends, quit Liche, then replace the app |
+| macOS | The 3D Liche uses a lot of memory | To save memory, turn off **Settings › Liche › Display**. You can still chat in the work window |
+| macOS | If you replace the app with a new version while an answer is running, that answer is cut off. Commands your agent runs in the background end too | Wait until the answer and the commands end, quit Liche, then replace the app |
 | Windows | The Windows version is not code-signed, so SmartScreen shows "Windows protected your PC" (Korean: "Windows의 PC 보호") on first launch | Click **More info › Run anyway** (Korean: **추가 정보 › 실행**). See [instructions](install-windows.md#when-windows-protected-your-pc-appears-smartscreen) |
 | Windows | PCs with Smart App Control enabled may block the unsigned file without a **Run anyway** button | Contact support |
 | Windows | The screen saver and automatic lock may not come while Liche runs | Lock your PC with Windows key + L when you step away |
@@ -133,9 +132,9 @@ Group chats read text and code files only. To ask about a PDF, save the part you
 
 ## Liche on the screen
 
-### Liche is crying
+### Liche is crying or breaks apart into blue light
 
-No agent is connected, or a sign-in is needed. Follow [When the connection fails](#when-the-connection-fails). She stops as soon as the agent is connected.
+No agent is connected, a sign-in is needed, or a working connection was lost. Follow [When the connection fails](#when-the-connection-fails). She is herself again as soon as the agent is connected.
 
 ### Liche is dozing or asleep
 
@@ -143,12 +142,12 @@ Nobody has talked to her for a while. Click her or send a message to wake her.
 
 ### I cannot see Liche
 
-- Check whether **Settings › Liche › Display** is **Off**. The same place shows her current state in one line.
+- Check whether **Settings › Liche › Display** is off. The same place shows her current state in one line.
 - When **Hide while the mouse is over her** is on, only an outline shows until the mouse leaves.
 - She hides while you use a full-screen app. Change this with **Hide while a full-screen app or game runs**.
 - If she is off the screen, click **Move** next to **Move Liche to the middle of the screen** under **Settings › Liche**.
 
-If the 3D Liche cannot be drawn, the dot Liche may appear instead. Click **Try again** to start 3D again.
+If the 3D Liche cannot be started, she is not on the desktop, and **Settings › Liche** shows the reason. After three failures in a row, click **Try again** there. Chats, the shortcut, the menu bar, and notifications still work.
 
 ### Clicks on Liche go to the window behind
 
@@ -162,11 +161,11 @@ Drag a corner of the glass card to resize it.
 
 ### Liche uses a lot of CPU, GPU, or memory
 
-Liche renders a 3D character continuously. To use less, go through these steps in order.
+Liche draws a 3D character. To use less, go through these steps in order.
 
-1. Under **Settings › Liche › Advanced**, set the performance profile to **Saver**.
+1. Under **Settings › Liche › Advanced**, set the performance profile to **Saver**. It gives the CPU and GPU less to do.
 2. Keep **Rest while covered** on.
-3. Set **Display** to **Dot**. It is a still picture and much lighter.
+3. To save memory, turn **Display** off. Only the Liche on the desktop goes away. Your chats stay.
 
 The Windows version has no performance settings. [Quit](install-windows.md#4-quitting) Liche when you do not use her.
 

@@ -19,7 +19,7 @@ Click **⋯ › 설정** (Settings) at the top right of the card, or open **Sett
 
 | Setting | What it does |
 | --- | --- |
-| UI language | Shows the work window in Korean or English. Liche's ⋯ menu, the Mac app menu, and some messages are in Korean |
+| UI language | Shows the work window and notifications in Korean or English. Liche's ⋯ menu, the Mac app menu, and some messages are in Korean |
 | Notifications | Turns all notifications on or off |
 | Liche's replies, Approval cards | Chooses which news you get |
 | Show the text | Shows the beginning of the answer in the notification. When it is off, you only learn that something came |
@@ -37,15 +37,15 @@ These settings are for the Liche you see on the desktop.
 
 | Setting | What it does |
 | --- | --- |
-| Display | Choose **3D**, **Dot** (a light still picture), or **Off**. When she is off, the work window, the menu bar, and the shortcut still work |
+| Display | When it is on, Liche is on the desktop. When it is off, the work window, the menu bar, and the shortcut still work. If Liche cannot be shown, the reason appears here |
 | Show in the menu bar | A speech bubble in the menu bar shows when she is working, has an unread answer, waits for an approval, or has a problem. Click it to open the work window |
-| Outfit | Choose **Maid outfit** or **Pajamas** for Daily and for Work. **Glasses** are for Work only. 3D only |
+| Outfit | Choose **Maid outfit** or **Pajamas** for Daily and for Work. **Glasses** are for Work only. |
 | Move Liche to the middle of the screen | Brings her to the middle of the screen with the pointer when she is off the screen or behind the menu bar. It is also in the app menu |
 | Reset the camera | Undoes your zoom and turn |
 | Hide while the mouse is over her | Only a faint outline and her two buttons stay under the pointer, and you can see and click the window behind. Hold `⌥` to keep her visible |
 | Hide while a full-screen app or game runs | Hides her while another app fills her monitor and shows her again afterwards. On at first |
 | Always on top | Keeps her above other windows. On at first |
-| Click through | Clicks on Liche and the glass go to the window behind. Only the **⋯**, on a pink tile, still takes clicks, and its menu turns this off too. The dot Liche also shows the **⋯** while this is on. Hold `⌥` to grab her again |
+| Click through | Clicks on Liche and the glass go to the window behind. Only the **⋯**, on a pink tile, still takes clicks, and its menu turns this off too. Hold `⌥` to grab her again |
 | Shortcut | The shortcut that opens the work window, `⌃⇧L` at first. Click the field and press new keys to change it |
 | Glass edge color | The color of the glass card's edge |
 
@@ -64,7 +64,9 @@ Performance is under **Settings › Liche › Advanced**. Choose **Saver**, **Ba
 - **Frames while still:** How often Liche is drawn after nothing has happened for 20 seconds.
 - **Rest while covered:** Drawing stops while you cannot see Liche, for example when a window covers her. Chats and notifications go on.
 
-The 3D Liche uses a lot of memory, and more on a larger screen. To save memory, set **Display** to **Dot** or **Off**.
+While your Mac is in Low Power Mode, Liche is drawn the lightest way, whatever profile you chose: 15 times per second, without blur, and at 1× on a Retina screen. Your own values return when Low Power Mode ends.
+
+The 3D Liche uses a lot of memory. To save memory, turn **Display** off.
 
 ## Start with the computer
 
@@ -86,7 +88,7 @@ When **Start Liche when the computer starts** is on, Liche starts when you log i
 **Advanced**, lower in the list of settings, holds items for several devices and for developers. If you use Liche on one Mac, you do not need to change them.
 
 - **Index:** Shows the state of the search index and adds folders to it.
-- **Devices and Trusted tagged device:** Works with Liche on other devices in your Tailscale network. Computers of the same Tailscale user connect without being added, and tagged devices only when you choose them. See [External connections](privacy.md#external-connections) for what is sent.
+- **Devices and Trusted tagged device:** Holds the switch **Connect to other devices**, which links Liche with Liche on your other computers. It is off at first. Before you turn it on, read [Connecting to other devices](privacy.md#connecting-to-other-devices) to see what it opens.
 - **App connections and Open connections:** Chooses which app opens the files in your folders.
 - **Updates:** On a Mac with Gujo Cloud Apps, chooses whether new versions are installed automatically.
 - **Developer:** Diagnostic and test tools. Keep them off.

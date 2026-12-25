@@ -116,7 +116,7 @@ These features are in the Mac version only:
 - [Liche's guide and bots](guides.md) and [asking your folders](folders.md)
 - Separate Daily and Work conversations, and an outfit for each mode
 - Previews of files the agent made, and replying from a notification
-- The dot Liche and performance settings
+- Performance settings
 - Moving Liche to the middle of the screen, hiding while the mouse is over her, click through, and hiding during full-screen apps
 - Starting Liche when the computer starts
 - Creating a diagnostic file, and opening the history folder from settings

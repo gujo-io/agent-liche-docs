@@ -80,7 +80,7 @@ When the agent asks before using a tool, the work window shows the name of that 
 - She waits until you answer. If you click **Stop** or the connection drops, open requests are cancelled.
 - You approve only in the work window, not in a notification or on the card.
 
-The agent and its mode decide what to ask. Liche starts Claude Code and Codex in a mode that asks you.
+The agent and its mode decide what to ask. Liche starts Claude Code and Codex in a mode that asks you. If the connector refuses to switch to that mode, Liche does not connect and shows the reason. If the connector does not offer that mode, the agent follows its own settings and may not ask you.
 
 ### How Codex asks for approval
 
@@ -114,7 +114,7 @@ The agent works in `~/Liche/daily` for Daily, in `~/Liche/developer` for Work, a
 Choose a new agent under **Settings › Connection › Switch AI**. You cannot switch while an answer is running or an approval request is open. Click **Stop** or wait until it ends.
 
 - The new agent does not know your earlier conversation. The earlier chat stays in the work window.
-- If you changed the agent of a bot, click **New conversation** so that the new agent answers.
+- After you change the agent of a bot, the new agent answers from the next message.
 - When you switch agents or quit Liche, she ends the agent she started and the commands that agent started.
 
 If the connection fails, see [Troubleshooting](troubleshooting.md#when-the-connection-fails).

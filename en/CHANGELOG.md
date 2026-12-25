@@ -4,23 +4,34 @@
 
 This page lists changes in each version of Agent Liche. See [Updating](docs/updates.md) for how to switch to a new version.
 
-## 0.3.1 (macOS)
+## 0.3.2 (macOS)
 
-The app is now called GUJO Agent Liche. Chats, bots, folders, and settings share one work window, and the 3D Liche stays on your desktop. To move from the earlier app, see [Moving from the earlier Agent Liche](docs/updates.md#moving-from-the-earlier-agent-liche).
+The app is now called GUJO Agent Liche. Chats, bots, folders, and settings share one work window, and the 3D Liche stays on your desktop. This list compares it with 0.2.1, the Mac version sold before it. To move from the earlier app, see [Moving from the earlier Agent Liche](docs/updates.md#moving-from-the-earlier-agent-liche).
 
 ### What is new
 
 - **First connection:** On first open, Liche looks for AI agents on this computer, and connects one by herself if exactly one is ready. A button installs the connector for Claude Code or Codex. Node.js must be installed first. See [Connecting an agent](docs/agents.md).
 - **Bringing things over:** Liche can bring over the chat history and settings of the earlier Agent Liche. She only reads the earlier files and never changes them.
 - **Conversations that continue:** After a restart, your agent continues the same conversation. If it cannot, Liche tells you and starts a new one.
+- **Commands that end late:** When a command that kept running after Claude Code finished its answer ends, the result arrives as a new answer. If you quit Liche or replace the app before that, the command ends too.
 - **Bots:** Make a bot that does one job. Say what it should do, and Claude Code or Codex drafts its name, character, and rules. See [Making a bot](docs/guides.md#making-a-bot).
-- **Asking your folders:** Search the text of a registered folder and ask questions about it. Claude Code or Codex answers. You can also put several folders in a group and ask them all at once. See [Asking your folders](docs/folders.md).
+- **Asking your folders:** Search the text of a registered folder and ask questions about it. Claude Code or Codex answers. You can also put several folders in a group and ask them all at once. A group chat reads text and code files only, not PDFs or pictures. See [Asking your folders](docs/folders.md).
 - **Replying from a notification:** Reply to an answer straight from its Mac notification. Approvals happen only in the work window.
 - **File previews:** Click a file that your agent made or changed to preview it.
 - **Less in your way:** Turn **Hide while the mouse is over her**, **Always on top**, and **Click through** on and off in Liche's ⋯ menu.
-- **Easier to move:** Drag Liche or any part of the glass to move her, and drag a corner of the glass to resize the card.
-- **Dot Liche, or none:** Choose the light dot Liche instead of 3D, or turn her off and call her from the menu bar or with the shortcut.
-- **English:** The work window is in Korean and English.
+- **Easier to move:** Drag Liche or any part of the glass to move her, and drag a corner of the glass to resize the card. A soft light under the pointer shows where you can grab.
+- **Choosing her outfit:** Choose the maid outfit or pajamas for each mode. Both modes start with the maid outfit. In the earlier version, Everyday mode wore pajamas.
+- **How a lost connection looks:** When a working connection to your agent is lost, Liche breaks apart into blue light. She comes back together when the connection returns.
+- **New motions:** Liche has new motions for when you carry her, when she waits for your approval, and when a Work answer is done.
+- **Low Power Mode:** While your Mac is in Low Power Mode, Liche is drawn the lightest way.
+- **Turning Liche off:** You can turn Liche off on the desktop and call her only from the menu bar or with the shortcut.
+- **English:** The work window is in Korean and English. Liche's ⋯ menu, the app menu, and some messages are in Korean.
+- **Connecting to Liche on another computer:** This is off at first. It needs Tailscale, which you install separately, and must be on on both computers. Once it is on, other computers of the same Tailscale user can see file names in every folder of this computer, register any folder by themselves, and read and change the text in it, without a question each time. Before you turn it on, read [what it opens](docs/privacy.md#connecting-to-other-devices). We have not yet tested it between two computers over the real Tailscale.
+
+### What works differently
+
+- **Approvals with Claude Code:** Claude Code now starts in a mode that asks before it changes files or runs commands. If the connector does not offer that mode, Claude Code follows its own settings. The earlier version followed your own Claude Code permission setting, so it could work without asking. Your allow rules, `CLAUDE.md`, hooks, skills, and MCP servers are no longer loaded into Liche's chats either. See [Connecting an agent](docs/agents.md#approval-requests).
+- **Link previews:** Link previews open only addresses in Daily and Work answers. The earlier version also opened addresses in the messages you sent. Turn them off under **Settings › Language and notifications**.
 
 ### What is gone
 

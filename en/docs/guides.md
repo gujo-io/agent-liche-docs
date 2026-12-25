@@ -57,7 +57,7 @@ Open **Bot settings** from the bot's chat.
 | **Memory (MEMORY)** | What it should always know |
 | **Skills** | Skills it can use. Put `<name>/SKILL.md` in the skills folder and it appears in the list |
 
-- Changes apply from the next **New conversation**. The same goes for a changed agent.
+- Changed texts apply from the next **New conversation**. A changed agent or model answers from the next message.
 - A **Paused** bot takes no messages. Turn it off to go on.
 - **Archive bot** hides the bot from the list. Its folder and chat are not deleted. Restore it from **Show archived bots**.
 - You cannot archive the built-in bot, Liche.

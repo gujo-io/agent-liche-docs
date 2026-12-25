@@ -17,7 +17,7 @@ Liche does not read build output, caches, repository data, or folders with priva
 
 ## Searching
 
-**Search** finds file names, folder names, and Markdown text. You can also limit it to names.
+**Search** finds file names, folder names, and Markdown text. You can also limit it to names. At first it covers only folders on this computer. Folders on another computer appear only when [Connecting to other devices](privacy.md#connecting-to-other-devices) is on.
 
 ## Folder chat
 

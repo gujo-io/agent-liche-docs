@@ -49,14 +49,14 @@ The Windows version starts directly as a card, without a first setup screen.
 Type in the box at the bottom of the work window and press `Enter` to send.
 
 - **New line:** Press `Shift+Enter`.
-- **Attachments:** Click **Add photos and files**, or drag files into the window. You can also paste pictures and long text. You can attach up to 10 files at a time, 20 MB each.
-- **Stop an answer:** Click **Stop**. "멈췄어요" (stopped) stays at that place.
+- **Attachments:** Click **Add photos and files**, or drag files into the window. You can also paste pictures and long text. You can attach up to 10 files at a time, 20 MB each. Chats with bots take no attachments.
+- **Stop an answer:** Click **Stop**. "멈췄습니다" (stopped) stays at that place.
 - **Say more while she answers:** If your agent supports it, **Add to answer** adds your text to the current answer. Otherwise your text stays as a draft.
 - **New conversation:** The agent forgets the earlier conversation and starts fresh. The earlier chat stays in the window.
 - **Approval requests:** When the agent asks before it edits a file or runs a command, you see the name of that task with **Allow once** and **Reject**. Liche never allows a request from Daily or Work for you. See [Approval requests](agents.md#approval-requests).
 - **Changed files:** Files that the agent made or edited appear under the answer. Click a file to preview it. **Open** and **Show in Finder** are there too.
 
-After you restart the app or your Mac, the agent continues the same conversation. If it cannot, you see "앞 대화를 이어받지 못해 새로 시작했어요." (could not continue, so she started a new one), and the agent does not know the earlier messages.
+After you restart the app or your Mac, the agent continues the same conversation. If it cannot, you see "앞 대화를 이어받지 못해 새로 시작했습니다." (could not continue, so she started a new one), and the agent does not know the earlier messages.
 
 ### Reply waiting times
 
@@ -68,6 +68,7 @@ After you restart the app or your Mac, the agent continues the same conversation
 
 - Each update from the agent starts the count again.
 - If a tool has sent nothing for 15 seconds, you see "No word yet." This also happens when a macOS permission dialog is hidden behind other windows.
+- Claude Code sometimes moves a long command to the background and ends its answer first. When the command ends, the result arrives as a new answer. If you quit Liche or replace the app before that, the command ends too, and Liche tells you so once.
 - The Windows version uses the 2-minute rule even while the agent uses tools.
 
 ## Basic controls
@@ -76,7 +77,7 @@ After you restart the app or your Mac, the agent continues the same conversation
 | --- | --- |
 | Open the work window | Double-click Liche, click the chat icon at the top left of the card, or press the shortcut (`⌃⇧L` at first). You can also open it from the speech bubble in the menu bar |
 | Open the menu | Click **⋯** at the top right of the card, or right-click the card |
-| Move the card | Drag Liche or any part of the glass |
+| Move the card | Drag Liche or any part of the glass. A soft light under the pointer shows where you can grab |
 | Resize the card | Drag a corner of the glass. Right-click while dragging to cancel |
 | Change the view | Scroll over Liche to zoom. Hold `⇧` and drag to turn the camera a little. **⋯ › 카메라 처음으로** (Reset the camera) puts it back |
 | Keep her out of the way | Turn on **⋯ › 마우스를 올리면 숨기기** (Hide while the mouse is over her). Only an outline and her two buttons stay under the pointer, and clicks go to the window behind. Hold `⌥` to keep her visible |
@@ -103,9 +104,10 @@ When a Mac notification says an answer has arrived, choose **답장** (Reply) an
 
 ## Liche cries when she cannot connect
 
-When no agent is connected or the sign-in has expired, Liche cannot answer, and she cries in the card. When there is no agent or a sign-in is needed, **인증 필요 · 눌러서 연결** (Sign-in needed, click to connect) appears at the bottom of the glass. Click it to open the work window, which shows what to do.
+When no agent is connected or a sign-in is needed, Liche cannot answer, and she cries in the card. When there is no agent or a sign-in is needed, **인증 필요 · 눌러서 연결** (Sign-in needed, click to connect) appears at the bottom of the glass. Click it to open the work window, which shows what to do.
 
-- She does not cry during a short interruption. She first tries to reconnect by herself.
+- When a working connection has been lost for about 3 seconds, Liche breaks apart into blue light. If it lasts longer, she cries in that form. When the connection returns, she comes back together.
+- Nothing changes during a very short interruption. She first tries to reconnect by herself.
 - Clicking her does not stop the crying. She stops as soon as the connection is back.
 - Without a connection, you can still read earlier chats, change settings, and bring over your earlier history.
 
