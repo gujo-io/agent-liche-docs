@@ -29,7 +29,7 @@ Click **⋯ › 설정** (Settings) at the top right of the card, or open **Sett
 | Link previews | Shows the title and picture of web addresses in an answer. Liche opens those pages herself. On at first. See [External connections](privacy.md#external-connections) |
 | Browser for links | Chooses the browser that opens links from an answer |
 | Open the history folder | Opens the folder that holds your chats and settings |
-| Reset the character | Deletes the Daily and Work history and attachments and Liche's mood. It asks first. **Deleted history cannot be recovered** |
+| Reset the character | Deletes the Daily and Work history and attachments and Liche's mood. **In 0.3.2 it also deletes the chats of every bot you added** ([to keep them](privacy.md#deleting-data)). It asks first. **Deleted history cannot be recovered** |
 
 ## Liche
 
