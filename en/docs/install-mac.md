@@ -54,8 +54,8 @@ Liche herself does not ask for Screen Recording, Accessibility, or Input Monitor
 | Request | When it appears and how to answer |
 | --- | --- |
 | Notifications from GUJO Agent Liche | When you click **Allow notifications** in the first setup. Change it later in **System Settings › Notifications** |
-| Access to a removable volume | When you open the app from an external drive or register a folder on one. The app waits until you answer |
-| Access to Documents, Desktop, or Downloads | When you [register a folder](folders.md) inside them, or when an agent reads or writes files there. Click **Allow** if Liche may read that folder |
+| Access to a removable volume | macOS may ask when you open the app from an external drive, or when you open or register an external or network drive in the explorer. The app waits until you answer |
+| Access to Documents, Desktop, or Downloads | macOS may ask when you open that folder in the explorer or [register](folders.md) it, or when an agent reads or writes files there. If you register a folder that contains them, such as your home folder, it asks for each one. Click **Allow** if Liche may read that folder |
 | Permissions of the connected agent | Requests from the agent's own program. Check the program and the request, then answer |
 
 These dialogs can be hidden behind other windows, and work stops until you answer. If the work window says **No word yet**, look for a hidden dialog.

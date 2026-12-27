@@ -9,15 +9,19 @@ When you register a folder, Liche finds its file names and Markdown text, and yo
 ## Registering a folder
 
 1. Click **Folders › Add folder** and choose a folder.
-2. If macOS asks whether Liche may access it, click **Allow**.
+2. When you open or register Desktop, Documents, Downloads, or a drive, macOS may ask whether Liche may access it. Click **Allow** if she may read it.
 
-Liche puts a small marker folder named `.liche` inside and adds the line `.liche/` to `.gitignore`, so that git skips the marker. If there is no `.gitignore`, she creates one. The index stays in the app's own data folder. She does not change your other files. To unregister the folder, click **Remove lich** in the explorer. This deletes only the marker and leaves the line in `.gitignore` and your other files.
+If you do not allow it, the list shows "The folder cannot be read." instead. You can change this later in **System Settings › Privacy & Security › Files & Folders**.
+
+Liche puts a small marker folder named `.liche` inside and adds the line `.liche/` to `.gitignore`, so that git skips the marker. If there is no `.gitignore`, she creates one. The index stays in the app's own data folder. She does not change your other files. To unregister the folder, click **Remove Liche marker** in the explorer. This deletes only the marker and leaves the line in `.gitignore` and your other files.
 
 Liche does not read build output, caches, repository data, or folders with private keys and credentials.
 
 ## Searching
 
-**Search** finds file names, folder names, and Markdown text. You can also limit it to names. At first it covers only folders on this computer. Folders on another computer appear only when [Connecting to other devices](privacy.md#connecting-to-other-devices) is on.
+**Search** finds file names, folder names, and Markdown text. You can also limit it to names. It covers only folders on this computer.
+
+Even if you register a large folder such as your home folder, search does not enter the Desktop, Documents, and Downloads folders in your home folder, drives mounted inside the registered folder, or photo libraries. To search inside one of them, register that folder itself instead of the one above it.
 
 ## Folder chat
 

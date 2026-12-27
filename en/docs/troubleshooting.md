@@ -102,9 +102,13 @@ While the earlier app runs, the Daily and Work chats of the new app pause. They 
 
 Your text stays in the message box.
 
-### Liche stopped waiting after 2 minutes without an answer
+### "This is taking longer than usual" appears
 
-The agent sent nothing for 2 minutes. Send the same message again. If this happens often, check the agent.
+The agent has sent nothing for 2 minutes. Liche is still waiting, so you do not need to send the message again. Press **Stop** to give up.
+
+### Liche stopped waiting after 7 minutes without an answer
+
+The agent began to answer and then stopped responding. Send the same message again. If this happens often, check the agent. The Windows version stops after 2 minutes.
 
 ### Liche stopped waiting after 30 minutes without an update
 
@@ -124,7 +128,7 @@ Codex ended its turn. Tell it what to do instead. See [How Codex asks for approv
 
 ### My changes to the guide or a bot's rules have no effect
 
-Changes apply from the next **New conversation**.
+Changes apply from the next **New chat**.
 
 ### A group chat cannot read a PDF or a picture
 

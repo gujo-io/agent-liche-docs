@@ -11,7 +11,7 @@ Click **⋯ › 설정** (Settings) at the top right of the card, or open **Sett
 | Setting | What it does |
 | --- | --- |
 | Connected | Shows the connected agent and its state. If there is a problem, you also see the reason and what to do |
-| Model, Thinking depth | Daily and Work share this setting. The choices depend on the agent. See [Models and thinking depth by agent](agents.md#models-and-thinking-depth-by-agent) |
+| Model, Thinking depth | A choice applies to both Daily and Work. The choices depend on the agent. See [Models and thinking depth by agent](agents.md#models-and-thinking-depth-by-agent) |
 | Liche's guide | The text that says how Liche works and speaks, with **Edit** and **Restore default**. See [Liche's guide](guides.md#liches-guide) |
 | Switch AI | Opens the screen where you choose an agent. See [Changing or disconnecting an agent](agents.md#changing-or-disconnecting-an-agent) |
 
@@ -78,17 +78,17 @@ When **Start Liche when the computer starts** is on, Liche starts when you log i
 | --- | --- |
 | Version | Tell us this line when you contact support |
 | User guide, License agreement (EULA), Third-party notices, Support | Opens the web page or the file in the app |
-| Check for a new version | Opens the product page in the store. The app does not check for or download new versions by itself. See [Updating](updates.md) |
+| Check for a new version | Opens the product page of the store in your browser. See [Updating](updates.md) |
+| New version notice | Checks the store once a day and, when there is a new version, shows a line above Settings in the side menu. On at first. When off, there is no check and no notice. Liche never downloads or installs a new version by herself. See [External connections](privacy.md#external-connections) for what is sent |
 | Make a diagnostics file | Makes a zip file on your desktop for support. It is not sent anywhere. See [Creating a diagnostic file](privacy.md#creating-a-diagnostic-file) |
 | Earlier Agent Liche | Shows whether your earlier chats and settings were brought over, and lets you bring them over again |
 | Clean up before removing… | Use this before you delete Liche or go back to the earlier app. See [Uninstalling](install-mac.md#7-uninstalling) |
 
 ## Advanced
 
-**Advanced**, lower in the list of settings, holds items for several devices and for developers. If you use Liche on one Mac, you do not need to change them.
+**Advanced**, lower in the list of settings, holds items for the guide texts in your folders, search, updates, and developers. You usually do not need to change them.
 
+- **Multiverse:** Shows the instructions, skills, prompts, and sub-agents of every registered folder in one place. Liche does not run any of them.
 - **Index:** Shows the state of the search index and adds folders to it.
-- **Devices and Trusted tagged device:** Holds the switch **Connect to other devices**, which links Liche with Liche on your other computers. It is off at first. Before you turn it on, read [Connecting to other devices](privacy.md#connecting-to-other-devices) to see what it opens.
-- **App connections and Open connections:** Chooses which app opens the files in your folders.
-- **Updates:** On a Mac with Gujo Cloud Apps, chooses whether new versions are installed automatically.
-- **Developer:** Diagnostic and test tools. Keep them off.
+- **Updates:** On a Mac with Gujo Cloud Apps, chooses whether new versions are installed automatically. If Cloud Apps did not change the setting, Liche says so; try again in a moment. Without Cloud Apps it shows **Updated by you** and your version, and you [install new versions yourself](updates.md#updating-on-macos).
+- **Developer:** Diagnostic and test tools. Keep them off. **Emotion state** and **Body status** are only for use with separate programs that do not come with Liche.

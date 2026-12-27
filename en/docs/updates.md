@@ -2,11 +2,11 @@
 
 [Guide home](../README.md) · [한국어](../../docs/updates.md)
 
-Liche does not download or install new versions by herself. Get them from your library in the store or through Gujo Cloud Apps.
+Liche does not download or install new versions by herself. Get them from your library in the store. Gujo Cloud Apps, a separate program, can also update Liche.
 
 ## Checking for a new version
 
-The latest version, the supported computers, and the name, size, and SHA-256 value of each file are on the [store product page](https://app.gujo.io/products/287?lang=en). On the Mac version, **Settings › About › Check for a new version** opens this page. Changes by version are in the [Changelog](../CHANGELOG.md).
+The latest version, the supported computers, and the name, size, and SHA-256 value of each file are on the [store product page](https://app.gujo.io/products/287?lang=en). The Mac version checks once a day for a new version. When there is one, **New version available** and its number appear in the side menu of the work window. Click it to open this page. There is no macOS notification and no sound. Turn this off with **Settings › About › New version notice**. **Settings › About › Check for a new version** opens this page too. Changes by version are in the [Changelog](../CHANGELOG.md).
 
 To see which version you have:
 
@@ -44,8 +44,10 @@ The earlier Mac version is named `Agent Liche.app`. The current one is `GUJO Age
 | --- | --- |
 | Daily and Work history, attachments | Brought over and marked as earlier records. The agent does not remember them |
 | Agent connection, notification settings, card settings | Brought over |
+| Outfit for each mode | She keeps the outfits saved in the earlier app. If none are saved, or you do not bring them over, both modes start with the maid outfit |
+| New version notice | Stays off if you had turned it off in the earlier app. If you do not bring over your earlier settings, it starts on |
 | Guide files you edited | Copied into [Liche's guide](guides.md#liches-guide). The earlier files stay as they are |
-| Different models for each mode | Kept until you choose a model once in the new app. After that, both modes share one setting |
+| Different models or thinking depths for each mode | Each mode keeps its own. When you choose a model or a thinking depth in the new app, that setting becomes the same for both |
 | Fading when the pointer comes near | Continues as **Hide while the mouse is over her** |
 | Color sets, brightness, and text size of the chat window, emotion judgment (JEV) | Gone |
 

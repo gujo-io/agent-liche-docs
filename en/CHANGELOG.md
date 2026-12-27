@@ -20,26 +20,28 @@ The app is now called GUJO Agent Liche. Chats, bots, folders, and settings share
 - **File previews:** Click a file that your agent made or changed to preview it.
 - **Less in your way:** Turn **Hide while the mouse is over her**, **Always on top**, and **Click through** on and off in Liche's ⋯ menu.
 - **Easier to move:** Drag Liche or any part of the glass to move her, and drag a corner of the glass to resize the card. A soft light under the pointer shows where you can grab.
-- **Choosing her outfit:** Choose the maid outfit or pajamas for each mode. Both modes start with the maid outfit. In the earlier version, Everyday mode wore pajamas.
+- **Choosing her outfit:** Choose the maid outfit or pajamas for each mode. On a fresh start both modes wear the maid outfit. In the earlier version, Everyday mode started in pajamas; if you bring over your earlier settings, she keeps the outfits saved there.
 - **How a lost connection looks:** When a working connection to your agent is lost, Liche breaks apart into blue light. She comes back together when the connection returns.
-- **New motions:** Liche has new motions for when you carry her, when she waits for your approval, and when a Work answer is done.
-- **Low Power Mode:** While your Mac is in Low Power Mode, Liche is drawn the lightest way.
+- **Motions at work:** Give Liche a task in Work mode and she nods, takes out her laptop, and follows along. When the work is done, she turns the screen to you, bows, and puts the laptop away. If it fails, she closes the laptop and bows deeply. In the earlier version she typed on it.
+- **Moving and clicking her:** She has new motions for when you carry her and when she waits for your approval. If you move her while she sleeps, she sleeps on. She starts at a click; keep clicking and she pushes your hand away, then gets angry and sulks.
+- **Standing:** Each time she starts, she stands in one of three poses. She breathes and moves a little, and her hair and tail move more softly.
+- **Low Power Mode:** While your Mac is in Low Power Mode, Liche is drawn the lightest way. She is drawn smoothly while you drag her.
 - **Turning Liche off:** You can turn Liche off on the desktop and call her only from the menu bar or with the shortcut.
 - **English:** The work window is in Korean and English. Liche's ⋯ menu, the app menu, and some messages are in Korean.
-- **Connecting to Liche on another computer:** This is off at first. It needs Tailscale, which you install separately, and must be on on both computers. Once it is on, other computers of the same Tailscale user can see file names in every folder of this computer, register any folder by themselves, and read and change the text in it, without a question each time. Before you turn it on, read [what it opens](docs/privacy.md#connecting-to-other-devices). We have not yet tested it between two computers over the real Tailscale.
 
 ### What works differently
 
+- **Late answers:** Liche no longer gives up on a late answer after 2 minutes. She tells you it is taking longer and keeps waiting. If the agent has stopped or does not respond, she starts it again, and hands over a message it had not begun to answer one more time ([reply waiting times](docs/first-run.md#reply-waiting-times)).
 - **Approvals with Claude Code:** Claude Code now starts in a mode that asks before it changes files or runs commands. If the connector does not offer that mode, Claude Code follows its own settings. The earlier version followed your own Claude Code permission setting, so it could work without asking. Your allow rules, `CLAUDE.md`, hooks, skills, and MCP servers are no longer loaded into Liche's chats either. See [Connecting an agent](docs/agents.md#approval-requests).
 - **Link previews:** Link previews open only addresses in Daily and Work answers. The earlier version also opened addresses in the messages you sent. Turn them off under **Settings › Language and notifications**.
+- **New version notice:** Liche still checks once a day for a new version. Opening About no longer makes a check. When there is a new version, a line appears in the side menu of the work window. Turn this off with **Settings › About › New version notice**. If you had turned it off in the earlier version, it stays off when you bring over your earlier settings. See [External connections](docs/privacy.md#external-connections) for what is sent.
 
 ### What is gone
 
 - The handwritten speech bubbles beside Liche, the separate chat window, and the Liche settings window
 - The color sets, brightness, and text size of the chat window. The work window follows the light or dark appearance of your system.
-- A separate model and thinking depth for each mode. Daily and Work share one setting.
+- A separate model and thinking depth for each mode. A choice now applies to both Daily and Work. If the values brought over from the earlier version differ, each mode keeps its own until you choose that setting.
 - The optional [emotion judgment (JEV)](docs/jev.md). Her expressions follow what happens in the chat.
-- The automatic notice of a new version. **Settings › About › Check for a new version** opens the product page in the store.
 
 ### Known issues
 

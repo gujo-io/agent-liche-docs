@@ -50,26 +50,28 @@ Type in the box at the bottom of the work window and press `Enter` to send.
 
 - **New line:** Press `Shift+Enter`.
 - **Attachments:** Click **Add photos and files**, or drag files into the window. You can also paste pictures and long text. You can attach up to 10 files at a time, 20 MB each. Chats with bots take no attachments.
-- **Stop an answer:** Click **Stop**. "멈췄습니다" (stopped) stays at that place.
+- **Stop an answer:** Click **Stop**. "Stopped" stays at that place.
 - **Say more while she answers:** If your agent supports it, **Add to answer** adds your text to the current answer. Otherwise your text stays as a draft.
-- **New conversation:** The agent forgets the earlier conversation and starts fresh. The earlier chat stays in the window.
+- **New chat:** The agent forgets the earlier conversation and starts fresh. The earlier chat stays in the window.
 - **Approval requests:** When the agent asks before it edits a file or runs a command, you see the name of that task with **Allow once** and **Reject**. Liche never allows a request from Daily or Work for you. See [Approval requests](agents.md#approval-requests).
 - **Changed files:** Files that the agent made or edited appear under the answer. Click a file to preview it. **Open** and **Show in Finder** are there too.
 
-After you restart the app or your Mac, the agent continues the same conversation. If it cannot, you see "앞 대화를 이어받지 못해 새로 시작했습니다." (could not continue, so she started a new one), and the agent does not know the earlier messages.
+After you restart the app or your Mac, the agent continues the same conversation. If it cannot, you see "The earlier chat could not be resumed, so a new one started.", and the agent does not know the earlier messages.
 
 ### Reply waiting times
 
 | Situation | How long Liche waits | What the work window shows |
 | --- | --- | --- |
-| The agent is thinking or writing | **2 minutes** after its last update | A notice that there was no answer for more than 2 minutes, and she stops waiting |
+| The agent is thinking or writing | After **2 minutes** without an update, she tells you it is taking longer and keeps waiting: up to **7 minutes** if the agent does not respond at all, up to **30 minutes** if it responds but sends no answer | "This is taking longer than usual. The answer shows here as soon as it comes; there is no need to send it again." |
 | The agent is using a tool, such as reading or editing files or running a command | **30 minutes** after its last update | The elapsed time, such as "Working · 3m 12s", and the tools in use. After 30 minutes without an update, she stops and tells you |
 | An approval request waits for you | No limit | The request stays |
 
 - Each update from the agent starts the count again.
+- You can press **Stop** at any time while you wait.
+- If the agent has quit or never responds, Liche starts it again. A message the agent had not begun to answer goes to the new agent one more time. An answer that had already begun ends there, and Liche tells you.
 - If a tool has sent nothing for 15 seconds, you see "No word yet." This also happens when a macOS permission dialog is hidden behind other windows.
 - Claude Code sometimes moves a long command to the background and ends its answer first. When the command ends, the result arrives as a new answer. If you quit Liche or replace the app before that, the command ends too, and Liche tells you so once.
-- The Windows version uses the 2-minute rule even while the agent uses tools.
+- The Windows version stops waiting after 2 minutes without an update, even while the agent uses tools.
 
 ## Basic controls
 
@@ -93,10 +95,10 @@ The **⋯** menu and the Mac app menu are in Korean, even when the work window i
 
 Liche keeps two conversations. Switch between **Daily** and **Work** in the work window.
 
-- **Daily:** For small talk. She wears the maid outfit at first.
-- **Work:** For giving her tasks. She wears glasses, and the maid outfit at first, and types on a laptop while the agent works.
+- **Daily:** For small talk. She wears the maid outfit at first, or the outfit saved in your earlier settings if you brought them over.
+- **Work:** For giving her tasks. She wears glasses, and the maid outfit at first, and follows along on her laptop while the agent works. When the work is done, she turns the screen to you and bows. If it fails, she closes the laptop and bows deeply. The laptop shows only a sign that the work is done; the result is in the work window.
 
-The two conversations have separate histories, and the agent remembers them separately. They share one model and one thinking depth. Switching modes does not stop work in the other mode. When an answer or an approval request arrives in the mode you are not looking at, that mode shows a mark and you get a notification. Choose the outfit for each mode in [Settings](settings.md#liche).
+The two conversations have separate histories, and the agent remembers them separately. When you choose a model or thinking depth, it applies to both. Switching modes does not stop work in the other mode. When an answer or an approval request arrives in the mode you are not looking at, that mode shows a mark and you get a notification. Choose the outfit for each mode in [Settings](settings.md#liche).
 
 ### Replying from a notification
 

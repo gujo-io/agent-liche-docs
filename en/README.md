@@ -4,7 +4,7 @@
 
 Agent Liche is an AI assistant who lives on your desktop. Liche is a 3D character made with Unreal Engine who stands inside a translucent glass card. You talk with her in the work window. To open it, double-click Liche or click the chat icon at the top left of the card.
 
-Liche's replies come from the AI agent you connect yourself. She exchanges messages with agents such as Claude Code, Codex, OpenClaw, and Hermes, and her expression follows what happens in the chat. In Work mode, she types on a laptop while the agent works. When the agent asks before it edits files or runs commands, you allow or reject it in the work window.
+Liche's replies come from the AI agent you connect yourself. She exchanges messages with agents such as Claude Code, Codex, OpenClaw, and Hermes, and her expression follows what happens in the chat. In Work mode, she follows along on her laptop while the agent works. When the agent asks before it edits files or runs commands, you allow or reject it in the work window.
 
 This guide is for buyers of [Agent Liche](https://app.gujo.io/products/287?lang=en) (product 287) from the Gujo store. The seller is Ranode.
 

@@ -94,7 +94,7 @@ Liche starts Claude Code in a mode that asks before it edits files or runs comma
 
 ## Models and thinking depth by agent
 
-Choose **Model** and **Thinking depth** under **Settings › Connection**. Daily and Work share this setting, and each bot can have its own. Liche shows what the agent offers and never changes the agent's settings files.
+Choose **Model** and **Thinking depth** under **Settings › Connection**. A choice applies to both Daily and Work. If the values brought over from the earlier version differ, you see the one for Daily, and Work keeps its own until you choose that setting. Each bot can have its own. Liche shows what the agent offers and never changes the agent's settings files.
 
 | Agent | Model | Thinking depth |
 | --- | --- | --- |

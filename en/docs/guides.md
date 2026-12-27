@@ -10,7 +10,7 @@
 
 1. Under **Settings › Connection › Liche's guide**, click **Edit**.
 2. Change the text and click **Save**.
-3. Click **New conversation** in the chat. Your changes apply from the next new conversation.
+3. Click **New chat** in the chat. Your changes apply from the next new chat.
 
 At first, the guide holds a default text about how Liche speaks and what she does in Daily and Work. **Restore default** brings that text back and keeps yours in a backup file. Updates never change a text you edited.
 
@@ -57,7 +57,7 @@ Open **Bot settings** from the bot's chat.
 | **Memory (MEMORY)** | What it should always know |
 | **Skills** | Skills it can use. Put `<name>/SKILL.md` in the skills folder and it appears in the list |
 
-- Changed texts apply from the next **New conversation**. A changed agent or model answers from the next message.
+- Changed texts apply from the next **New chat**. A changed agent or model answers from the next message.
 - A **Paused** bot takes no messages. Turn it off to go on.
 - **Archive bot** hides the bot from the list. Its folder and chat are not deleted. Restore it from **Show archived bots**.
 - You cannot archive the built-in bot, Liche.
@@ -83,5 +83,5 @@ Open **Bot settings** from the bot's chat.
 ## Things to know
 
 - How well an agent follows these texts depends on the agent and the model.
-- The texts go to the agent with the first message of a new conversation. Do not put passwords or API keys in them.
+- The texts go to the agent with the first message of a new chat. Do not put passwords or API keys in them.
 - The `~/Liche` folder stays when you delete the app. Check it for files you need before you delete it. See [Uninstalling](install-mac.md#7-uninstalling).
