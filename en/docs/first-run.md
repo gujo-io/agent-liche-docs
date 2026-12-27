@@ -18,7 +18,7 @@ Liche's replies come from the AI agent you connect. She looks for agents on this
 | --- | --- |
 | **Use this computer's AI** | Several agents are ready. Select one and click **Connect**. Your existing sign-in is used |
 | **Install and connect** | Install the connector for Claude Code or Codex with a button and connect at once. No administrator password is needed. If Node.js is missing, install it with **Get Node.js**, then click **Look again** |
-| **Sign in** | Only the sign-in is left. For Codex, click **Sign in with ChatGPT** and a browser opens. For other agents, copy the command you see and run it in Terminal |
+| **Sign in** | Only the sign-in is left. Copy the command you see, run it in Terminal, and click **Reconnect** after you sign in |
 
 - To use OpenClaw, Hermes, or another agent, click **Use another AI**. For an agent that is not ready, Liche shows what to do first, one step at a time, with the command. After you run it, click **Look again**. [Connecting an agent](agents.md) describes each agent.
 - If the connection fails, Liche shows the reason and what to do. See [When the connection fails](troubleshooting.md#when-the-connection-fails).
@@ -49,9 +49,9 @@ The Windows version starts directly as a card, without a first setup screen.
 Type in the box at the bottom of the work window and press `Enter` to send.
 
 - **New line:** Press `Shift+Enter`.
-- **Attachments:** Click **Add photos and files**, or drag files into the window. You can also paste pictures and long text. You can attach up to 10 files at a time, 20 MB each. Chats with bots take no attachments. **With OpenClaw, 0.3.2 cannot attach or paste picture files (PNG, JPG, GIF, WebP).** Other files work. When you attach a file from Desktop, Documents, or Downloads, macOS asks once per folder whether Liche may access it. Click **Allow**, or the file cannot be attached ([more](troubleshooting.md#a-file-cannot-be-attached)).
+- **Attachments:** Click **Add photos and files**, or drag files into the window. You can also paste pictures and long text. You can attach up to 10 files at a time, 20 MB each. Chats with bots take no attachments.
 - **Stop an answer:** Click **Stop**. "Stopped" stays at that place.
-- **Say more while she answers:** In 0.3.2 you cannot send another message while Claude Code, Codex, OpenClaw, or Hermes answers. Your text stays in the box as a draft. Send it when the answer has ended.
+- **Say more while she answers:** You cannot send another message while Claude Code, Codex, OpenClaw, or Hermes answers. Your text stays in the box as a draft. Send it when the answer has ended.
 - **New chat:** The agent forgets the earlier conversation and starts fresh. The earlier chat stays in the window.
 - **Approval requests:** When the agent asks before it edits a file or runs a command, you see the name of that task with **Allow once** and **Reject**. Liche never allows a request from Daily or Work for you. See [Approval requests](agents.md#approval-requests).
 - **Changed files:** Files that the agent made or edited appear under the answer. Click a file to preview it. **Open** and **Show in Finder** are there too.

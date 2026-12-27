@@ -8,7 +8,7 @@ Liche does not write the answers herself. **The AI agent you connect writes them
 
 ## Read this first
 
-- **Accounts and fees are separate.** You arrange the agent's account, subscription, or API key with its service. Liche never asks for or stores sign-in details or keys. If an environment variable that Liche inherits holds a key, the agent she starts for Daily, Work, and bot chats inherits it too. Folder chats do not receive it.
+- **Accounts and fees are separate.** You arrange the agent's account, subscription, or API key with its service. Liche never asks for or stores sign-in details or keys. If an environment variable that Liche inherits holds a key, the agent she starts for Daily, Work, and bot chats inherits it too. Folder chats do not receive it. macOS starts Liche, so values set only in `~/.zshrc` or in Terminal do not reach her.
 - **Liche connects through ACP.** ACP (Agent Client Protocol) is an open way to talk with agents. Claude Code and Codex connect through a connector (`claude-agent-acp` and `codex-acp`).
 - **Your conversation goes to the agent.** The agent may send it to its AI service to write an answer. See [Privacy and data](privacy.md).
 - **You connect one agent at a time.** Daily, Work, and new bots all use this connection. You can also choose another agent for a single bot.
@@ -42,8 +42,8 @@ Connect an agent on the screen that appears when you first open Liche. To change
 1. If you do not have Node.js, click **Get Node.js**, install [Node.js](https://nodejs.org/en/download), and click **Look again**. Liche tells you if your version is too old.
 2. Choose the agent under **Install and connect**. Liche runs the single `npm` command you see and installs the connector in your user folder (`~/.local`). No administrator password is needed.
 3. If you need to sign in, Liche guides you next.
-   - **Codex:** Click **Sign in with ChatGPT** and sign in with your browser.
-   - **Claude Code:** Copy the command you see and run it in Terminal. Sign in when the browser opens.
+   - Copy the command you see and run it in Terminal. Sign in when the browser opens. The command is `codex login` for Codex and `claude auth login` for Claude Code. If that program is not installed on its own, you see a command that uses the one inside the connector.
+   - After you sign in, click **Reconnect**.
 
 If you already use Claude Code or Codex in Terminal, Liche uses that sign-in. She does not read or change the sign-in files. To install the programs yourself, see the official instructions: [Claude Code](https://code.claude.com/docs/en/setup), [claude-agent-acp](https://github.com/agentclientprotocol/claude-agent-acp), and [codex-acp](https://github.com/agentclientprotocol/codex-acp#installation).
 

@@ -57,7 +57,7 @@ Open **Bot settings** from the bot's chat.
 | **Memory (MEMORY)** | What it should always know |
 | **Skills** | Skills it can use. Put `<name>/SKILL.md` in the skills folder and it appears in the list |
 
-- In **Connection (optional)**, type one of `claude`, `codex`, `openclaw`, or `hermes`, **in small letters**. If you type anything else in 0.3.2, such as `Codex` or `Claude Code`, or if that agent is not ready on this computer, the bot answers with Liche's connection and does not say so. The top of the chat still shows the name you typed.
+- In **Connection (optional)**, choose the agent that answers for this bot. With **Inherit default** it answers with Liche's connection. If the agent you chose cannot be used, the bot does not answer and says why. No other agent answers in its place. If the name you typed in 0.3.2 is another agent than your main connection, the bot's chat shows a button such as **Answer with Codex**. Click it and that agent answers, or click **Choose another AI** to open the settings. A name Liche does not know is marked **cannot be used**. Choose one from the list and save.
 - Changed texts apply from the next **New chat**. A changed agent or model answers from the next message.
 - A **Paused** bot takes no messages. Turn it off to go on.
 - **Archive bot** hides the bot from the list. Its folder and chat are not deleted. Restore it from **Show archived bots**.

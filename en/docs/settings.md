@@ -20,8 +20,8 @@ Click **⋯ › 설정** (Settings) at the top right of the card, or open **Sett
 | Setting | What it does |
 | --- | --- |
 | UI language | Shows the work window and notifications in Korean or English. Liche's ⋯ menu, the Mac app menu, and some messages are in Korean |
-| Show notifications | Turns only the notifications about your registered folders on or off, such as a folder that was moved or can no longer be read. Notifications of answers and approval requests do not change |
-| Notifications | Turns the notifications of answers and approval requests on or off. Those about folders do not change. To turn everything off, turn off both **Show notifications** and **Notifications** |
+| Folder conflict notifications | Turns only the notifications about your registered folders on or off, such as a folder that was moved or can no longer be read. Notifications of answers and approval requests do not change |
+| Notifications | Turns the notifications of answers and approval requests on or off. Those about folders do not change. To turn everything off, turn off both **Folder conflict notifications** and **Notifications** |
 | Liche's replies, Approval cards | Chooses which news you get |
 | Show the text | Shows the beginning of the answer in the notification. When it is off, you only learn that something came |
 | Sound | Plays a sound with a notification |
@@ -30,7 +30,7 @@ Click **⋯ › 설정** (Settings) at the top right of the card, or open **Sett
 | Link previews | Shows the title and picture of web addresses in an answer. Liche opens those pages herself. On at first. See [External connections](privacy.md#external-connections) |
 | Browser for links | Chooses the browser that opens links from an answer |
 | Open the history folder | Opens the folder that holds your chats and settings |
-| Reset the character | Deletes the Daily and Work history and attachments and Liche's mood. **In 0.3.2 it also deletes the chats of every bot you added** ([to keep them](privacy.md#deleting-data)). It asks first. **Deleted history cannot be recovered** |
+| Reset the character | Deletes the Daily and Work history and attachments and Liche's mood. The chats of your bots and folder chats stay. It asks first. **Deleted history cannot be recovered** |
 
 ## Liche
 
@@ -47,7 +47,7 @@ These settings are for the Liche you see on the desktop.
 | Hide while a full-screen app or game runs | Hides her while another app fills her monitor and shows her again afterwards. On at first |
 | Always on top | Keeps her above other windows. On at first |
 | Click through | Clicks on Liche and the glass go to the window behind. Only the **⋯**, on a pink tile, still takes clicks, and its menu turns this off too. Hold `⌥` to grab her again |
-| Shortcut | The shortcut that opens the work window, `⌃⇧L` at first. Click the field and press new keys to change it |
+| Shortcut | The shortcut that opens the work window, `⌃⇧L` at first. Click the field and press new keys to change it. ⌘ with a single key, such as `⌘C`, cannot be used, because it would take that shortcut from other apps. Add ⇧, ⌥, or ⌃ |
 | Glass edge color | The color of the glass card's edge |
 
 **Hide while the mouse is over her**, **Always on top**, and **Click through** are also in the card's **⋯** menu. To move or resize the card, drag it. See [Basic controls](first-run.md#basic-controls).
