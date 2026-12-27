@@ -31,6 +31,7 @@ Click **Folder chat › New chat**, choose a folder, and send your question. Cla
 
 - A chat is **Read only** at first. Liche only reads and searches the folder.
 - To let her edit files, open **Answering AI, instructions, file access** when you start the chat and switch from **Read only** to **File access**. She then reads and edits text and code inside that folder only, and saves without asking each time.
+- In 0.3.2 one answer may take **10 minutes in all**. After that you see "The answer took too long and was stopped.", even if the agent is still working, and only what it has written so far stays. Split long tasks into smaller questions. The same holds for group chats.
 - A folder chat is deleted 90 days after its last message. Daily, Work, and bot chats are kept.
 - The folder's text can go to the agent's AI service. Do not register a folder whose contents must not leave your computer.
 

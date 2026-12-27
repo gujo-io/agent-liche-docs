@@ -106,7 +106,7 @@ While the earlier app runs, the Daily and Work chats of the new app pause. They 
 ### I cannot send a message
 
 - If no agent is connected or a sign-in is needed, the steps appear above the message box.
-- If an answer is running, wait until it ends or click **Stop**. If your agent supports it, you can use **Add to answer**.
+- If an answer is running, wait until it ends or click **Stop**.
 - If an approval request is open, answer it first.
 
 Your text stays in the message box.

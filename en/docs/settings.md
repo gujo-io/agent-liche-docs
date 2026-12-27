@@ -20,7 +20,8 @@ Click **⋯ › 설정** (Settings) at the top right of the card, or open **Sett
 | Setting | What it does |
 | --- | --- |
 | UI language | Shows the work window and notifications in Korean or English. Liche's ⋯ menu, the Mac app menu, and some messages are in Korean |
-| Notifications | Turns all notifications on or off |
+| Show notifications | Turns only the notifications about your registered folders on or off, such as a folder that was moved or can no longer be read. Notifications of answers and approval requests do not change |
+| Notifications | Turns the notifications of answers and approval requests on or off. Those about folders do not change. To turn everything off, turn off both **Show notifications** and **Notifications** |
 | Liche's replies, Approval cards | Chooses which news you get |
 | Show the text | Shows the beginning of the answer in the notification. When it is off, you only learn that something came |
 | Sound | Plays a sound with a notification |
