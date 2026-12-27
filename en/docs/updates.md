@@ -2,7 +2,7 @@
 
 [Guide home](../README.md) · [한국어](../../docs/updates.md)
 
-Liche does not download or install new versions by herself. The Mac version checks once a day and tells you when there is one. Download it from your library in the store and replace the app yourself. GUJO Cloud Apps does not install or update the Liche you bought in the store.
+Liche does not download or install new versions by herself. The Mac version checks once a day and tells you when there is one. Download it from the product page in the store and replace the app yourself. On a Mac, GUJO Cloud Apps does not install or update the Liche you bought in the store. The button **Install via Cloud Apps** in your library does not install her either.
 
 ## Checking for a new version
 
@@ -23,7 +23,7 @@ The exact conditions follow the [store product page](https://app.gujo.io/product
 
 ## Updating on macOS
 
-1. Download the new macOS zip file from your library in the store and extract it.
+1. Sign in to the store and open the [product page](https://app.gujo.io/products/287?lang=en). Click the button **Download for macOS** and extract the new zip file. If you do not see that button, choose the file under **Other OS**. Your library in the store has no file for Liche. There, **Product detail** opens the same page.
 2. If an answer or a background command of your agent is running, wait until it ends. Then quit Liche with **⋯ › 리체 끝내기** (Quit Liche).
 3. Replace `GUJO Agent Liche.app` in Applications with the new app. If Finder asks, click **Replace**.
 4. Open the new app.

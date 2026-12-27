@@ -17,7 +17,7 @@ This page covers the Windows file 0.1.0 (`Liche-0.1.0-windows-x64.zip`). Feature
 
 ## 1. Downloading
 
-Sign in to the Gujo store and download the Windows zip for Agent Liche from your library.
+Sign in to the Gujo store and download the Windows zip for Agent Liche from the [product page](https://app.gujo.io/products/287?lang=en). Your library in the store has no file for Liche. There, **Product detail** opens the same page.
 
 ### Checking your download (optional)
 

@@ -12,7 +12,7 @@
 
 ## 1. 내려받기
 
-Gujo 스토어에 로그인한 뒤 라이브러리에서 macOS용 zip 파일을 내려받습니다. Finder에서 더블클릭해 풀면 **`GUJO Agent Liche.app`**이 생깁니다. 같은 상품 구매에 Windows와 macOS 파일이 모두 포함됩니다.
+Gujo 스토어에 로그인한 뒤 [상품 페이지](https://app.gujo.io/products/287?lang=ko)에서 macOS용 zip 파일을 내려받습니다. 스토어의 라이브러리에는 리체 파일이 없습니다. 거기서는 **상품 상세**를 누르면 같은 페이지가 열립니다. 받은 zip 파일을 Finder에서 더블클릭해 풀면 **`GUJO Agent Liche.app`**이 생깁니다. 같은 상품 구매에 Windows와 macOS 파일이 모두 포함됩니다.
 
 ### 받은 파일 확인하기 (선택)
 

@@ -14,7 +14,7 @@ If you use the earlier `Agent Liche.app`, first read [Moving from the earlier Ag
 
 ## 1. Downloading
 
-Sign in to the Gujo store and download the macOS zip file from your library. Double-click it in Finder to get **`GUJO Agent Liche.app`**. One purchase includes both the Windows and macOS files.
+Sign in to the Gujo store and download the macOS zip file from the [product page](https://app.gujo.io/products/287?lang=en). Your library in the store has no file for Liche. There, **Product detail** opens the same page. Double-click the zip file in Finder to get **`GUJO Agent Liche.app`**. One purchase includes both the Windows and macOS files.
 
 ### Checking your download (optional)
 
