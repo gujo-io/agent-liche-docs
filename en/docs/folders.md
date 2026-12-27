@@ -13,6 +13,8 @@ When you register a folder, Liche finds its file names and Markdown text, and yo
 
 If you do not allow it, the list shows "The folder cannot be read." instead. You can change this later in **System Settings › Privacy & Security › Files & Folders**.
 
+When you register your first folder or search for the first time, macOS may ask whether Liche may access Apple Music and your media library. She does not need it, so click **Don't Allow**. Search finds nothing until you answer. See [macOS asks for access to Apple Music](troubleshooting.md#macos-asks-for-access-to-apple-music).
+
 Liche puts a small marker folder named `.liche` inside and adds the line `.liche/` to `.gitignore`, so that git skips the marker. If there is no `.gitignore`, she creates one. The index stays in the app's own data folder. She does not change your other files. To unregister the folder, click **Remove Liche marker** in the explorer. This deletes only the marker and leaves the line in `.gitignore` and your other files.
 
 Liche does not read build output, caches, repository data, or folders with private keys and credentials.
