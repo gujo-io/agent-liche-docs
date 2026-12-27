@@ -86,4 +86,4 @@ When **Show the text** is on, Mac notifications show the beginning of an answer.
 | The key of the earlier emotion judgment (JEV) | Delete the [keychain item](install-mac.md#what-the-earlier-agent-liche-leaves) |
 | Data held by the agent | Follow that service's instructions and privacy policy |
 
-**In 0.3.2, Reset the character also deletes the chats of every bot you added, with their attachments and drafts.** The question it asks does not say so, and the deleted chats cannot be recovered. If you want to keep your bots' chats, do not use the reset in 0.3.2. The bots themselves, their files, and folder chats stay.
+**In 0.3.2, Reset the character also deletes the chats of every bot you added, with what you were writing to them.** The question it asks does not say so, and the deleted chats cannot be recovered. If you want to keep your bots' chats, do not use the reset in 0.3.2. The bots themselves, their files, and folder chats stay.
