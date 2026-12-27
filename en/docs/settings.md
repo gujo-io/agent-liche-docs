@@ -90,5 +90,5 @@ When **Start Liche when the computer starts** is on, Liche starts when you log i
 
 - **Multiverse:** Shows the instructions, skills, prompts, and sub-agents of every registered folder in one place. Liche does not run any of them.
 - **Index:** Shows the state of the search index and adds folders to it.
-- **Updates:** On a Mac with Gujo Cloud Apps, chooses whether new versions are installed automatically. If Cloud Apps did not change the setting, Liche says so; try again in a moment. Without Cloud Apps it shows **Updated by you** and your version, and you [install new versions yourself](updates.md#updating-on-macos).
+- **Updates:** Shows **Updated by you** and your version. You [install new versions yourself](updates.md#updating-on-macos). On a Mac with GUJO Cloud Apps, buttons for automatic management appear instead, but they do not update the Liche you bought in the store. Leave automatic management off.
 - **Developer:** Diagnostic and test tools. Keep them off. **Emotion state** and **Body status** are only for use with separate programs that do not come with Liche.
