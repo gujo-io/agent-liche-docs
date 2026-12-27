@@ -8,7 +8,7 @@ Liche does not write the answers herself. **The AI agent you connect writes them
 
 ## Read this first
 
-- **Accounts and fees are separate.** You arrange the agent's account, subscription, or API key with its service. Liche never receives or stores sign-in details or keys.
+- **Accounts and fees are separate.** You arrange the agent's account, subscription, or API key with its service. Liche never asks for or stores sign-in details or keys. If an environment variable that Liche inherits holds a key, the agent she starts for Daily, Work, and bot chats inherits it too. Folder chats do not receive it.
 - **Liche connects through ACP.** ACP (Agent Client Protocol) is an open way to talk with agents. Claude Code and Codex connect through a connector (`claude-agent-acp` and `codex-acp`).
 - **Your conversation goes to the agent.** The agent may send it to its AI service to write an answer. See [Privacy and data](privacy.md).
 - **You connect one agent at a time.** Daily, Work, and new bots all use this connection. You can also choose another agent for a single bot.
