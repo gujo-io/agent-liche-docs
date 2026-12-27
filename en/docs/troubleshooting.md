@@ -89,7 +89,7 @@ When you register your first folder or search for the first time, macOS may ask 
 
 - Until you answer, search finds nothing, not even files in the folder you registered. The dialog can be hidden behind other windows, so look for it first if a search comes back empty.
 - After you answer, macOS does not ask again, and search works.
-- If you click **Don't Allow**, you cannot register a folder that contains the Music app's own folder, such as **Music** or your home folder. You can still register other folders inside them.
+- If you click **Don't Allow**, you cannot register the **Music** folder, because it contains the Music app's own folder. You can still register other folders inside it. Your home folder itself cannot be registered, whatever you answer.
 - To change your answer, open **System Settings › Privacy & Security › Media & Apple Music**.
 
 ### "The earlier Agent Liche is running" appears

@@ -8,7 +8,7 @@ When you register a folder, Liche finds its file names and Markdown text, and yo
 
 ## Registering a folder
 
-1. Click **Folders › Add folder** and choose a folder.
+1. Click **Folders › Add folder** and choose a folder. You cannot register your home folder itself, so choose a folder inside it.
 2. When you open or register Desktop, Documents, Downloads, or a drive, macOS may ask whether Liche may access it. Click **Allow** if she may read it.
 
 If you do not allow it, the list shows "The folder cannot be read." instead. You can change this later in **System Settings › Privacy & Security › Files & Folders**.
@@ -23,7 +23,7 @@ Liche does not read build output, caches, repository data, or folders with priva
 
 **Search** finds file names, folder names, and Markdown text. You can also limit it to names. It covers only folders on this computer.
 
-Even if you register a large folder such as your home folder, search does not enter the Desktop, Documents, and Downloads folders in your home folder, drives mounted inside the registered folder, or photo libraries. To search inside one of them, register that folder itself instead of the one above it.
+Search does not enter drives mounted inside a registered folder, or photo libraries. To search inside one of them, register that folder itself.
 
 ## Folder chat
 
