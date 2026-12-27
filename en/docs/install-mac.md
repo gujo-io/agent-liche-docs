@@ -55,7 +55,7 @@ Liche herself does not ask for Screen Recording, Accessibility, or Input Monitor
 | --- | --- |
 | Notifications from GUJO Agent Liche | When you click **Allow notifications** in the first setup. Change it later in **System Settings › Notifications** |
 | Access to a removable volume | macOS may ask when you open the app from an external drive, or when you open or register an external or network drive in the explorer. The app waits until you answer |
-| Access to Documents, Desktop, or Downloads | macOS may ask when you open that folder in the explorer or [register](folders.md) it, or when an agent reads or writes files there. Click **Allow** if Liche may read that folder |
+| Access to Documents, Desktop, or Downloads | macOS may ask when you open that folder in the explorer or [register](folders.md) it, when you attach a file from it, or when an agent reads or writes files there. Click **Allow** if Liche may read that folder |
 | Access to Apple Music and your media library | macOS may ask when you register your first folder or search for the first time. Liche does not need it. Click **Don't Allow**. [More](troubleshooting.md#macos-asks-for-access-to-apple-music) |
 | Permissions of the connected agent | Requests from the agent's own program. Check the program and the request, then answer |
 

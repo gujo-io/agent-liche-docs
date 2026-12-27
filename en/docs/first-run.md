@@ -49,7 +49,7 @@ The Windows version starts directly as a card, without a first setup screen.
 Type in the box at the bottom of the work window and press `Enter` to send.
 
 - **New line:** Press `Shift+Enter`.
-- **Attachments:** Click **Add photos and files**, or drag files into the window. You can also paste pictures and long text. You can attach up to 10 files at a time, 20 MB each. Chats with bots take no attachments.
+- **Attachments:** Click **Add photos and files**, or drag files into the window. You can also paste pictures and long text. You can attach up to 10 files at a time, 20 MB each. Chats with bots take no attachments. When you attach a file from Desktop, Documents, or Downloads, macOS asks once per folder whether Liche may access it. Click **Allow**, or the file cannot be attached ([more](troubleshooting.md#a-file-cannot-be-attached)).
 - **Stop an answer:** Click **Stop**. "Stopped" stays at that place.
 - **Say more while she answers:** If your agent supports it, **Add to answer** adds your text to the current answer. Otherwise your text stays as a draft.
 - **New chat:** The agent forgets the earlier conversation and starts fresh. The earlier chat stays in the window.
