@@ -47,6 +47,15 @@
 
 이미 터미널에서 Claude Code나 Codex를 쓰고 있다면 그 로그인을 그대로 씁니다. 리체는 로그인 파일을 읽거나 바꾸지 않습니다. 직접 설치하려면 각 공식 프로젝트의 안내를 봅니다: [Claude Code](https://code.claude.com/docs/en/setup), [claude-agent-acp](https://github.com/agentclientprotocol/claude-agent-acp), [codex-acp](https://github.com/agentclientprotocol/codex-acp#installation).
 
+일상·업무·봇 대화에서 리체가 물려받은 환경 변수에 Claude API 키(`ANTHROPIC_API_KEY`)가 있으면, Claude Code는 구독 대신 그 키를 쓰고 Anthropic이 API 요금을 청구합니다. 키를 `launchctl setenv`로 등록했고 구독으로 쓰려면, 답이 끝난 뒤 터미널에서 다음 두 줄을 차례로 실행하고 리체를 다시 엽니다.
+
+```text
+launchctl unsetenv ANTHROPIC_API_KEY
+"/Applications/GUJO Agent Liche.app/Contents/Helpers/liche" quit
+```
+
+둘째 줄은 뒤에서 도는 리체의 서비스까지 끝냅니다. **⋯ › 리체 끝내기**로는 그 서비스가 남아, 지운 키를 계속 넘깁니다.
+
 ### OpenClaw + openclaw acp
 
 **다른 AI 쓰기**에서 OpenClaw를 고르면 먼저 할 일이 보입니다. 명령을 **복사**해 터미널에서 실행한 뒤 **다시 찾기**를 누릅니다.
