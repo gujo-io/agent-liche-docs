@@ -2,7 +2,7 @@
 
 [Guide home](../README.md) · [한국어](../../docs/agents.md)
 
-> The Windows version connects to **Hermes only**. See [Connecting on Windows](#connecting-on-windows). Everything else on this page describes the Mac version.
+> The Windows version connects to **Hermes only**. See [Connecting on Windows](#connecting-on-windows). What this page says about accounts, fees, and keys also applies to Windows. There, the daily and developer views share one conversation, and if an environment variable that Liche inherits holds a key, the Hermes agent that answers it inherits the key too. The Windows version has no bot or folder chats. The rest of this page describes the Mac version.
 
 Liche does not write the answers herself. **The AI agent you connect writes them**, and Liche shows the conversation and reacts with her face and gestures.
 

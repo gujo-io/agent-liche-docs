@@ -58,9 +58,9 @@ Claude Code, Codex, OpenClaw, Hermes, and others are **separate programs that ru
 - Chat history, attachments, the connection, and settings are saved on your computer, not uploaded to the seller's servers. For the locations and how to delete them, see [Uninstalling on Windows](install-windows.md#6-uninstalling).
 - Conversations go to the Hermes agent you connect. Hermes may send content to its AI service to create a reply.
 - It does not check for new versions, makes no link previews, and has no emotion judgment (JEV) program.
-- The old file sorting window sends a file's name and the name of its world to a server only if you put both that server's address and a key in environment variables. There is no default server.
+- The old file sorting window (**세계관·정리**, worlds and sorting) connects to a server only if you put both that server's address (`BRAIN_VON_URL` or `JEV_API_URL`) and a key (`BRAIN_VON_KEY` or `JEV_API_KEY`) in environment variables. There is no default server. When you drag files over the window, even before you drop them, it sends that key with each file's name, extension, and kind, and the names, keywords, and identifiers of the registered worlds. It does not send the files' content or paths.
 - A firewall dialog may appear on first run. For the reason and what to do, see [When a firewall dialog appears](install-windows.md#when-a-firewall-dialog-appears).
-- There is no diagnostic file. The `input.log` you send to support is the original log, and sensitive content in it is not masked. Check it yourself before sending.
+- There is no diagnostic file. The `input.log` you send to support is the original log, and sensitive content in it is not masked. If Hermes prints a key in an error, that key can stand there too. Check it yourself before sending.
 
 ## Creating a diagnostic file
 
