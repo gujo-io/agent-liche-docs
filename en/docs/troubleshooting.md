@@ -83,6 +83,15 @@ Liche does not run on Intel Macs.
 
 [Permissions macOS may request](install-mac.md#4-permissions-macos-may-request) explains which dialog appears and why. The app or the agent waits until you answer. The dialog can be hidden behind other windows.
 
+### macOS asks for access to Apple Music
+
+When you register your first folder or search for the first time, macOS may ask whether Liche may access Apple Music and your media library. This happens because she also looks through the Music folder in your home folder while she gathers files to search. She does not need this access. Click **Don't Allow**.
+
+- Until you answer, search finds nothing, not even files in the folder you registered. The dialog can be hidden behind other windows, so look for it first if a search comes back empty.
+- After you answer, macOS does not ask again, and search works.
+- If you click **Don't Allow**, you cannot register a folder that contains the Music app's own folder, such as **Music** or your home folder. You can still register other folders inside them.
+- To change your answer, open **System Settings › Privacy & Security › Media & Apple Music**.
+
 ### "The earlier Agent Liche is running" appears
 
 While the earlier app runs, the Daily and Work chats of the new app pause. They go on by themselves once you quit the earlier app. If the earlier app opens at every login, [remove it from the login items](updates.md#moving-from-the-earlier-agent-liche).
