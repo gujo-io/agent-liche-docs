@@ -47,6 +47,15 @@ Connect an agent on the screen that appears when you first open Liche. To change
 
 If you already use Claude Code or Codex in Terminal, Liche uses that sign-in. She does not read or change the sign-in files. To install the programs yourself, see the official instructions: [Claude Code](https://code.claude.com/docs/en/setup), [claude-agent-acp](https://github.com/agentclientprotocol/claude-agent-acp), and [codex-acp](https://github.com/agentclientprotocol/codex-acp#installation).
 
+In Daily, Work, and bot chats, if an environment variable that Liche inherits holds a Claude API key (`ANTHROPIC_API_KEY`), Claude Code uses that key instead of your subscription, and Anthropic bills you for it at API rates. If you set the key with `launchctl setenv` and want to use your subscription, wait until any answer ends, run these two lines in Terminal one after the other, and open Liche again.
+
+```text
+launchctl unsetenv ANTHROPIC_API_KEY
+"/Applications/GUJO Agent Liche.app/Contents/Helpers/liche" quit
+```
+
+The second line also ends Liche's background service. **⋯ › 리체 끝내기** (Quit Liche) leaves that service running, and it keeps passing on the key you removed.
+
 ### OpenClaw + openclaw acp
 
 Choose OpenClaw under **Use another AI** to see what to do first. Click **Copy**, run the command in Terminal, then click **Look again**.
