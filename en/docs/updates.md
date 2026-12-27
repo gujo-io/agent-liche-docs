@@ -2,7 +2,7 @@
 
 [Guide home](../README.md) · [한국어](../../docs/updates.md)
 
-Liche does not download or install new versions by herself. The Mac version checks once a day and tells you when there is one. Download it from the product page in the store and replace the app yourself. On a Mac, GUJO Cloud Apps does not install or update the Liche you bought in the store. The button **Install via Cloud Apps** in your library does not install her either.
+Liche does not download or install new versions by herself. The Mac version checks once a day and tells you when there is one. Download it from the product page in the store and replace the app yourself. On a Mac, GUJO Cloud Apps does not install or update the Liche you bought in the store.
 
 ## Checking for a new version
 
@@ -57,9 +57,9 @@ If some records cannot be read, the result screen shows how many. Liche only rea
 
 1. In the new app, click **Settings › About › Clean up before removing…**, then **Clean up**.
 2. Click **Quit Liche** and move `GUJO Agent Liche.app` to the Trash.
-3. Open the earlier app.
+3. Open the earlier app. If you deleted it, sign in to the store with the account that bought Liche, download 0.2.1 from **Version history** on the [product page](https://app.gujo.io/products/287?lang=en), and install it.
 
-The earlier app still has its chats and settings. It does not show chats from the new app.
+The earlier app still has its chats and settings. It does not show chats from the new app. Those chats stay on your Mac and appear again when you reinstall and open the new app.
 
 ## Windows
 
