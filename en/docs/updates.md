@@ -57,10 +57,10 @@ If some records cannot be read, the result screen shows how many. Liche only rea
 
 1. In the new app, click **Settings › About › Clean up before removing…**, then **Clean up**.
 2. Click **Quit Liche** and move `GUJO Agent Liche.app` to the Trash.
-3. Open the earlier app. If you deleted it, download it from **Version history** on the store product page.
+3. Open the earlier app.
 
 The earlier app still has its chats and settings. It does not show chats from the new app.
 
 ## Windows
 
-The Windows version does not tell you about new versions. Check **Version history** on the store product page. About the Windows version, see [Windows version](../README.md#windows-version). To install it or delete its folders, see [Installing and uninstalling on Windows](install-windows.md).
+The Windows version does not tell you about new versions. Check the store product page. About the Windows version, see [Windows version](../README.md#windows-version). To install it or delete its folders, see [Installing and uninstalling on Windows](install-windows.md).

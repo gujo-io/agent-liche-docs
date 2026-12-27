@@ -21,7 +21,7 @@ Sign in to the Gujo store and download the Windows zip for Agent Liche from the 
 
 ### Checking your download (optional)
 
-The Windows version is not code-signed, so it is worth checking that your download matches the file distributed by the store. The file's name, size, and SHA-256 value are listed under **Version history** on the [store product page](https://app.gujo.io/products/287?lang=en).
+The Windows version is not code-signed, so it is worth checking that your download matches the file distributed by the store. The SHA-256 value of each file is under **Information** on the [store product page](https://app.gujo.io/products/287?lang=en). It is shown shortened; click **Copy** beside it for the full value.
 
 Run this PowerShell command to get your download's SHA-256 (change the path if you saved it elsewhere or the file name differs). If even one character differs from the product page, do not run the file. Contact support.
 

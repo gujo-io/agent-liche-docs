@@ -23,7 +23,7 @@ This guide is for buyers of [Agent Liche](https://app.gujo.io/products/287?lang=
 
 ## Windows version
 
-We sell the Windows version at the moment and are preparing a new one. It has fewer features than the Mac version and no code signature, so Windows shows a warning when you install it. We will announce the date once it is set.
+We sell the Windows version at the moment and are preparing a new one. It has fewer features than the Mac version and no code signature, so Windows shows a warning when you first run it. We will announce the date once it is set.
 
 See [Installing and uninstalling on Windows](docs/install-windows.md). The other pages mostly describe the Mac version. What is different on Windows is listed under [Differences from the Mac version](docs/install-windows.md#differences-from-the-mac-version).
 

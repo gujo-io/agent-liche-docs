@@ -62,7 +62,7 @@ After you restart the app or your Mac, the agent continues the same conversation
 
 | Situation | How long Liche waits | What the work window shows |
 | --- | --- | --- |
-| The agent is thinking or writing | After **2 minutes** without an update, she tells you it is taking longer and keeps waiting: up to **7 minutes** if the agent does not respond at all, up to **30 minutes** if it responds but sends no answer | "This is taking longer than usual. The answer shows here as soon as it comes; there is no need to send it again." |
+| The agent is thinking or writing | After **2 minutes** without an update, she tells you that it takes more time and waits longer: up to **7 minutes** if the agent does not respond at all, up to **30 minutes** if it responds but sends no answer | "This is taking longer than usual. The answer shows here as soon as it comes; there is no need to send it again." |
 | The agent is using a tool, such as reading or editing files or running a command | **30 minutes** after its last update | The elapsed time, such as "Working · 3m 12s", and the tools in use. After 30 minutes without an update, she stops and tells you |
 | An approval request waits for you | No limit | The request stays |
 
