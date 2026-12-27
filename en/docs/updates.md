@@ -59,7 +59,7 @@ If some records cannot be read, the result screen shows how many. Liche only rea
 2. Click **Quit Liche** and move `GUJO Agent Liche.app` to the Trash.
 3. Open the earlier app. If you deleted it, sign in to the store with the account that bought Liche, download 0.2.1 from **Version history** on the [product page](https://app.gujo.io/products/287?lang=en), and install it.
 
-The earlier app still has its chats and settings. It does not show chats from the new app. Those chats stay on your Mac and appear again when you reinstall and open the new app.
+The earlier app still has its chats and settings. It does not show chats from the new app. Those chats stay on your Mac and appear again when you reinstall and open the new app. What you wrote in the earlier app in the meantime does not come over by itself. Quit the earlier app, then click **Continue bringing over** when the new app offers it.
 
 ## Windows
 
