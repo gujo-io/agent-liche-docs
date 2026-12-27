@@ -111,6 +111,12 @@ While the earlier app runs, the Daily and Work chats of the new app pause. They 
 
 Your text stays in the message box.
 
+### A file cannot be attached
+
+When you attach a file from Desktop, Documents, or Downloads on a Mac, macOS asks whether Liche may access files in that folder. It asks once per folder. Click **Allow** to attach the file. Your message is not sent until you answer. The dialog can be hidden behind other windows.
+
+If you clicked **Don't Allow**, you see "첨부 파일을 복사하지 못했습니다" (the attachment could not be copied), and macOS does not ask again. Open **System Settings › Privacy & Security › Files & Folders**, turn on that folder for GUJO Agent Liche, and send your message again.
+
 ### "This is taking longer than usual" appears
 
 The agent has sent nothing for 2 minutes. Liche is still waiting, so you do not need to send the message again. Press **Stop** to give up.
