@@ -18,7 +18,7 @@ Sign in to the Gujo store and download the macOS zip file from the [product page
 
 ### Checking your download (optional)
 
-The name, size, and SHA-256 value of each file are under **Version history** on the [store product page](https://app.gujo.io/products/287?lang=en). To see the SHA-256 value of your file, run this command in Terminal. Replace `<downloaded file>` with the name of the zip file. If the values differ, do not open the file, and tell support.
+The SHA-256 value of each file is under **Information** on the [store product page](https://app.gujo.io/products/287?lang=en). It is shown shortened; click **Copy** beside it for the full value. To see the SHA-256 value of your file, run this command in Terminal. Replace `<downloaded file>` with the name of the zip file. If the values differ, do not open the file, and tell support.
 
 ```sh
 shasum -a 256 ~/Downloads/"<downloaded file>"
