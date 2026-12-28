@@ -12,6 +12,14 @@ The work window can be shown in English. This guide uses its English labels. To 
 
 If you use the earlier `Agent Liche.app`, first read [Moving from the earlier Agent Liche](updates.md#moving-from-the-earlier-agent-liche).
 
+## Installing with GUJO Cloud Apps (macOS 15 or later)
+
+1. Get [GUJO Cloud Apps](https://app.gujo.io/download), open it, and sign in with the account that bought Liche. If you already use it, check that it is version 1.11.75 or later.
+2. Click **Get** for Liche.
+3. When it is installed, go to [Opening for the first time](#3-opening-for-the-first-time).
+
+On macOS 14, install Liche yourself, starting with step 1 below.
+
 ## 1. Downloading
 
 Sign in to the Gujo store and download the macOS zip file from the [product page](https://app.gujo.io/products/287?lang=en). Your library in the store has no file for Liche. There, **Product detail** opens the same page. Double-click the zip file in Finder to get **`GUJO Agent Liche.app`**. One purchase includes both the Windows and macOS files.
@@ -33,7 +41,7 @@ If you open the app from an external drive, macOS asks whether it may access a r
 ## 3. Opening for the first time
 
 1. Double-click **GUJO Agent Liche** in Applications.
-2. macOS asks whether to open an app downloaded from the internet. Read [Gatekeeper confirmation](#gatekeeper-confirmation) below, then click **Open**.
+2. If macOS asks whether to open an app downloaded from the internet, read [Gatekeeper confirmation](#gatekeeper-confirmation) below, then click **Open**.
 3. Connect an agent as described in [First run](first-run.md).
 
 ### Gatekeeper confirmation
@@ -80,6 +88,7 @@ Click **⋯** at the top right of the card and choose **리체 끝내기** (Quit
 | Location | Contents |
 | --- | --- |
 | `~/Library/Application Support/Liche` | Chat history and attachments, bot and folder chats, the index of registered folders, saved connections, settings, and the card's position and size |
+| `Liche.bak-…` in `~/Library/Application Support` | Copies of your chats and settings that GUJO Cloud Apps made before an update, if any |
 | `~/Liche` | The texts of Liche and your bots (`bots`) and the agent's working folder for each mode (`daily`, `developer`). First check for files that the agent made |
 | `~/Library/Logs/Liche` | Logs |
 | `io.gujo.liche.…` in `~/Library/LaunchAgents`, and `~/.local/bin/liche` | The login items and a link to the command line tool. **Clean up before removing** deletes them, so delete them only if they are still there |

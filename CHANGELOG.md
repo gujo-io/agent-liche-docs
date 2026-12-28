@@ -8,7 +8,7 @@ Agent Liche의 버전마다 달라진 점을 적습니다. 새 버전으로 바�
 
 로그인하는 방법이 달라졌고, 0.3.2의 문제를 고쳤습니다. 대화, 설정, 이미 해 둔 로그인은 그대로 이어집니다.
 
-0.3.3은 [상품 페이지](https://app.gujo.io/products/287?lang=ko)에서 내려받아 직접 바꿉니다. GUJO Cloud Apps가 깔려 있어도 같습니다.
+macOS 15 이상에서는 GUJO Cloud Apps(1.11.75 이상)에서 설치하고 업데이트합니다. macOS 14에서는 [상품 페이지](https://app.gujo.io/products/287?lang=ko)에서 zip 파일을 내려받아 직접 바꿉니다.
 
 ### 달라진 것
 

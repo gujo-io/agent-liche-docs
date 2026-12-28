@@ -10,6 +10,14 @@
 
 예전 `Agent Liche.app`을 쓰고 있다면 [예전 Agent Liche에서 옮기기](updates.md#예전-agent-liche에서-옮기기)를 먼저 읽습니다.
 
+## GUJO Cloud Apps로 설치하기 (macOS 15 이상)
+
+1. [GUJO Cloud Apps](https://app.gujo.io/download)를 받아 열고, 리체를 구매한 계정으로 로그인합니다. 이미 쓰고 있다면 1.11.75 이상인지 확인합니다.
+2. Liche의 **받기**를 누릅니다.
+3. 설치가 끝나면 [처음 열기](#3-처음-열기)로 갑니다.
+
+macOS 14에서는 아래 1번부터 따라 직접 설치합니다.
+
 ## 1. 내려받기
 
 Gujo 스토어에 로그인한 뒤 [상품 페이지](https://app.gujo.io/products/287?lang=ko)에서 macOS용 zip 파일을 내려받습니다. 스토어의 라이브러리에는 리체 파일이 없습니다. 거기서는 **상품 상세**를 누르면 같은 페이지가 열립니다. 받은 zip 파일을 Finder에서 더블클릭해 풀면 **`GUJO Agent Liche.app`**이 생깁니다. 같은 상품 구매에 Windows와 macOS 파일이 모두 포함됩니다.
@@ -31,7 +39,7 @@ Finder에서 `GUJO Agent Liche.app`을 **응용 프로그램**으로 끌어다 �
 ## 3. 처음 열기
 
 1. 응용 프로그램 폴더에서 **GUJO Agent Liche**를 더블클릭합니다.
-2. 인터넷에서 다운로드된 앱을 열지 묻는 확인 창이 뜹니다. 아래 [Gatekeeper 확인 창](#gatekeeper-확인-창)을 읽고 **열기**를 누릅니다.
+2. 인터넷에서 다운로드된 앱을 열지 묻는 확인 창이 뜨면, 아래 [Gatekeeper 확인 창](#gatekeeper-확인-창)을 읽고 **열기**를 누릅니다.
 3. [처음 실행](first-run.md)에 따라 에이전트를 연결합니다.
 
 ### Gatekeeper 확인 창
@@ -78,6 +86,7 @@ macOS의 **시스템 설정 › 일반 › 로그인 항목**에서 리체의 �
 | 위치 | 들어 있는 것 |
 | --- | --- |
 | `~/Library/Application Support/Liche` | 대화 기록과 첨부, 봇과 폴더의 대화, 등록한 폴더의 색인, 저장한 연결, 설정, 카드의 위치와 크기 |
+| `~/Library/Application Support`의 `Liche.bak-…` | GUJO Cloud Apps가 업데이트하기 전에 복사해 둔 대화와 설정이 있다면 |
 | `~/Liche` | 리체와 봇의 글(`bots` 폴더)과 모드별 에이전트 작업 폴더(`daily`, `developer`). 에이전트가 만든 파일이 있는지 먼저 확인합니다 |
 | `~/Library/Logs/Liche` | 로그 |
 | `~/Library/LaunchAgents`의 `io.gujo.liche.…`, `~/.local/bin/liche` | 자동 시작 항목과 명령줄 도구의 링크. **제거 전 정리**가 지우므로 남아 있을 때만 지웁니다 |
