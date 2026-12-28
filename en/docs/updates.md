@@ -2,7 +2,7 @@
 
 [Guide home](../README.md) · [한국어](../../docs/updates.md)
 
-Liche does not download or install new versions by herself. The Mac version checks once a day and tells you when there is one. Download it from the product page in the store and replace the app yourself. On a Mac, GUJO Cloud Apps does not install or update the Liche you bought in the store.
+Liche does not download or install new versions by herself. The Mac version checks once a day and tells you when there is one. On macOS 15 or later, update with GUJO Cloud Apps. On macOS 14, download the zip file from the product page in the store and replace the app yourself.
 
 ## Checking for a new version
 
@@ -23,14 +23,28 @@ The exact conditions follow the [store product page](https://app.gujo.io/product
 
 ## Updating on macOS
 
+Your chats, bots, registered folders, settings, card position, and agent connection carry over either way.
+
+### Updating with GUJO Cloud Apps (macOS 15 or later)
+
+You need [GUJO Cloud Apps](https://app.gujo.io/download) 1.11.75 or later. A Liche that you downloaded and installed yourself updates this way too, from version 0.3.0 on.
+
+1. Open Cloud Apps and sign in with the account that bought Liche.
+2. If an answer or a background command of your agent is running, wait until it ends.
+3. Click **Update** for Liche. If Liche's work window is open, Cloud Apps asks whether to close her and update. Click **Close and Update**. She opens again after the update.
+
+**Automatic updates** are off at first. After Cloud Apps installs or updates Liche for the first time, it asks once whether to update her automatically from then on. You can change this later in Cloud Apps under **Settings › Updates**, or in Liche under **Settings › Advanced › Updates**. When it is on, Cloud Apps checks every 30 minutes and installs a new version after you quit Liche. Closing the work window only hides it and Liche keeps running, so the update waits.
+
+Before Cloud Apps replaces the app, it copies your chats and settings to a folder named `Liche.bak-date-time` in `~/Library/Application Support`. It keeps the newest two copies and moves older ones to the Trash. The previous version of the app goes to the Trash too. If the new version does not start, Cloud Apps puts back the previous version and its data.
+
+### Replacing the app yourself (macOS 14)
+
 1. Sign in to the store and open the [product page](https://app.gujo.io/products/287?lang=en). Click the button **Download for macOS** and extract the new zip file. If you do not see that button, choose the file under **Other OS**. Your library in the store has no file for Liche. There, **Product detail** opens the same page.
 2. If an answer or a background command of your agent is running, wait until it ends. Then quit Liche with **⋯ › 리체 끝내기** (Quit Liche).
 3. Replace `GUJO Agent Liche.app` in Applications with the new app. If Finder asks, click **Replace**. If Finder says that the app is in use, Liche is still open. Quit her as in step 2 and replace the app again.
 4. Open the new app.
 
 After you quit Liche, her service keeps running where you do not see it. It ends by itself once you replace the app, and the new one starts when you open the new app. You have nothing to do.
-
-Your chats, bots, registered folders, settings, card position, and agent connection carry over.
 
 ## Moving from the earlier Agent Liche
 
