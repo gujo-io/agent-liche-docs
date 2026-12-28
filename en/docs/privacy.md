@@ -80,10 +80,8 @@ When **Show the text** is on, Mac notifications show the beginning of an answer.
 
 | What to delete | How |
 | --- | --- |
-| Daily and Work history and attachments | **Settings › Language and notifications › Reset the character**. It asks first and cannot be undone. In 0.3.2 it also deletes the chats of your bots (see below) |
+| Daily and Work history and attachments | **Settings › Language and notifications › Reset the character**. It asks first and cannot be undone. The chats of your bots and folder chats stay |
 | One folder chat | **Delete chat** in that chat |
 | All of Liche's data | Quit Liche, then delete the data folders listed for [macOS](install-mac.md#7-uninstalling) or [Windows](install-windows.md#6-uninstalling) |
 | The key of the earlier emotion judgment (JEV) | Delete the [keychain item](install-mac.md#what-the-earlier-agent-liche-leaves) |
 | Data held by the agent | Follow that service's instructions and privacy policy |
-
-**In 0.3.2, Reset the character also deletes the chats of every bot you added, with what you were writing to them.** The question it asks does not say so, and the deleted chats cannot be recovered. If you want to keep your bots' chats, do not use the reset in 0.3.2. The bots themselves, their files, and folder chats stay.

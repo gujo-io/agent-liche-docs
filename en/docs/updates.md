@@ -25,8 +25,10 @@ The exact conditions follow the [store product page](https://app.gujo.io/product
 
 1. Sign in to the store and open the [product page](https://app.gujo.io/products/287?lang=en). Click the button **Download for macOS** and extract the new zip file. If you do not see that button, choose the file under **Other OS**. Your library in the store has no file for Liche. There, **Product detail** opens the same page.
 2. If an answer or a background command of your agent is running, wait until it ends. Then quit Liche with **⋯ › 리체 끝내기** (Quit Liche).
-3. Replace `GUJO Agent Liche.app` in Applications with the new app. If Finder asks, click **Replace**.
+3. Replace `GUJO Agent Liche.app` in Applications with the new app. If Finder asks, click **Replace**. If Finder says that the app is in use, Liche is still open. Quit her as in step 2 and replace the app again.
 4. Open the new app.
+
+After you quit Liche, her service keeps running where you do not see it. It ends by itself once you replace the app, and the new one starts when you open the new app. You have nothing to do.
 
 Your chats, bots, registered folders, settings, card position, and agent connection carry over.
 

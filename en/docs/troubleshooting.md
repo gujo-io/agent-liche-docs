@@ -46,7 +46,7 @@ The state and the reason are in Korean even when the work window is in English, 
 | Reason you see | What to do |
 | --- | --- |
 | **Claude Code 로그인 필요** (sign-in needed) | Run `claude auth login`, or the command shown above the message box |
-| **Codex 로그인 필요** (sign-in needed) | Click **Sign in with ChatGPT**, or run `codex login` |
+| **Codex 로그인 필요** (sign-in needed) | Run `codex login`, or the command shown above the message box |
 | **Hermes AI 제공자 연결 안 됨** (no AI provider) | Run `hermes model` to choose a provider and a model |
 | **OpenClaw 설정 문제** (settings problem) | Run `openclaw doctor --fix`. This often happens after another version of OpenClaw changed the settings |
 | **OpenClaw 게이트웨이 꺼짐** (gateway is off) | Run `openclaw gateway start`. If you never installed the gateway, run `openclaw gateway install` first |
@@ -83,15 +83,6 @@ Liche does not run on Intel Macs.
 
 [Permissions macOS may request](install-mac.md#4-permissions-macos-may-request) explains which dialog appears and why. The app or the agent waits until you answer. The dialog can be hidden behind other windows.
 
-### macOS asks for access to Apple Music
-
-When you register your first folder or search for the first time, macOS may ask whether Liche may access Apple Music and your media library. This happens because she also looks through the Music folder in your home folder while she gathers files to search. She does not need this access. Click **Don't Allow**.
-
-- Until you answer, search finds nothing, not even files in the folder you registered. The dialog can be hidden behind other windows, so look for it first if a search comes back empty.
-- After you answer, macOS does not ask again, and search works.
-- If you click **Don't Allow**, you cannot register the **Music** folder, because it contains the Music app's own folder. You can still register other folders inside it. Your home folder itself cannot be registered, whatever you answer.
-- To change your answer, open **System Settings › Privacy & Security › Media & Apple Music**.
-
 ### "The earlier Agent Liche is running" appears
 
 While the earlier app runs, the Daily and Work chats of the new app pause. They go on by themselves once you quit the earlier app. If the earlier app opens at every login, [remove it from the login items](updates.md#moving-from-the-earlier-agent-liche).
@@ -111,11 +102,22 @@ While the earlier app runs, the Daily and Work chats of the new app pause. They 
 
 Your text stays in the message box.
 
+### Liche says that the credit is used up or the API key is wrong
+
+The company behind your agent refused to answer. Add credit in your account there, or correct the API key in the agent's own settings. Liche takes no payment for it and stores no key.
+
+### Liche says that the disk takes no writes
+
+The disk is full. New messages are only in memory, so **do not quit Liche** and free some space. Once there is room, Liche saves them and the note goes away.
+
+### Liche says that the file with your chats cannot be opened
+
+- **Made by a newer version of Liche:** A newer Liche was used on this computer. Install the newest version and your chats open again.
+- **Damaged:** Click **Start with a new file** and go through the first setup again. The damaged file is not deleted. It stays in `~/Library/Application Support/Liche` under a name with the date. Folder chats and the files of your bots are not affected.
+
 ### A file cannot be attached
 
-When you attach a file from Desktop, Documents, or Downloads on a Mac, macOS asks whether Liche may access files in that folder. It asks once per folder. Click **Allow** to attach the file. Your message is not sent until you answer. The dialog can be hidden behind other windows.
-
-If you clicked **Don't Allow**, you see "첨부 파일을 복사하지 못했습니다" (the attachment could not be copied), and macOS does not ask again. Open **System Settings › Privacy & Security › Files & Folders**, turn on that folder for GUJO Agent Liche, and send your message again.
+The reason is shown below the message box. If it says that macOS did not allow Liche to read the file, open **System Settings › Privacy & Security › Files & Folders**, turn on that folder for GUJO Agent Liche, and attach the file again.
 
 ### "This is taking longer than usual" appears
 

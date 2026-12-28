@@ -4,6 +4,34 @@
 
 This page lists changes in each version of Agent Liche. See [Updating](docs/updates.md) for how to switch to a new version.
 
+## 0.3.3 (macOS)
+
+The way you sign in changed, and problems in 0.3.2 are fixed. Your chats, settings, and existing sign-ins stay as they are.
+
+Download 0.3.3 from the [product page](https://app.gujo.io/products/287?lang=en) and replace the app yourself, also if GUJO Cloud Apps is installed.
+
+### Changed
+
+- **Codex sign-in:** The **Sign in with ChatGPT** button on the connection screen is gone. Copy the sign-in command you see (usually `codex login`), run it in Terminal, and click **Reconnect**. If you are signed in already, you have nothing to do ([Connecting an agent](docs/agents.md#claude-code-and-codex)).
+- **Shortcut:** ⌘ with a single key, such as `⌘K`, is no longer used, because it takes that shortcut from other apps. If you set one in 0.3.2, the shortcut is off. Choose new keys once in **Settings › Liche**.
+- **The connection of a bot:** You choose it from a list. If the name you typed in 0.3.2 is another agent than your main connection, the bot asks once before it answers. Click the button, such as **Answer with Codex**, and that agent answers. In 0.3.2, depending on what you had typed, the agent of your main connection could answer silently instead.
+
+### Fixed
+
+- **Reset the character:** It deletes only the Daily and Work chats. 0.3.2 also deleted the chats of your bots and what you were writing to them.
+- **Attachments:** macOS no longer asks when you attach a file from Desktop, Documents, or Downloads. If a file cannot be attached, you see why. You can also send pictures to OpenClaw.
+- **The question about Apple Music:** Registering a folder or searching no longer makes macOS ask about Apple Music and your media library. Search does not enter the app folders that macOS protects. You can now register the **Music** folder.
+- **Registering the home folder:** The screen says why your home folder cannot be registered.
+- **More than one Node.js:** Liche finds the version that fits, even when an old one comes first.
+- **First language:** A new installation follows the language of your Mac. Nothing changes if you already use Liche.
+- **Interrupted answers:** If Liche's service stops suddenly during an answer, the text so far stays in the chat. The work window starts the service again.
+- **Quitting Liche:** Quitting right after the start now closes the work window and the Liche on your desktop too.
+- **A full disk:** No answer is lost, and Liche says that she cannot save. She saves once there is room.
+- **A chat file that cannot be opened:** If it is damaged or made by a newer version, you see why and what to do. The file is neither deleted nor changed.
+- **Credit and API keys:** Used-up credit and a wrong API key are named as what they are.
+- **Files being written:** A file that is not written yet is no longer called new.
+- **Display:** The chat name is no longer cut off in a narrow window, and the rules field of a new bot is in view in a low window. Old chats you import later appear at their own time.
+
 ## 0.3.2 (macOS)
 
 The app is now called GUJO Agent Liche. Chats, bots, folders, and settings share one work window, and the 3D Liche stays on your desktop. This list compares it with 0.2.1, the Mac version sold before it. To move from the earlier app, see [Moving from the earlier Agent Liche](docs/updates.md#moving-from-the-earlier-agent-liche).
