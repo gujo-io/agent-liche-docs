@@ -8,6 +8,8 @@ This page lists changes in each version of Agent Liche. See [Updating](docs/upda
 
 The way you sign in changed, and problems in 0.3.2 are fixed. Your chats, settings, and existing sign-ins stay as they are.
 
+Download 0.3.3 from the [product page](https://app.gujo.io/products/287?lang=en) and replace the app yourself, also if GUJO Cloud Apps is installed.
+
 ### Changed
 
 - **Codex sign-in:** The **Sign in with ChatGPT** button on the connection screen is gone. Copy the `codex login` command you see, run it in Terminal, and click **Reconnect**. If you are signed in already, you have nothing to do ([Connecting an agent](docs/agents.md#claude-code-and-codex)).
