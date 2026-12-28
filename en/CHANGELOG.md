@@ -12,7 +12,7 @@ Download 0.3.3 from the [product page](https://app.gujo.io/products/287?lang=en)
 
 ### Changed
 
-- **Codex sign-in:** The **Sign in with ChatGPT** button on the connection screen is gone. Copy the `codex login` command you see, run it in Terminal, and click **Reconnect**. If you are signed in already, you have nothing to do ([Connecting an agent](docs/agents.md#claude-code-and-codex)).
+- **Codex sign-in:** The **Sign in with ChatGPT** button on the connection screen is gone. Copy the sign-in command you see (usually `codex login`), run it in Terminal, and click **Reconnect**. If you are signed in already, you have nothing to do ([Connecting an agent](docs/agents.md#claude-code-and-codex)).
 - **Shortcut:** ⌘ with a single key, such as `⌘K`, is no longer used, because it takes that shortcut from other apps. If you set one in 0.3.2, the shortcut is off. Choose new keys once in **Settings › Liche**.
 - **The connection of a bot:** You choose it from a list. If the name you typed in 0.3.2 is another agent than your main connection, the bot asks once before it answers. Click the button, such as **Answer with Codex**, and that agent answers. In 0.3.2, depending on what you had typed, the agent of your main connection could answer silently instead.
 
