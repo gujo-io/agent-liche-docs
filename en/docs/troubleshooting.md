@@ -30,13 +30,11 @@ The Windows version connects to Hermes only and shows its status on the Hermes c
 
 If the agent cannot start, Liche shows the reason and what to do. You see it above the message box in the work window and under **Settings › Connection**. Click **Copy** to copy a command, run it in Terminal, and click **Reconnect** when the problem is fixed. Liche does not run these commands for you.
 
-The state and the reason are in Korean even when the work window is in English, so this page lists the Korean text.
-
 | State | Meaning | What to do |
 | --- | --- | --- |
 | Connecting… | The agent is starting | Wait a moment |
-| 다시 시도 중 (3/8) (Trying again) | It could not start, and Liche is trying again by herself | Fix the reason and click **Reconnect** to try at once |
-| 해결 필요 (Action needed) | Liche stopped trying | Fix the reason and click **Reconnect** |
+| Trying again (3/8) | It could not start, and Liche is trying again by herself | Fix the reason and click **Reconnect** to try at once |
+| Needs attention | Liche stopped trying | Fix the reason and click **Reconnect** |
 | Sign-in needed | You need to sign in to the agent. Your text stays as a draft | Sign in with the steps above the message box |
 | Connects when you send the first message | The agent has not started yet | Send a message |
 | Connected | You can chat | |
@@ -45,19 +43,19 @@ The state and the reason are in Korean even when the work window is in English, 
 
 | Reason you see | What to do |
 | --- | --- |
-| **Claude Code 로그인 필요** (sign-in needed) | Run `claude auth login`, or the command shown above the message box |
-| **Codex 로그인 필요** (sign-in needed) | Run `codex login`, or the command shown above the message box |
-| **Hermes AI 제공자 연결 안 됨** (no AI provider) | Run `hermes model` to choose a provider and a model |
-| **OpenClaw 설정 문제** (settings problem) | Run `openclaw doctor --fix`. This often happens after another version of OpenClaw changed the settings |
-| **OpenClaw 게이트웨이 꺼짐** (gateway is off) | Run `openclaw gateway start`. If you never installed the gateway, run `openclaw gateway install` first |
-| **OpenClaw 게이트웨이 인증 필요** (gateway needs authentication) | Run `openclaw doctor` and follow its advice |
-| **OpenClaw 데이터 정리 중** (cleaning up its data) | Wait. Liche reconnects by herself when it is done |
-| **OpenClaw 버전 오래됨**, **(agent) 버전이 리체와 안 맞음** (outdated version) | Install the new version with the command you see |
-| **(agent)에 필요한 Node.js 없음**, **Node.js 오래됨** (Node.js missing or outdated) | Install Node.js with the command you see or from the [official download page](https://nodejs.org/en/download) |
-| **(agent) 실행 안 됨** (does not run) | The agent was deleted or moved. Install it again |
-| **(agent) 응답 없음** (no response) | If a macOS permission dialog is open, answer it first. Run the agent once in Terminal and check that its first setup is finished |
-| **(agent) 연결 끊김** (connection lost) | Liche reconnects by herself. If it does not come back, click **Reconnect** |
-| **(agent) 대화 시작 못 함** (could not start a conversation) | Read the agent's own message shown with it. Keys, tokens, and user names in it are masked |
+| **Claude Code needs a sign-in** | Run `claude auth login`, or the command shown above the message box |
+| **Codex needs a sign-in** | Run `codex login`, or the command shown above the message box |
+| **Hermes is not connected to an AI provider** | Run `hermes model` to choose a provider and a model |
+| **OpenClaw has a problem in its settings** | Run `openclaw doctor --fix`. This often happens after another version of OpenClaw changed the settings |
+| **The OpenClaw gateway is off** | Run `openclaw gateway start`. If you never installed the gateway, run `openclaw gateway install` first |
+| **The OpenClaw gateway needs to be authorized** | Run `openclaw doctor` and follow its advice |
+| **OpenClaw is tidying up its data** | Wait. Liche reconnects by herself when it is done |
+| **This version of OpenClaw is too old**, **This version of (agent) does not work with Liche** | Install the new version with the command you see |
+| **(agent) needs Node.js, which is not installed**, **The Node.js that (agent) needs is too old** | Install Node.js with the command you see or from the [official download page](https://nodejs.org/en/download) |
+| **(agent) does not start** | The agent was deleted or moved. Install it again |
+| **(agent) does not answer** | If a macOS permission dialog is open, answer it first. Run the agent once in Terminal and check that its first setup is finished |
+| **(agent) disconnected** | Liche reconnects by herself. If it does not come back, click **Reconnect** |
+| **(agent) could not start a chat** | Read the agent's own message shown with it. Keys, tokens, and user names in it are masked |
 
 ### If it still does not work
 
@@ -77,7 +75,7 @@ On first run, Windows Firewall asks whether to allow "UnrealGame" on the network
 
 When you open the app for the first time, macOS asks whether to open an app from the internet. Click **Open**. If a warning says that the developer cannot be verified or that the app is damaged, the file may not be the one we made. Do not open it, and tell support the exact text. See [Gatekeeper confirmation](install-mac.md#gatekeeper-confirmation).
 
-Liche does not run on Intel Macs.
+Liche does not run on Intel Macs or on macOS 13 and earlier. On versions earlier than macOS 14, macOS says at once that macOS 14 or later is needed.
 
 ### macOS asks for permissions
 
@@ -123,13 +121,9 @@ The reason is shown below the message box. If it says that macOS did not allow L
 
 The agent has sent nothing for 2 minutes. Liche is still waiting, so you do not need to send the message again. Press **Stop** to give up.
 
-### Liche stopped waiting after 7 minutes without an answer
+### "There was no answer for over 30 minutes, so Liche stopped waiting."
 
-The agent began to answer and then stopped responding. Send the same message again. If this happens often, check the agent. The Windows version stops after 2 minutes.
-
-### Liche stopped waiting after 30 minutes without an update
-
-The agent was using a tool and sent nothing for 30 minutes. Ask it whether the work is finished, or send the same message again. See [Reply waiting times](first-run.md#reply-waiting-times).
+The agent sent no word for 30 minutes. Ask it whether the work is finished, or send the same message again. If the agent's program ends, she tells you at once. See [Reply waiting times](first-run.md#reply-waiting-times). The Windows version stops after 2 minutes.
 
 ### Liche says she could not continue the earlier conversation
 
@@ -155,7 +149,7 @@ Group chats read text and code files only. To ask about a PDF, save the part you
 
 ### Liche is crying or breaks apart into blue light
 
-No agent is connected, a sign-in is needed, or a working connection was lost. Follow [When the connection fails](#when-the-connection-fails). She is herself again as soon as the agent is connected.
+No agent is connected, a sign-in is needed, or the connected AI is not responding. The card's border turns red, and **Connection needed · Click to connect** or **The AI is not responding · Click to check** appears under the glass. Click that line to open the connection screen. Follow [When the connection fails](#when-the-connection-fails). She is herself again as soon as the agent is connected.
 
 ### Liche is dozing or asleep
 
@@ -164,7 +158,8 @@ Nobody has talked to her for a while. Click her or send a message to wake her.
 ### I cannot see Liche
 
 - Check whether **Settings › Liche › Display** is off. The same place shows her current state in one line.
-- When **Hide while the mouse is over her** is on, only an outline shows until the mouse leaves.
+- When **When the mouse is over her › Show** (**⋯ › Show when the mouse is over her**) is on, normally only a faint outline shows until the mouse is over her.
+- When **When the mouse is over her › Hide** (**⋯ › Hide when the mouse is over her**) is on, only an outline shows until the mouse leaves.
 - She hides while you use a full-screen app. Change this with **Hide while a full-screen app or game runs**.
 - If she is off the screen, click **Move** next to **Move Liche to the middle of the screen** under **Settings › Liche**.
 
@@ -172,7 +167,7 @@ If the 3D Liche cannot be started, she is not on the desktop, and **Settings ›
 
 ### Clicks on Liche go to the window behind
 
-**Click through** or **Hide while the mouse is over her** is on. A pink tile behind the **⋯** means **Click through**. The **⋯** still takes clicks, so turn either one off in its menu or under **Settings › Liche**. Hold `⌥` to click her.
+**Click through** or **Hide when the mouse is over her** is on. A pink tile behind the **⋯** means **Click through**. The **⋯** still takes clicks, so turn it off in its menu, or set **Settings › Liche › When the mouse is over her** to **Nothing**. Hold `⌥` to click her.
 
 ### The card is too big or too small
 
@@ -185,8 +180,9 @@ Drag a corner of the glass card to resize it.
 Liche draws a 3D character. To use less, go through these steps in order.
 
 1. Under **Settings › Liche › Advanced**, set the performance profile to **Saver**. It gives the CPU and GPU less to do.
-2. Keep **Rest while covered** on.
-3. To save memory, turn **Display** off. Only the Liche on the desktop goes away. Your chats stay.
+2. If the card is very large, make it smaller. Liche is drawn at the card's size, so a very large card costs the graphics chip more.
+3. Keep **Rest while covered** on.
+4. To save memory, turn **Display** off. Only the Liche on the desktop goes away. Your chats stay.
 
 The Windows version has no performance settings. [Quit](install-windows.md#4-quitting) Liche when you do not use her.
 

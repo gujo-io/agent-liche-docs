@@ -4,6 +4,40 @@
 
 This page lists changes in each version of Agent Liche. See [Updating](docs/updates.md) for how to switch to a new version.
 
+## 0.3.4 (macOS)
+
+With English set, every text of the app is now in English. Deleted chats can be restored, Liche has more motions, and she uses less of your computer at rest. Your chats, settings, sign-ins, and connections carry over.
+
+On macOS 15 or later, install and update Liche in GUJO Cloud Apps (1.11.75 or later). On macOS 14, download the zip file from the [product page](https://app.gujo.io/products/287?lang=en) and replace the app yourself. If you bought Liche on BOOTH, download the zip file from your BOOTH purchase history.
+
+### New
+
+- **Show when the mouse is over her:** In **Settings › Liche**, the former switch is now one row **When the mouse is over her** with **Nothing**, **Hide**, and **Show**, and the **⋯** menu has **Hide when the mouse is over her** and **Show when the mouse is over her**. With **Show**, normally only her faint outline is there so you can read and click the window behind, and she appears when the mouse is over her. She stays whole while a reply is unread, an approval waits, or an AI has to be connected. Turning one menu item on turns the other off, and your earlier choice is kept.
+- **Files in a bot's chat:** You can attach files in a bot's chat with the same limits as in Daily and Work. Files a bot made or changed also show as cards ([Your first conversation](docs/first-run.md#your-first-conversation)).
+- **Motions:** There are now three yawns instead of one, four ways to sleep each with its own waking, and two more standing poses. Every motion comes once before any comes a second time. When a task is stopped, she puts the laptop away at once.
+
+### Changed
+
+- **Deleted chats:** **Delete chat** moves a folder chat to **Show deleted chats** under the chat list, and **Reset the character** moves Daily and Work chats to **Deleted chats** in **Settings › Language and notifications**. You can **Restore** them with messages and attachments, or remove them with **Delete for good** ([folder chats](docs/folders.md#deleted-chats), [Daily and Work](docs/settings.md)). An empty chat leaves nothing, and the connected agent's own record is not deleted. If you go back to 0.3.3, you do not see deleted chats, but it does not delete them either (they return when 0.3.4 is opened again); deleting a chat in 0.3.3 is at once and for good.
+- **Chats no longer go away by themselves:** No chat is deleted automatically any more. 0.3.3 deleted a folder chat 90 days after its last message; 0.3.4 never does. If you go back to 0.3.3, that version again deletes folder chats whose last message is over 90 days old when it starts.
+- **Reply waiting times:** One rule applies to Daily, Work, bots, and folder chats (including group chats). After 2 minutes without word Liche says it takes longer and keeps waiting, and after 30 minutes without word she stops. If the agent's program ends, she says so at once. The 10-minute limit of folder chats and the rule that gave up on an agent after 7 minutes are gone; waiting for an approval has no limit, and every word from the agent starts the count anew ([Reply waiting times](docs/first-run.md#reply-waiting-times)).
+- **When no AI works:** Liche cries, the card's border turns red, and one line stands under the glass, all together. No agent connected or sign-in needed shows **Connection needed · Click to connect**, and a connected AI that does not answer after about 8 seconds shows **The AI is not responding · Click to check**; clicking opens the connection screen. None of this shows while an AI is only starting.
+- **English everywhere:** With the UI language set to English, greetings, notices, errors, the menu bar, the app menus, Liche's **⋯** menu, and the lines on the card are in English too. Changing the language needs no restart. A Liche that you have used since version 0.3.2 or earlier stays Korean until you change it: **설정** (Settings) › **언어·알림** (Language and notifications) › **화면 언어** (UI language) › **English**. Liche's default guide text follows the language as long as you have not edited it.
+- **Korean UI wording:** "지시사항" is now "지침" in the Korean UI (**답할 AI·지침·파일 접근**). English wording and "리체 안내문" are unchanged.
+- **New version available:** **New version available** in the side menu now opens **Settings › About** instead of the store page, and makes no connection. There you see the version, **Check for a new version** (which opens the store's product page), and a note that BOOTH buyers download new versions from their BOOTH purchase history and do not need to buy or subscribe in the GUJO store.
+- **Attached files:** Attached files are copied again when sent, so the agent gets them as they are at sending.
+- **macOS 14 or later:** macOS 14 or later was always needed for the character, but on macOS 12 and 13 the window opened and the character failed. Now macOS says at once that macOS 14 or later is needed. If you use only the window on an older macOS, keep version 0.3.3.
+- **Liche Bridge:** If you do not use it, the connection screen no longer shows it. It is in **Settings › Developer**.
+
+### Fixed
+
+- **Sharper picture and resize memory:** The character is drawn at the card's size at every size, so she is no longer blurry on a large card. A very large card costs the graphics chip more. Changing the card's size again and again no longer raises memory use.
+- **Less work at rest:** Liche's service no longer lists registered folders again and again. In 0.3.3 we measured a Mac where it used about 28% of one processor core on average while nobody used Liche. In rare cases, when macOS loses file events for a long time, search learns of a changed file up to 25 minutes later in a folder nobody opens.
+- **Quitting Liche:** The Liche on your desktop now closes too when the chat file cannot be opened or Liche's service has stopped.
+- **The list of bots:** It returns at once when a chat file that could not be opened can be opened again.
+- **Clean up before removing:** Afterwards Liche no longer says by mistake that the earlier Agent Liche is running.
+- **Selected text:** Text you selected stays selected while an answer comes in or the screen changes, as long as that text is still there.
+
 ## 0.3.3 (macOS)
 
 The way you sign in changed, and problems in 0.3.2 are fixed. Your chats, settings, and existing sign-ins stay as they are.

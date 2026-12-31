@@ -4,7 +4,7 @@
 
 > This page describes the Mac version. For Windows, see [Differences from the Mac version](install-windows.md#differences-from-the-mac-version).
 
-Click **⋯ › 설정** (Settings) at the top right of the card, or open **Settings** in the work window. Changes apply at once.
+Click **⋯ › Settings** at the top right of the card, or open **Settings** in the work window. Changes apply at once.
 
 ## Connection
 
@@ -19,7 +19,7 @@ Click **⋯ › 설정** (Settings) at the top right of the card, or open **Sett
 
 | Setting | What it does |
 | --- | --- |
-| UI language | Shows the work window and notifications in Korean or English. Liche's ⋯ menu, the Mac app menu, and some messages are in Korean |
+| UI language | Choose Korean or English. The work window, notifications, greetings, notices, errors, the menu bar, the Mac app menus, Liche's ⋯ menu, and the lines on the card switch right away without restarting. The default [Liche's guide](guides.md#liches-guide) follows the language too, as long as you have not edited it |
 | Folder conflict notifications | Turns only the notifications about your registered folders on or off, such as a folder that was moved or can no longer be read. Notifications of answers and approval requests do not change |
 | Notifications | Turns the notifications of answers and approval requests on or off. Those about folders do not change. To turn everything off, turn off both **Folder conflict notifications** and **Notifications** |
 | Liche's replies, Approval cards | Chooses which news you get |
@@ -30,7 +30,8 @@ Click **⋯ › 설정** (Settings) at the top right of the card, or open **Sett
 | Link previews | Shows the title and picture of web addresses in an answer. Liche opens those pages herself. On at first. See [External connections](privacy.md#external-connections) |
 | Browser for links | Chooses the browser that opens links from an answer |
 | Open the history folder | Opens the folder that holds your chats and settings |
-| Reset the character | Deletes the Daily and Work history and attachments and Liche's mood. The chats of your bots and folder chats stay. It asks first. **Deleted history cannot be recovered** |
+| Reset the character | Moves the Daily and Work chats to **Deleted chats** and clears Liche's relationship state and mood. The chats of your bots and folder chats stay. It asks first. You can restore the chats, but **not the relationship state and mood** |
+| Deleted chats | The Daily and Work chats that a reset moved here. An empty chat leaves nothing. **Restore** brings back their messages and attachments. If you talked to Liche after the reset, she may not remember what you restored. **Delete for good** cannot be undone. Nothing here goes away by itself, and the connected agent's own record is not deleted |
 
 ## Liche
 
@@ -43,14 +44,14 @@ These settings are for the Liche you see on the desktop.
 | Outfit | Choose **Maid outfit** or **Pajamas** for Daily and for Work. **Glasses** are for Work only. |
 | Move Liche to the middle of the screen | Brings her to the middle of the screen with the pointer when she is off the screen or behind the menu bar. It is also in the app menu |
 | Reset the camera | Undoes your zoom and turn |
-| Hide while the mouse is over her | Only a faint outline and her two buttons stay under the pointer, and you can see and click the window behind. Hold `⌥` to keep her visible |
+| When the mouse is over her | Choose **Nothing**, **Hide**, or **Show**. With **Hide**, only a faint outline and her two buttons stay under the pointer, and you can see and click the window behind (hold `⌥` to keep her visible). With **Show**, normally only her faint outline is there so you can read and click the window behind, and she appears when the mouse is over her. She stays whole while a reply is unread, an approval waits, or an AI has to be connected |
 | Hide while a full-screen app or game runs | Hides her while another app fills her monitor and shows her again afterwards. On at first |
 | Always on top | Keeps her above other windows. On at first |
 | Click through | Clicks on Liche and the glass go to the window behind. Only the **⋯**, on a pink tile, still takes clicks, and its menu turns this off too. Hold `⌥` to grab her again |
 | Shortcut | The shortcut that opens the work window, `⌃⇧L` at first. Click the field and press new keys to change it. ⌘ with a single key, such as `⌘C`, cannot be used, because it would take that shortcut from other apps. Add ⇧, ⌥, or ⌃ |
-| Glass edge color | The color of the glass card's edge |
+| Glass edge colour | The color of the glass card's edge |
 
-**Hide while the mouse is over her**, **Always on top**, and **Click through** are also in the card's **⋯** menu. To move or resize the card, drag it. See [Basic controls](first-run.md#basic-controls).
+**Hide when the mouse is over her**, **Show when the mouse is over her**, **Always on top**, and **Click through** are also in the card's **⋯** menu. Turning one of the two mouse items on turns the other off. To move or resize the card, drag it. See [Basic controls](first-run.md#basic-controls).
 
 ## Performance
 
@@ -67,7 +68,7 @@ Performance is under **Settings › Liche › Advanced**. Choose **Saver**, **Ba
 
 While your Mac is in Low Power Mode, Liche is drawn the lightest way, whatever profile you chose: 15 times per second, without blur, and at 1× on a Retina screen. Your own values return when Low Power Mode ends.
 
-The 3D Liche uses a lot of memory. To save memory, turn **Display** off.
+Liche is drawn at the card's size at every size, so she is no longer blurry on a large card. A very large card costs the graphics chip more. The 3D Liche uses a lot of memory. To save memory, turn **Display** off.
 
 ## Start with the computer
 
@@ -79,8 +80,8 @@ When **Start Liche when the computer starts** is on, Liche starts when you log i
 | --- | --- |
 | Version | Tell us this line when you contact support |
 | User guide, License agreement (EULA), Third-party notices, Support | Opens the web page or the file in the app |
-| Check for a new version | Opens the product page of the store in your browser. See [Updating](updates.md) |
-| New version notice | Checks the store once a day and, when there is a new version, shows a line above Settings in the side menu. On at first. When off, there is no check and no notice. Liche never downloads or installs a new version by herself. See [External connections](privacy.md#external-connections) for what is sent |
+| Check for a new version | Opens the product page of the store in your browser. See [Updating](updates.md). This page also shows a note that BOOTH buyers download new versions from their BOOTH purchase history and do not need to buy or subscribe in the GUJO store |
+| New version notice | Checks the store once a day and, when there is a new version, shows **New version available** above Settings in the side menu. Clicking it opens **Settings › About** and makes no connection. On at first. When off, there is no check and no notice. Liche never downloads or installs a new version by herself. See [External connections](privacy.md#external-connections) for what is sent |
 | Make a diagnostics file | Makes a zip file on your desktop for support. It is not sent anywhere. See [Creating a diagnostic file](privacy.md#creating-a-diagnostic-file) |
 | Earlier Agent Liche | Shows whether your earlier chats and settings were brought over, and lets you bring them over again |
 | Clean up before removing… | Use this before you delete Liche or go back to the earlier app. See [Uninstalling](install-mac.md#7-uninstalling) |
