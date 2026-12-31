@@ -2,11 +2,11 @@
 
 [Guide home](../README.md) · [한국어](../../docs/install-mac.md)
 
-The work window can be shown in English. This guide uses its English labels. To switch, open **설정 › 언어·알림 › 화면 언어** (Settings › Language and notifications › UI language).
+Agent Liche can be shown in English. This guide uses its English labels. To switch, open **설정 › 언어·알림 › 화면 언어** (Settings › Language and notifications › UI language).
 
 ## What you need
 
-- A Mac from the [supported systems](../README.md#supported-systems). **Intel Macs are not supported.**
+- A Mac from the [supported systems](../README.md#supported-systems) (macOS 14 or later). **Intel Macs are not supported.** On versions earlier than macOS 14, macOS says at once that macOS 14 or later is needed.
 - The memory and storage listed under system requirements on the [store product page](https://app.gujo.io/products/287?lang=en). While you extract the app, you also need room for the zip file.
 - An account for the AI agent you want to connect. See [Connecting an agent](agents.md) for your options.
 
@@ -18,11 +18,11 @@ If you use the earlier `Agent Liche.app`, first read [Moving from the earlier Ag
 2. Click **Get** for Liche.
 3. When it is installed, go to [Opening for the first time](#3-opening-for-the-first-time).
 
-On macOS 14, install Liche yourself, starting with step 1 below.
+On macOS 14, or if you bought Liche on BOOTH, install her yourself, starting with step 1 below.
 
 ## 1. Downloading
 
-Sign in to the Gujo store and download the macOS zip file from the [product page](https://app.gujo.io/products/287?lang=en). Your library in the store has no file for Liche. There, **Product detail** opens the same page. Double-click the zip file in Finder to get **`GUJO Agent Liche.app`**. One purchase includes both the Windows and macOS files.
+Sign in to the Gujo store and download the macOS zip file from the [product page](https://app.gujo.io/products/287?lang=en). Your library in the store has no file for Liche. There, **Product detail** opens the same page. If you bought Liche on BOOTH, download the zip file from your BOOTH purchase history. Double-click the zip file in Finder to get **`GUJO Agent Liche.app`**. One purchase includes both the Windows and macOS files.
 
 ### Checking your download (optional)
 
@@ -76,14 +76,14 @@ If you turn off Liche's background item under **System Settings › General › 
 
 ## 6. Quitting
 
-Click **⋯** at the top right of the card and choose **리체 끝내기** (Quit Liche). The same item is in the app menu and in the menu you get by right-clicking the Dock icon. When the work window is in front, you can also press `⌘Q`. Closing the work window only hides it. Liche keeps running.
+Click **⋯** at the top right of the card and choose **Quit Liche**. The same item is in the app menu and in the menu you get by right-clicking the Dock icon. When the work window is in front, you can also press `⌘Q`. Closing the work window only hides it. Liche keeps running.
 
 ## 7. Uninstalling
 
 1. Click **Settings › About › Clean up before removing…**, then **Clean up**. This stops Liche's service and removes her from login. Your chats and settings stay.
 2. Click **Quit Liche**.
 3. Move `GUJO Agent Liche.app` from Applications to the Trash.
-4. To delete your chats and settings too, first copy any files you need. Then open each location below with `⌘⇧G` in Finder and delete it. Skip folders that do not exist. **Deleted chats and files cannot be recovered.**
+4. To delete your chats and settings too, first copy any files you need. Then open each location below with `⌘⇧G` in Finder and delete it. Skip folders that do not exist. **Chats and files that go with these folders cannot be recovered.**
 
 | Location | Contents |
 | --- | --- |

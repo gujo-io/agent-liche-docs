@@ -2,15 +2,15 @@
 
 [Guide home](../README.md) · [한국어](../../docs/updates.md)
 
-Liche does not download or install new versions by herself. The Mac version checks once a day and tells you when there is one. On macOS 15 or later, update with GUJO Cloud Apps. On macOS 14, download the zip file from the product page in the store and replace the app yourself.
+Liche does not download or install new versions by herself. The Mac version checks once a day and tells you when there is one. On macOS 15 or later, update with GUJO Cloud Apps. On macOS 14, download the zip file from the product page in the store and replace the app yourself. If you bought Liche on BOOTH, download the zip file from your BOOTH purchase history.
 
 ## Checking for a new version
 
-The latest version, the supported computers, and the name, size, and SHA-256 value of each file are on the [store product page](https://app.gujo.io/products/287?lang=en). The Mac version checks once a day for a new version. When there is one, **New version available** and its number appear in the side menu of the work window. Click it to open this page. There is no macOS notification and no sound. Turn this off with **Settings › About › New version notice**. **Settings › About › Check for a new version** opens this page too. Changes by version are in the [Changelog](../CHANGELOG.md).
+The latest version, the supported computers, and the name, size, and SHA-256 value of each file are on the [store product page](https://app.gujo.io/products/287?lang=en). The Mac version checks once a day for a new version. When there is one, **New version available** and its number appear in the side menu of the work window. Clicking it opens **Settings › About** and makes no connection. There you see the version, **Check for a new version** (which opens the store's product page), and a note that BOOTH buyers download new versions from their BOOTH purchase history and do not need to buy or subscribe in the GUJO store. There is no macOS notification and no sound. Turn this off with **Settings › About › New version notice**. Changes by version are in the [Changelog](../CHANGELOG.md).
 
 To see which version you have:
 
-- **Mac version:** Look at the version line under **Settings › About**. **리체 정보** (About Liche) in the app menu and **Get Info** in Finder show it too.
+- **Mac version:** Look at the version line under **Settings › About**. **About Liche** in the app menu and **Get Info** in Finder show it too.
 - **Windows version:** Look at the name of the zip file you downloaded. The app does not show its version.
 
 ## How long you can receive updates
@@ -37,10 +37,10 @@ You need [GUJO Cloud Apps](https://app.gujo.io/download) 1.11.75 or later. A Lic
 
 Before Cloud Apps replaces the app, it copies your chats and settings to a folder named `Liche.bak-date-time` in `~/Library/Application Support`. It keeps the newest two copies and moves older ones to the Trash. The previous version of the app goes to the Trash too. If the new version does not start, Cloud Apps puts back the previous version and its data.
 
-### Replacing the app yourself (macOS 14)
+### Replacing the app yourself (macOS 14 or BOOTH)
 
-1. Sign in to the store and open the [product page](https://app.gujo.io/products/287?lang=en). Click the button **Download for macOS** and extract the new zip file. If you do not see that button, choose the file under **Other OS**. Your library in the store has no file for Liche. There, **Product detail** opens the same page.
-2. If an answer or a background command of your agent is running, wait until it ends. Then quit Liche with **⋯ › 리체 끝내기** (Quit Liche).
+1. Sign in to the store and open the [product page](https://app.gujo.io/products/287?lang=en). Click the button **Download for macOS** and extract the new zip file. If you do not see that button, choose the file under **Other OS**. Your library in the store has no file for Liche. There, **Product detail** opens the same page. If you bought Liche on BOOTH, download the new zip file from your BOOTH purchase history and extract it. You do not need to buy or subscribe in the GUJO store.
+2. If an answer or a background command of your agent is running, wait until it ends. Then quit Liche with **⋯ › Quit Liche**.
 3. Replace `GUJO Agent Liche.app` in Applications with the new app. If Finder asks, click **Replace**. If Finder says that the app is in use, Liche is still open. Quit her as in step 2 and replace the app again.
 4. Open the new app.
 
@@ -64,7 +64,7 @@ The earlier Mac version is named `Agent Liche.app`. The current one is `GUJO Age
 | New version notice | Stays off if you had turned it off in the earlier app. If you do not bring over your earlier settings, it starts on |
 | Guide files you edited | Copied into [Liche's guide](guides.md#liches-guide). The earlier files stay as they are |
 | Different models or thinking depths for each mode | Each mode keeps its own. When you choose a model or a thinking depth in the new app, that setting becomes the same for both |
-| Fading when the pointer comes near | Continues as **Hide while the mouse is over her** |
+| Fading when the pointer comes near | Continues as **When the mouse is over her › Hide** |
 | Color sets, brightness, and text size of the chat window, emotion judgment (JEV) | Gone |
 
 If some records cannot be read, the result screen shows how many. Liche only reads the earlier files, so you can bring them over again.

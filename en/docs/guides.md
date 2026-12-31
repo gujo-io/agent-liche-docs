@@ -12,9 +12,9 @@
 2. Change the text and click **Save**.
 3. Click **New chat** in the chat. Your changes apply from the next new chat.
 
-At first, the guide holds a default text about how Liche speaks and what she does in Daily and Work. **Restore default** brings that text back and keeps yours in a backup file. Updates never change a text you edited.
+At first, the guide holds a default text about how Liche speaks and what she does in Daily and Work. As long as you have not edited it, this default text follows the UI language. **Restore default** brings that text back and keeps yours in a backup file. Updates never change a text you edited.
 
-To say different things for Daily and Work, write them under the headings `## 일상` (Daily) and `## 업무` (Work). Keep these headings in Korean. Each conversation reads its own part and everything before the first of these headings.
+To say different things for Daily and Work, write them under the headings `## Daily chat` and `## Work chat`. The Korean headings `## 일상` and `## 업무` work too. Each conversation reads its own part and everything before the first of these headings.
 
 ```markdown
 # Liche
@@ -22,11 +22,11 @@ To say different things for Daily and Work, write them under the headings `## �
 - Speak English with me.
 - Say so when you do not know something.
 
-## 일상
+## Daily chat
 
 - Chat with me casually.
 
-## 업무
+## Work chat
 
 - Always ask before you delete or overwrite a file.
 - When you finish, sum up what you did in three lines.
@@ -57,10 +57,11 @@ Open **Bot settings** from the bot's chat.
 | **Memory (MEMORY)** | What it should always know |
 | **Skills** | Skills it can use. Put `<name>/SKILL.md` in the skills folder and it appears in the list |
 
-- In **Connection (optional)**, choose the agent that answers for this bot. With **Inherit default** it answers with Liche's connection. If the agent you chose cannot be used, the bot does not answer and says why. No other agent answers in its place. If the name you typed in 0.3.2 is another agent than your main connection, the bot's chat shows a button such as **Answer with Codex**. Click it and that agent answers, or click **Choose another AI** to open the settings. A name Liche does not know is marked **cannot be used**. Choose one from the list and save.
+- In **Connection (optional)**, choose the agent that answers for this bot. With **Same as the default connection** it answers with Liche's connection. If the agent you chose cannot be used, the bot does not answer and says why. No other agent answers in its place. If the name you typed in 0.3.2 is another agent than your main connection, the bot's chat shows a button such as **Answer with Codex**. Click it and that agent answers, or click **Choose another AI** to open the settings. A name Liche does not know is marked **cannot be used**. Choose one from the list and save.
 - Changed texts apply from the next **New chat**. A changed agent or model answers from the next message.
 - A **Paused** bot takes no messages. Turn it off to go on.
 - **Archive bot** hides the bot from the list. Its folder and chat are not deleted. Restore it from **Show archived bots**.
+- In a bot's chat you can attach files with the same limits as in Daily and Work, and files the bot made or edited show as cards ([Your first conversation](first-run.md#your-first-conversation)).
 - You cannot archive the built-in bot, Liche.
 
 ## Where the files are

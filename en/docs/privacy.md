@@ -23,7 +23,7 @@ This page explains what Liche leaves on your computer and when she connects to t
 
 | Information | What is saved |
 | --- | --- |
-| Chat history | The history of Daily, Work, bot, and folder chats, and copies of attachments. Folder chats are deleted 90 days after the last message |
+| Chat history | The history of Daily, Work, bot, and folder chats, and copies of attachments. No chat goes away by itself, and deleted chats stay too until you click **Delete for good** |
 | Index of registered folders | File and folder names, and search data made from Markdown text |
 | Settings and card position | Display, notifications, performance, outfits, model and thinking depth, and the card's position and size |
 | Connection | The path of the agent's program and its arguments. The agent's sign-in details and API keys are not saved |
@@ -45,7 +45,7 @@ This table lists every connection Liche makes herself. The program that draws th
 Your browser opens the following when you click a button or link. It sends what browsers usually send when they open a page.
 
 - The user guide, support, Node.js, and links in a chat
-- **Check for a new version**, and **New version available** in the side menu. They open the product page in the store. Liche makes no check of her own when you click.
+- **Settings › About › Check for a new version**. It opens the product page in the store. **New version available** in the side menu only opens **Settings › About** and makes no connection.
 
 The [emotion judgment (JEV)](jev.md) of the earlier `Agent Liche.app` is not in the current Mac version.
 
@@ -80,8 +80,8 @@ When **Show the text** is on, Mac notifications show the beginning of an answer.
 
 | What to delete | How |
 | --- | --- |
-| Daily and Work history and attachments | **Settings › Language and notifications › Reset the character**. It asks first and cannot be undone. The chats of your bots and folder chats stay |
-| One folder chat | **Delete chat** in that chat |
+| Daily and Work history and attachments | Click **Settings › Language and notifications › Reset the character**, then **Delete for good** under **Deleted chats** on the same page. This cannot be undone. The chats of your bots and folder chats stay |
+| One folder chat | Click **Delete chat** in that chat, then **Delete for good** under **Show deleted chats** below the chat list. This cannot be undone |
 | All of Liche's data | Quit Liche, then delete the data folders listed for [macOS](install-mac.md#7-uninstalling) or [Windows](install-windows.md#6-uninstalling) |
 | The key of the earlier emotion judgment (JEV) | Delete the [keychain item](install-mac.md#what-the-earlier-agent-liche-leaves) |
-| Data held by the agent | Follow that service's instructions and privacy policy |
+| Data held by the agent | Deleting a chat in Liche or clicking **Delete for good** does not delete the connected agent's own record. Follow that service's instructions and privacy policy |

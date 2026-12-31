@@ -19,7 +19,7 @@ Liche does not read build output, caches, repository data, or folders with priva
 
 ## Searching
 
-**Search** finds file names, folder names, and Markdown text. You can also limit it to names. It covers only folders on this computer.
+**Search** finds file names, folder names, and Markdown text. You can also limit it to names. It covers only folders on this computer. In rare cases, when macOS loses file events for a long time, search can learn of a changed file up to 25 minutes later in a folder nobody opens.
 
 Search does not enter drives mounted inside a registered folder, photo libraries, or the folders of the Music, TV, GarageBand, Logic, and Photo Booth apps. To search inside one of them, register that folder itself. macOS may then ask whether Liche may access it.
 
@@ -29,9 +29,18 @@ Click **Folder chat › New chat**, choose a folder, and send your question. Cla
 
 - A chat is **Read only** at first. Liche only reads and searches the folder.
 - To let her edit files, open **Answering AI, instructions, file access** when you start the chat and switch from **Read only** to **File access**. She then reads and edits text and code inside that folder only, and saves without asking each time.
-- One answer may take **10 minutes in all**. After that you see "The answer took too long and was stopped.", even if the agent is still working, and only what it has written so far stays. Split long tasks into smaller questions. The same holds for group chats.
-- A folder chat is deleted 90 days after its last message. Daily, Work, and bot chats are kept.
+- Waiting follows the same rule as Daily, Work, and bot chats. After 2 minutes without word Liche says it takes longer and keeps waiting, and after 30 minutes without word she stops. If the agent's program ends, she tells you at once. The same holds for group chats ([Reply waiting times](first-run.md#reply-waiting-times)).
+- Folder chats never go away by themselves.
 - The folder's text can go to the agent's AI service. Do not register a folder whose contents must not leave your computer.
+
+### Deleted chats
+
+**Delete chat** moves a chat to the deleted chats. Click **Show deleted chats** below the chat list to see them. An empty chat leaves nothing there.
+
+- **Restore:** The chat returns to the list with all its messages, and you can go on asking.
+- **Delete for good:** Liche asks once and then deletes the chat. This cannot be undone.
+
+Deleted chats do not go away by themselves. If you do not want to keep a chat, also click **Delete for good**. The connected agent's own record is not Liche's and is not deleted by either action.
 
 ## Folder groups
 

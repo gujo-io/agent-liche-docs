@@ -54,7 +54,7 @@ launchctl unsetenv ANTHROPIC_API_KEY
 "/Applications/GUJO Agent Liche.app/Contents/Helpers/liche" quit
 ```
 
-The second line also ends Liche's background service. **⋯ › 리체 끝내기** (Quit Liche) leaves that service running, and it keeps passing on the key you removed.
+The second line also ends Liche's background service. **⋯ › Quit Liche** leaves that service running, and it keeps passing on the key you removed.
 
 ### OpenClaw + openclaw acp
 

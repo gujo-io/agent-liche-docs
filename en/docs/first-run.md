@@ -49,28 +49,28 @@ The Windows version starts directly as a card, without a first setup screen.
 Type in the box at the bottom of the work window and press `Enter` to send.
 
 - **New line:** Press `Shift+Enter`.
-- **Attachments:** Click **Add photos and files**, or drag files into the window. You can also paste pictures and long text. You can attach up to 10 files at a time, 20 MB each. Chats with bots take no attachments.
+- **Attachments:** Click **Add photos and files**, or drag files into the window. You can also paste pictures and long text. You can attach up to 10 files at a time, 20 MB each, in bot chats as well. Attached files are copied again when sent, so the agent gets them as they are at sending.
 - **Stop an answer:** Click **Stop**. "Stopped" stays at that place.
 - **Say more while she answers:** You cannot send another message while Claude Code, Codex, OpenClaw, or Hermes answers. Your text stays in the box as a draft. Send it when the answer has ended.
 - **New chat:** The agent forgets the earlier conversation and starts fresh. The earlier chat stays in the window.
 - **Approval requests:** When the agent asks before it edits a file or runs a command, you see the name of that task with **Allow once** and **Reject**. Liche never allows a request from Daily or Work for you. See [Approval requests](agents.md#approval-requests).
-- **Changed files:** Files that the agent made or edited appear under the answer. Click a file to preview it. **Open** and **Show in Finder** are there too.
+- **Changed files:** Files that an agent or bot made or edited appear as cards under the answer. Click a file to preview it. **Open** and **Show in Finder** are there too.
 
 After you restart the app or your Mac, the agent continues the same conversation. If it cannot, you see "The earlier chat could not be resumed, so a new one started.", and the agent does not know the earlier messages.
 
 ### Reply waiting times
 
-These times hold for Daily, Work, and bot chats. A [folder chat](folders.md#folder-chat) is different: one answer may take 10 minutes in all.
+One rule holds for Daily, Work, bot, and [folder chats](folders.md#folder-chat) (including group chats).
 
 | Situation | How long Liche waits | What the work window shows |
 | --- | --- | --- |
-| The agent is thinking or writing | After **2 minutes** without an update, she tells you that it takes more time and waits longer: up to **7 minutes** if the agent does not respond at all, up to **30 minutes** if it responds but sends no answer | "This is taking longer than usual. The answer shows here as soon as it comes; there is no need to send it again." |
-| The agent is using a tool, such as reading or editing files or running a command | **30 minutes** after its last update | The elapsed time, such as "Working · 3m 12s", and the tools in use. After 30 minutes without an update, she stops and tells you |
+| The agent is thinking or writing | After **2 minutes** without word, she tells you that it takes longer and keeps waiting. After **30 minutes** without word, she stops waiting and tells you | "This is taking longer than usual. The answer shows here as soon as it comes; there is no need to send it again." |
+| The agent is using a tool, such as reading or editing files or running a command | **30 minutes** after its last word | The elapsed time, such as "Working · 3m 12s", and the tools in use. After 30 minutes without word, she stops and tells you |
 | An approval request waits for you | No limit | The request stays |
 
-- Each update from the agent starts the count again.
+- Every word from the agent starts the count again.
 - You can press **Stop** at any time while you wait.
-- If the agent has quit or never responds, Liche starts it again. A message the agent had not begun to answer goes to the new agent one more time. An answer that had already begun ends there, and Liche tells you.
+- If the agent's program ends, she tells you at once. If the agent has quit or sends no answer, Liche starts it again. A message the agent had not begun to answer goes to the new agent one more time. An answer that had already begun ends there, and Liche tells you.
 - If a tool has sent nothing for 15 seconds, you see "No word yet." This also happens when a macOS permission dialog is hidden behind other windows.
 - Claude Code sometimes moves a long command to the background and ends its answer first. When the command ends, the result arrives as a new answer. If you quit Liche or replace the app before that, the command ends too, and Liche tells you so once.
 - The Windows version stops waiting after 2 minutes without an update, even while the agent uses tools.
@@ -83,32 +83,38 @@ These times hold for Daily, Work, and bot chats. A [folder chat](folders.md#fold
 | Open the menu | Click **⋯** at the top right of the card, or right-click the card |
 | Move the card | Drag Liche or any part of the glass. A soft light under the pointer shows where you can grab |
 | Resize the card | Drag a corner of the glass. Right-click while dragging to cancel |
-| Change the view | Scroll over Liche to zoom. Hold `⇧` and drag to turn the camera a little. **⋯ › 카메라 처음으로** (Reset the camera) puts it back |
-| Keep her out of the way | Turn on **⋯ › 마우스를 올리면 숨기기** (Hide while the mouse is over her). Only an outline and her two buttons stay under the pointer, and clicks go to the window behind. Hold `⌥` to keep her visible |
-| Send every click to the window behind | Turn on **⋯ › 클릭 통과** (Click through). The **⋯** then stands on a pink tile and is the only part that takes clicks. Left-click or right-click it to open the menu, and turn the switch off there. Hold `⌥` to grab her again |
-| Keep her above other windows | Turn **⋯ › 항상 위에 표시** (Always on top) on or off |
-| Find a lost card | Choose **리체를 화면 가운데로** (Move Liche to the middle of the screen) in the app menu, or the same item under **Settings › Liche** |
-| Open the settings | Click **⋯ › 설정** (Settings) |
-| Quit | Click **⋯ › 리체 끝내기** (Quit Liche). Closing the work window only hides it |
+| Change the view | Scroll over Liche to zoom. Hold `⇧` and drag to turn the camera a little. **⋯ › Reset the camera** puts it back |
+| Keep her out of the way | Turn on **⋯ › Hide when the mouse is over her**. Only an outline and her two buttons stay under the pointer, and clicks go to the window behind. Hold `⌥` to keep her visible |
+| Show her only under the mouse | Turn on **⋯ › Show when the mouse is over her**. Normally only her faint outline is there so you can read and click the window behind, and she appears when the mouse is over her. She stays whole while a reply is unread, an approval waits, or an AI has to be connected. Turning one of these two on turns the other off |
+| Send every click to the window behind | Turn on **⋯ › Click through**. The **⋯** then stands on a pink tile and is the only part that takes clicks. Left-click or right-click it to open the menu, and turn the switch off there. Hold `⌥` to grab her again |
+| Keep her above other windows | Turn **⋯ › Always on top** on or off |
+| Find a lost card | Choose **Move Liche to the middle of the screen** in the app menu, or the same item under **Settings › Liche** |
+| Open the settings | Click **⋯ › Settings** |
+| Quit | Click **⋯ › Quit Liche**. Closing the work window only hides it |
 
-The **⋯** menu and the Mac app menu are in Korean, even when the work window is in English.
+When the UI language is English, Liche's **⋯** menu, the Mac app menus, the menu bar, and the lines on the card switch to English too, without restarting.
 
 ### Daily and Work modes
 
 Liche keeps two conversations. Switch between **Daily** and **Work** in the work window.
 
 - **Daily:** For small talk. She wears the maid outfit at first, or the outfit saved in your earlier settings if you brought them over.
-- **Work:** For giving her tasks. She wears glasses, and the maid outfit at first, and follows along on her laptop while the agent works. When the work is done, she turns the screen to you and bows. If it fails, she closes the laptop and bows deeply. The laptop shows only a sign that the work is done; the result is in the work window.
+- **Work:** For giving her tasks. She wears glasses, and the maid outfit at first, and follows along on her laptop while the agent works. When the work is done, she turns the screen to you and bows. If it fails, she closes the laptop and bows deeply, and if you stop the task, she puts the laptop away at once. The laptop shows only a sign that the work is done; the result is in the work window.
 
 The two conversations have separate histories, and the agent remembers them separately. When you choose a model or thinking depth, it applies to both. Switching modes does not stop work in the other mode. When an answer or an approval request arrives in the mode you are not looking at, that mode shows a mark and you get a notification. Choose the outfit for each mode in [Settings](settings.md#liche).
 
 ### Replying from a notification
 
-When a Mac notification says an answer has arrived, choose **답장** (Reply) and type your text. It goes to the same conversation. You cannot answer an approval request from a notification. Click the notification to open the work window, check the request, and allow or reject it there.
+When a Mac notification says an answer has arrived, choose **Reply** and type your text. It goes to the same conversation. You cannot answer an approval request from a notification. Click the notification to open the work window, check the request, and allow or reject it there.
 
 ## Liche cries when she cannot connect
 
-When no agent is connected or a sign-in is needed, Liche cannot answer, and she cries in the card. When there is no agent or a sign-in is needed, **인증 필요 · 눌러서 연결** (Sign-in needed, click to connect) appears at the bottom of the glass. Click it to open the work window, which shows what to do.
+When no AI works, Liche cries in the card, the card's border turns red, and one line stands under the glass, all together.
+
+- No agent connected or sign-in needed: **Connection needed · Click to connect**
+- Connected AI not responding (after about 8 seconds): **The AI is not responding · Click to check**
+
+Click the line to open the connection screen. None of this shows while an AI is only starting.
 
 - When a working connection has been lost for about 3 seconds, Liche breaks apart into blue light. If it lasts longer, she cries in that form. When the connection returns, she comes back together.
 - Nothing changes during a very short interruption. She first tries to reconnect by herself.
